@@ -92,8 +92,18 @@ if submitted and obs_row is not None:
                 overrides[k] != obs_row[k] for k in overrides) else res
     except ValueError as e:
         st.error(f"Prédiction impossible : {e} (l'historique de cette date contient des heures manquantes).")
-    except Exception as e:  # Java absent, modèle manquant...
-        st.error(f"Erreur Spark / modèle : {e}")
+    except Exception as e:  # Java absent, Windows sans winutils, modèle manquant...
+        msg = str(e)
+        if "NativeIO$Windows" in msg or "HADOOP_HOME" in msg or "winutils" in msg:
+            from preprocessing import WINDOWS_HADOOP_HELP
+            st.error(f"**Configuration Windows manquante.** {WINDOWS_HADOOP_HELP}")
+            st.info("Le reste de la page fonctionne sans Spark : seules les prédictions à la demande en ont besoin.")
+        elif "JAVA_HOME" in msg or "Java gateway" in msg:
+            st.error("**Java introuvable.** Installer Java 17 ou 21 (adoptium.net), puis rouvrir le terminal.")
+        else:
+            st.error(f"Erreur Spark / modèle : {msg.splitlines()[0][:500]}")
+        with st.expander("Détail technique"):
+            st.code(msg[:5000])
     else:
         target_time = res["prediction_time"]
         actual = data.loc[data.date_time == pd.Timestamp(target_time), "traffic_volume"]

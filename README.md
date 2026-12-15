@@ -29,6 +29,23 @@ jupyter notebook notebooks/
 streamlit run app.py
 ```
 
+### Windows : winutils.exe et hadoop.dll (obligatoire)
+Spark utilise Hadoop pour lire et écrire des fichiers (Parquet, modèle sauvegardé). Sous Windows, il lui faut
+deux fichiers natifs, sinon l'erreur `UnsatisfiedLinkError ... NativeIO$Windows.access0` apparaît.
+
+1. Télécharger `winutils.exe` **et** `hadoop.dll` pour Hadoop 3.3 ou 3.4, par exemple dans le dossier
+   `hadoop-3.3.6/bin` du dépôt GitHub `cdarlint/winutils`.
+2. Les copier dans `C:\hadoop\bin\`.
+3. (Recommandé) Définir les variables d'environnement, dans PowerShell :
+   ```powershell
+   setx HADOOP_HOME "C:\hadoop"
+   setx PATH "$env:PATH;C:\hadoop\bin"
+   ```
+4. **Fermer tous les terminaux et VS Code**, les rouvrir, réactiver `.venv`, relancer `streamlit run app.py`.
+
+Le code (`create_spark_session`) trouve aussi les fichiers tout seul dans `C:\hadoop\bin` s'ils y sont.
+Si l'erreur persiste : installer le *Microsoft Visual C++ Redistributable* (x64), dont `hadoop.dll` a besoin.
+
 ### Sur Kaggle
 1. Ajouter le dataset UCI en entrée (ou l'uploader comme dataset Kaggle).
 2. Uploader le dossier `src/` comme dataset Kaggle (ex. `smarttraffic-src`) et l'ajouter en entrée.

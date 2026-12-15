@@ -103,10 +103,34 @@ COLUMNS_DOC = {
 # Session et lecture
 # --------------------------------------------------------------------------------------
 
+WINDOWS_HADOOP_HELP = (
+    "Sous Windows, Spark a besoin de winutils.exe et hadoop.dll pour lire ou écrire des fichiers "
+    "(Parquet, modèle sauvegardé). Placer ces deux fichiers dans C:\\hadoop\\bin (ou définir HADOOP_HOME), "
+    "puis redémarrer le terminal. Voir le README, section « Windows »."
+)
+
+
+def configure_windows_hadoop() -> Optional[str]:
+    """Sous Windows : trouve winutils.exe + hadoop.dll et prépare l'environnement AVANT le
+    démarrage de la JVM (HADOOP_HOME, PATH). Cherche dans %HADOOP_HOME%\\bin puis C:\\hadoop\\bin.
+    Retourne le dossier bin trouvé, None hors Windows. Lève RuntimeError si introuvable."""
+    if os.name != "nt":
+        return None
+    candidates = [os.environ.get("HADOOP_HOME"), r"C:\hadoop"]
+    for home in filter(None, candidates):
+        bin_dir = os.path.join(home, "bin")
+        if all(os.path.exists(os.path.join(bin_dir, f)) for f in ("winutils.exe", "hadoop.dll")):
+            os.environ["HADOOP_HOME"] = home
+            if bin_dir.lower() not in os.environ.get("PATH", "").lower():
+                os.environ["PATH"] = bin_dir + os.pathsep + os.environ.get("PATH", "")
+            return bin_dir
+    raise RuntimeError(WINDOWS_HADOOP_HELP)
+
+
 def create_spark_session(app_name: str = "SmartTraffic", memory: str = "4g") -> SparkSession:
     """SparkSession locale. Le fuseau UTC évite que les changements d'heure (DST)
     créent de fausses heures manquantes ou en double."""
-    return (
+    builder = (
         SparkSession.builder
         .appName(app_name)
         .master("local[*]")
@@ -114,8 +138,11 @@ def create_spark_session(app_name: str = "SmartTraffic", memory: str = "4g") -> 
         .config("spark.sql.session.timeZone", "UTC")
         .config("spark.sql.shuffle.partitions", "8")
         .config("spark.sql.execution.arrow.pyspark.enabled", "true")
-        .getOrCreate()
     )
+    hadoop_bin = configure_windows_hadoop()
+    if hadoop_bin:
+        builder = builder.config("spark.driver.extraLibraryPath", hadoop_bin)
+    return builder.getOrCreate()
 
 
 def load_raw_data(spark: SparkSession, path: str) -> DataFrame:
