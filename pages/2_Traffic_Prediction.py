@@ -98,8 +98,12 @@ if submitted and obs_row is not None:
             from preprocessing import WINDOWS_HADOOP_HELP
             st.error(f"**Configuration Windows manquante.** {WINDOWS_HADOOP_HELP}")
             st.info("Le reste de la page fonctionne sans Spark : seules les prédictions à la demande en ont besoin.")
-        elif "JAVA_HOME" in msg or "Java gateway" in msg:
-            st.error("**Java introuvable.** Installer Java 17 ou 21 (adoptium.net), puis rouvrir le terminal.")
+        elif "JAVA_HOME" in msg or "Java gateway" in msg or "JAVA_GATEWAY_EXITED" in msg:
+            java_home = os.environ.get("JAVA_HOME") or "(non défini)"
+            st.error("**Spark n'a pas pu démarrer Java.** La cause exacte est affichée dans le terminal où "
+                     "`streamlit run app.py` a été lancé (lignes juste avant l'erreur). "
+                     f"Vérifier aussi `JAVA_HOME` = `{java_home}` : il doit pointer vers Java 17 ou 21 "
+                     "(dossier qui contient `bin\\java.exe`), ou ne pas être défini.")
         else:
             st.error(f"Erreur Spark / modèle : {msg.splitlines()[0][:500]}")
         with st.expander("Détail technique"):
