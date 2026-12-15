@@ -139,9 +139,10 @@ def create_spark_session(app_name: str = "SmartTraffic", memory: str = "4g") -> 
         .config("spark.sql.shuffle.partitions", "8")
         .config("spark.sql.execution.arrow.pyspark.enabled", "true")
     )
-    hadoop_bin = configure_windows_hadoop()
-    if hadoop_bin:
-        builder = builder.config("spark.driver.extraLibraryPath", hadoop_bin)
+    # Sous Windows : HADOOP_HOME et PATH sont préparés ici et hérités par la JVM.
+    # (Ne pas utiliser spark.driver.extraLibraryPath : sous Windows, Spark réécrit alors
+    # tout le PATH dans une ligne de commande, qui casse si le PATH contient « (x86) ».)
+    configure_windows_hadoop()
     return builder.getOrCreate()
 
 
