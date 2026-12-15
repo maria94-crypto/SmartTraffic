@@ -1,0 +1,2205 @@
+date_time,holiday,temperature,rain_1h,snow_1h,clouds_all,weather_main,weather_description,traffic_volume
+2018-07-01 00:00:00,None,24.0,0.0,0.0,1,Clear,sky is clear,1314
+2018-07-01 01:00:00,None,23.5,0.0,0.0,1,Clear,sky is clear,848
+2018-07-01 02:00:00,None,23.0,0.0,0.0,1,Rain,light rain,703
+2018-07-01 03:00:00,None,22.47,0.0,0.0,1,Drizzle,drizzle,419
+2018-07-01 04:00:00,None,22.21,0.0,0.0,40,Rain,light rain,372
+2018-07-01 05:00:00,None,21.46,0.0,0.0,75,Rain,heavy intensity rain,529
+2018-07-01 06:00:00,None,21.29,0.0,0.0,75,Rain,moderate rain,979
+2018-07-01 07:00:00,None,21.0,0.0,0.0,90,Rain,moderate rain,1237
+2018-07-01 08:00:00,None,21.06,0.0,0.0,90,Drizzle,light intensity drizzle,1682
+2018-07-01 09:00:00,None,20.87,0.0,0.0,90,Rain,heavy intensity rain,2495
+2018-07-01 10:00:00,None,20.71,0.0,0.0,90,Rain,heavy intensity rain,2924
+2018-07-01 11:00:00,None,20.06,0.0,0.0,90,Drizzle,drizzle,3323
+2018-07-01 12:00:00,None,19.0,0.0,0.0,90,Rain,heavy intensity rain,3696
+2018-07-01 13:00:00,None,17.72,0.0,0.0,90,Mist,mist,4084
+2018-07-01 14:00:00,None,19.26,0.0,0.0,90,Rain,moderate rain,4187
+2018-07-01 15:00:00,None,20.26,0.0,0.0,75,Rain,light rain,4365
+2018-07-01 16:00:00,None,19.93,0.0,0.0,90,Clouds,overcast clouds,4380
+2018-07-01 17:00:00,None,19.78,0.0,0.0,90,Clouds,overcast clouds,4049
+2018-07-01 18:00:00,None,20.53,0.0,0.0,90,Clouds,overcast clouds,3680
+2018-07-01 19:00:00,None,21.57,0.0,0.0,40,Clouds,scattered clouds,3404
+2018-07-01 20:00:00,None,21.85,0.0,0.0,5,Clear,sky is clear,3018
+2018-07-01 21:00:00,None,20.67,0.0,0.0,5,Clear,sky is clear,2640
+2018-07-01 22:00:00,None,18.47,0.0,0.0,5,Clear,sky is clear,2152
+2018-07-01 23:00:00,None,17.29,0.0,0.0,1,Haze,haze,3078
+2018-07-02 00:00:00,None,17.07,0.0,0.0,1,Clear,sky is clear,1043
+2018-07-02 01:00:00,None,17.43,0.0,0.0,1,Clear,sky is clear,523
+2018-07-02 02:00:00,None,17.58,0.0,0.0,1,Clear,sky is clear,425
+2018-07-02 03:00:00,None,18.07,0.0,0.0,1,Clear,sky is clear,398
+2018-07-02 04:00:00,None,18.31,0.0,0.0,1,Clear,sky is clear,896
+2018-07-02 05:00:00,None,18.15,0.0,0.0,1,Clear,sky is clear,2931
+2018-07-02 06:00:00,None,18.0,0.0,0.0,1,Clear,sky is clear,5305
+2018-07-02 07:00:00,None,19.13,0.0,0.0,5,Clear,sky is clear,5936
+2018-07-02 08:00:00,None,21.0,0.0,0.0,1,Clear,sky is clear,4859
+2018-07-02 09:00:00,None,22.86,0.0,0.0,20,Clouds,few clouds,4473
+2018-07-02 10:00:00,None,23.92,0.0,0.0,1,Clear,sky is clear,4172
+2018-07-02 11:00:00,None,25.93,0.0,0.0,1,Clear,sky is clear,4498
+2018-07-02 12:00:00,None,26.73,0.0,0.0,5,Clear,sky is clear,4617
+2018-07-02 13:00:00,None,27.73,0.0,0.0,40,Clouds,scattered clouds,4667
+2018-07-02 14:00:00,None,28.5,0.0,0.0,40,Clouds,scattered clouds,4728
+2018-07-02 15:00:00,None,29.21,0.0,0.0,1,Clear,sky is clear,5115
+2018-07-02 16:00:00,None,29.8,0.0,0.0,40,Clouds,scattered clouds,5853
+2018-07-02 17:00:00,None,30.06,0.0,0.0,40,Clouds,scattered clouds,5241
+2018-07-02 18:00:00,None,29.87,0.0,0.0,20,Clouds,few clouds,3922
+2018-07-02 19:00:00,None,29.14,0.0,0.0,40,Clouds,scattered clouds,3183
+2018-07-02 20:00:00,None,28.07,0.0,0.0,40,Clouds,scattered clouds,2792
+2018-07-02 21:00:00,None,26.36,0.0,0.0,40,Clouds,scattered clouds,2552
+2018-07-02 22:00:00,None,25.28,0.0,0.0,40,Rain,light rain,2118
+2018-07-02 23:00:00,None,24.67,0.0,0.0,40,Clouds,scattered clouds,1461
+2018-07-03 00:00:00,None,24.2,0.0,0.0,1,Clear,sky is clear,722
+2018-07-03 01:00:00,None,23.4,0.0,0.0,1,Clear,sky is clear,455
+2018-07-03 02:00:00,None,22.8,0.0,0.0,1,Thunderstorm,proximity thunderstorm,340
+2018-07-03 03:00:00,None,22.47,0.0,0.0,1,Clear,sky is clear,391
+2018-07-03 04:00:00,None,21.87,0.0,0.0,1,Thunderstorm,proximity thunderstorm,863
+2018-07-03 05:00:00,None,21.5,0.0,0.0,1,Rain,light rain,2836
+2018-07-03 06:00:00,None,20.89,0.0,0.0,1,Rain,light rain,5264
+2018-07-03 07:00:00,None,21.07,0.0,0.0,90,Thunderstorm,thunderstorm with light rain,5737
+2018-07-03 08:00:00,None,20.87,0.0,0.0,1,Rain,light rain,5017
+2018-07-03 09:00:00,None,20.64,0.0,0.0,90,Rain,moderate rain,4373
+2018-07-03 10:00:00,None,20.71,0.0,0.0,1,Rain,moderate rain,4099
+2018-07-03 11:00:00,None,21.33,0.0,0.0,1,Rain,light rain,4415
+2018-07-03 12:00:00,None,21.85,0.0,0.0,90,Rain,proximity shower rain,4775
+2018-07-03 13:00:00,None,22.85,0.0,0.0,90,Rain,light rain,4799
+2018-07-03 14:00:00,None,23.85,0.0,0.0,90,Rain,moderate rain,4968
+2018-07-03 15:00:00,None,24.0,0.0,0.0,90,Drizzle,light intensity drizzle,5526
+2018-07-03 16:00:00,None,25.64,0.0,0.0,90,Rain,light rain,6135
+2018-07-03 17:00:00,None,27.79,0.0,0.0,75,Clouds,broken clouds,5092
+2018-07-03 18:00:00,None,28.99,0.0,0.0,40,Clouds,scattered clouds,4313
+2018-07-03 19:00:00,None,29.0,0.0,0.0,40,Clouds,scattered clouds,3308
+2018-07-03 20:00:00,None,28.47,0.0,0.0,1,Clear,sky is clear,3055
+2018-07-03 21:00:00,None,27.0,0.0,0.0,40,Clouds,scattered clouds,2700
+2018-07-03 22:00:00,None,25.36,0.0,0.0,75,Clouds,broken clouds,2176
+2018-07-03 23:00:00,None,25.0,0.0,0.0,1,Clear,sky is clear,1741
+2018-07-04 00:00:00,Independence Day,24.4,0.0,0.0,1,Mist,mist,1021
+2018-07-04 01:00:00,Independence Day,24.27,0.0,0.0,1,Clear,sky is clear,605
+2018-07-04 02:00:00,Independence Day,23.94,0.0,0.0,1,Clear,sky is clear,573
+2018-07-04 03:00:00,Independence Day,23.57,0.0,0.0,1,Haze,haze,353
+2018-07-04 04:00:00,Independence Day,24.0,0.0,0.0,1,Clear,sky is clear,354
+2018-07-04 05:00:00,Independence Day,23.86,0.0,0.0,1,Clear,sky is clear,698
+2018-07-04 06:00:00,Independence Day,23.86,0.0,0.0,1,Clear,sky is clear,1141
+2018-07-04 07:00:00,Independence Day,24.07,0.0,0.0,1,Clear,sky is clear,1128
+2018-07-04 08:00:00,Independence Day,25.28,0.0,0.0,1,Clear,sky is clear,1275
+2018-07-04 09:00:00,Independence Day,26.64,0.0,0.0,90,Rain,light rain,1687
+2018-07-04 10:00:00,Independence Day,25.46,0.0,0.0,90,Rain,moderate rain,1920
+2018-07-04 11:00:00,Independence Day,21.79,0.0,0.0,40,Thunderstorm,proximity thunderstorm,2603
+2018-07-04 12:00:00,Independence Day,21.79,0.0,0.0,90,Rain,light rain,2761
+2018-07-04 13:00:00,Independence Day,23.72,0.0,0.0,1,Clear,sky is clear,2929
+2018-07-04 14:00:00,Independence Day,25.83,0.0,0.0,20,Thunderstorm,proximity thunderstorm,3318
+2018-07-04 15:00:00,Independence Day,24.47,0.0,0.0,90,Rain,light rain,3070
+2018-07-04 16:00:00,Independence Day,23.74,0.0,0.0,75,Thunderstorm,proximity thunderstorm,3224
+2018-07-04 17:00:00,Independence Day,23.54,0.0,0.0,1,Thunderstorm,proximity thunderstorm,3045
+2018-07-04 18:00:00,Independence Day,25.72,0.0,0.0,75,Clouds,broken clouds,2664
+2018-07-04 19:00:00,Independence Day,26.78,0.0,0.0,75,Clouds,broken clouds,2596
+2018-07-04 20:00:00,Independence Day,26.0,0.0,0.0,1,Clear,sky is clear,2503
+2018-07-04 21:00:00,Independence Day,25.15,0.0,0.0,1,Clear,sky is clear,2582
+2018-07-04 22:00:00,Independence Day,23.47,0.0,0.0,40,Clouds,scattered clouds,2030
+2018-07-04 23:00:00,Independence Day,22.81,0.0,0.0,1,Mist,mist,1936
+2018-07-05 00:00:00,None,22.67,0.0,0.0,1,Mist,mist,971
+2018-07-05 01:00:00,None,22.54,0.0,0.0,75,Mist,mist,476
+2018-07-05 02:00:00,None,22.43,0.0,0.0,40,Mist,mist,317
+2018-07-05 03:00:00,None,22.29,0.0,0.0,1,Mist,mist,338
+2018-07-05 04:00:00,None,22.34,0.0,0.0,1,Mist,mist,754
+2018-07-05 05:00:00,None,22.21,0.0,0.0,1,Mist,mist,2412
+2018-07-05 06:00:00,None,22.34,0.0,0.0,1,Mist,mist,4500
+2018-07-05 07:00:00,None,22.0,0.0,0.0,1,Clear,sky is clear,4966
+2018-07-05 08:00:00,None,22.46,0.0,0.0,40,Clouds,scattered clouds,4440
+2018-07-05 09:00:00,None,22.93,0.0,0.0,40,Clouds,scattered clouds,4205
+2018-07-05 10:00:00,None,23.43,0.0,0.0,75,Clouds,broken clouds,4154
+2018-07-05 11:00:00,None,23.99,0.0,0.0,40,Clouds,scattered clouds,4201
+2018-07-05 12:00:00,None,24.99,0.0,0.0,40,Clouds,scattered clouds,4416
+2018-07-05 13:00:00,None,25.93,0.0,0.0,5,Clear,sky is clear,4491
+2018-07-05 14:00:00,None,26.42,0.0,0.0,40,Clouds,scattered clouds,4708
+2018-07-05 15:00:00,None,26.57,0.0,0.0,40,Clouds,scattered clouds,5066
+2018-07-05 16:00:00,None,26.87,0.0,0.0,1,Clear,sky is clear,5908
+2018-07-05 17:00:00,None,26.93,0.0,0.0,1,Clear,sky is clear,5223
+2018-07-05 18:00:00,None,26.64,0.0,0.0,5,Clear,sky is clear,4115
+2018-07-05 19:00:00,None,26.57,0.0,0.0,5,Clear,sky is clear,3099
+2018-07-05 20:00:00,None,25.87,0.0,0.0,1,Clear,sky is clear,2713
+2018-07-05 21:00:00,None,24.34,0.0,0.0,1,Clear,sky is clear,2633
+2018-07-05 22:00:00,None,21.68,0.0,0.0,5,Clear,sky is clear,2002
+2018-07-05 23:00:00,None,19.67,0.0,0.0,1,Clear,sky is clear,1287
+2018-07-06 00:00:00,None,18.8,0.0,0.0,1,Clear,sky is clear,743
+2018-07-06 01:00:00,None,17.54,0.0,0.0,1,Mist,mist,435
+2018-07-06 02:00:00,None,17.01,0.0,0.0,1,Clear,sky is clear,372
+2018-07-06 03:00:00,None,16.4,0.0,0.0,1,Clear,sky is clear,343
+2018-07-06 04:00:00,None,15.87,0.0,0.0,1,Mist,mist,752
+2018-07-06 05:00:00,None,15.4,0.0,0.0,1,Fog,fog,2453
+2018-07-06 06:00:00,None,14.44,0.0,0.0,1,Clear,sky is clear,4489
+2018-07-06 07:00:00,None,15.53,0.0,0.0,5,Clear,sky is clear,5069
+2018-07-06 08:00:00,None,17.92,0.0,0.0,5,Clear,sky is clear,4489
+2018-07-06 09:00:00,None,20.52,0.0,0.0,5,Clear,sky is clear,4305
+2018-07-06 10:00:00,None,22.21,0.0,0.0,1,Clear,sky is clear,4215
+2018-07-06 11:00:00,None,23.54,0.0,0.0,1,Clear,sky is clear,4547
+2018-07-06 12:00:00,None,24.46,0.0,0.0,1,Clear,sky is clear,4684
+2018-07-06 13:00:00,None,25.2,0.0,0.0,5,Clear,sky is clear,4594
+2018-07-06 14:00:00,None,25.73,0.0,0.0,5,Clear,sky is clear,4818
+2018-07-06 15:00:00,None,26.13,0.0,0.0,1,Clear,sky is clear,5182
+2018-07-06 16:00:00,None,26.5,0.0,0.0,1,Clear,sky is clear,5353
+2018-07-06 17:00:00,None,26.87,0.0,0.0,40,Clouds,scattered clouds,4822
+2018-07-06 18:00:00,None,26.57,0.0,0.0,75,Thunderstorm,proximity thunderstorm,4089
+2018-07-06 19:00:00,None,26.0,0.0,0.0,75,Clouds,broken clouds,3390
+2018-07-06 20:00:00,None,25.15,0.0,0.0,1,Clear,sky is clear,2966
+2018-07-06 21:00:00,None,24.0,0.0,0.0,75,Clouds,broken clouds,2903
+2018-07-06 22:00:00,None,22.09,0.0,0.0,75,Clouds,broken clouds,2533
+2018-07-06 23:00:00,None,20.79,0.0,0.0,1,Clear,sky is clear,2227
+2018-07-07 00:00:00,None,19.72,0.0,0.0,1,Clear,sky is clear,1233
+2018-07-07 01:00:00,None,19.43,0.0,0.0,1,Clear,sky is clear,689
+2018-07-07 02:00:00,None,19.14,0.0,0.0,1,Clear,sky is clear,604
+2018-07-07 03:00:00,None,18.65,0.0,0.0,1,Clear,sky is clear,382
+2018-07-07 04:00:00,None,18.29,0.0,0.0,1,Clear,sky is clear,429
+2018-07-07 05:00:00,None,18.07,0.0,0.0,1,Clear,sky is clear,769
+2018-07-07 06:00:00,None,17.86,0.0,0.0,1,Clear,sky is clear,1246
+2018-07-07 07:00:00,None,18.43,0.0,0.0,5,Clear,sky is clear,1710
+2018-07-07 08:00:00,None,19.93,0.0,0.0,1,Clear,sky is clear,2428
+2018-07-07 09:00:00,None,21.36,0.0,0.0,1,Clear,sky is clear,3029
+2018-07-07 10:00:00,None,22.78,0.0,0.0,1,Clear,sky is clear,3386
+2018-07-07 11:00:00,None,24.43,0.0,0.0,1,Clear,sky is clear,4045
+2018-07-07 12:00:00,None,25.14,0.0,0.0,1,Clear,sky is clear,4160
+2018-07-07 13:00:00,None,26.2,0.0,0.0,1,Clear,sky is clear,4118
+2018-07-07 14:00:00,None,27.14,0.0,0.0,1,Clear,sky is clear,3992
+2018-07-07 15:00:00,None,27.87,0.0,0.0,5,Clear,sky is clear,4022
+2018-07-07 16:00:00,None,28.46,0.0,0.0,5,Clear,sky is clear,4289
+2018-07-07 17:00:00,None,28.86,0.0,0.0,5,Clear,sky is clear,4085
+2018-07-07 18:00:00,None,28.6,0.0,0.0,5,Clear,sky is clear,3986
+2018-07-07 19:00:00,None,28.27,0.0,0.0,5,Clear,sky is clear,3416
+2018-07-07 20:00:00,None,27.47,0.0,0.0,1,Clear,sky is clear,3191
+2018-07-07 21:00:00,None,26.07,0.0,0.0,5,Clear,sky is clear,3616
+2018-07-07 22:00:00,None,24.48,0.0,0.0,5,Clear,sky is clear,3055
+2018-07-07 23:00:00,None,23.15,0.0,0.0,1,Clear,sky is clear,2246
+2018-07-08 00:00:00,None,22.44,0.0,0.0,1,Clear,sky is clear,1423
+2018-07-08 01:00:00,None,21.93,0.0,0.0,1,Clear,sky is clear,786
+2018-07-08 02:00:00,None,21.29,0.0,0.0,1,Clear,sky is clear,693
+2018-07-08 03:00:00,None,20.86,0.0,0.0,1,Clear,sky is clear,357
+2018-07-08 04:00:00,None,20.72,0.0,0.0,1,Clear,sky is clear,327
+2018-07-08 05:00:00,None,20.58,0.0,0.0,1,Clear,sky is clear,476
+2018-07-08 06:00:00,None,20.22,0.0,0.0,1,Clear,sky is clear,876
+2018-07-08 07:00:00,None,20.36,0.0,0.0,5,Clear,sky is clear,1084
+2018-07-08 08:00:00,None,22.0,0.0,0.0,1,Clear,sky is clear,1920
+2018-07-08 09:00:00,None,23.0,0.0,0.0,1,Clear,sky is clear,2584
+2018-07-08 10:00:00,None,24.86,0.0,0.0,1,Clear,sky is clear,3236
+2018-07-08 11:00:00,None,26.23,0.0,0.0,1,Clear,sky is clear,3837
+2018-07-08 12:00:00,None,27.69,0.0,0.0,1,Clear,sky is clear,4075
+2018-07-08 13:00:00,None,28.77,0.0,0.0,1,Clear,sky is clear,4211
+2018-07-08 14:00:00,None,30.0,0.0,0.0,1,Clear,sky is clear,4470
+2018-07-08 15:00:00,None,31.0,0.0,0.0,1,Clear,sky is clear,4397
+2018-07-08 16:00:00,None,31.5,0.0,0.0,20,Clouds,few clouds,4514
+2018-07-08 17:00:00,None,31.86,0.0,0.0,20,Clouds,few clouds,4297
+2018-07-08 18:00:00,None,31.28,0.0,0.0,20,Clouds,few clouds,3953
+2018-07-08 19:00:00,None,30.87,0.0,0.0,20,Clouds,few clouds,3969
+2018-07-08 20:00:00,None,29.67,0.0,0.0,20,Clouds,few clouds,3571
+2018-07-08 21:00:00,None,27.87,0.0,0.0,40,Clouds,scattered clouds,2948
+2018-07-08 22:00:00,None,26.2,0.0,0.0,75,Clouds,broken clouds,2039
+2018-07-08 23:00:00,None,25.4,0.0,0.0,1,Clear,sky is clear,1339
+2018-07-09 00:00:00,None,24.74,0.0,0.0,1,Clear,sky is clear,676
+2018-07-09 01:00:00,None,24.0,0.0,0.0,1,Rain,light rain,423
+2018-07-09 02:00:00,None,23.51,0.0,0.0,1,Rain,light rain,320
+2018-07-09 03:00:00,None,22.74,0.0,0.0,40,Thunderstorm,proximity thunderstorm,348
+2018-07-09 04:00:00,None,22.5,0.0,0.0,40,Rain,light rain,903
+2018-07-09 05:00:00,None,22.43,0.0,0.0,40,Rain,light rain,2977
+2018-07-09 06:00:00,None,22.22,0.0,0.0,1,Clear,sky is clear,5679
+2018-07-09 07:00:00,None,22.14,0.0,0.0,40,Clouds,scattered clouds,6178
+2018-07-09 08:00:00,None,22.92,0.0,0.0,1,Clear,sky is clear,5656
+2018-07-09 09:00:00,None,24.29,0.0,0.0,40,Clouds,scattered clouds,4586
+2018-07-09 10:00:00,None,25.61,0.0,0.0,90,Clouds,overcast clouds,4266
+2018-07-09 11:00:00,None,26.19,0.0,0.0,90,Clouds,overcast clouds,4448
+2018-07-09 12:00:00,None,27.57,0.0,0.0,75,Clouds,broken clouds,4689
+2018-07-09 13:00:00,None,28.33,0.0,0.0,75,Clouds,broken clouds,4621
+2018-07-09 14:00:00,None,29.08,0.0,0.0,75,Clouds,broken clouds,4836
+2018-07-09 15:00:00,None,30.0,0.0,0.0,75,Clouds,broken clouds,5429
+2018-07-09 16:00:00,None,30.79,0.0,0.0,40,Clouds,scattered clouds,6311
+2018-07-09 17:00:00,None,30.93,0.0,0.0,40,Clouds,scattered clouds,5805
+2018-07-09 18:00:00,None,31.0,0.0,0.0,40,Clouds,scattered clouds,4290
+2018-07-09 19:00:00,None,30.72,0.0,0.0,20,Clouds,few clouds,3240
+2018-07-09 20:00:00,None,29.54,0.0,0.0,1,Clear,sky is clear,2861
+2018-07-09 21:00:00,None,27.67,0.0,0.0,5,Clear,sky is clear,2633
+2018-07-09 22:00:00,None,25.15,0.0,0.0,5,Haze,haze,2071
+2018-07-09 23:00:00,None,23.0,0.0,0.0,1,Clear,sky is clear,1189
+2018-07-10 00:00:00,None,21.15,0.0,0.0,1,Clear,sky is clear,688
+2018-07-10 01:00:00,None,19.75,0.0,0.0,1,Clear,sky is clear,389
+2018-07-10 02:00:00,None,18.44,0.0,0.0,1,Clear,sky is clear,295
+2018-07-10 03:00:00,None,18.27,0.0,0.0,1,Fog,fog,364
+2018-07-10 04:00:00,None,17.88,0.0,0.0,1,Mist,mist,898
+2018-07-10 05:00:00,None,17.01,0.0,0.0,1,Mist,mist,3137
+2018-07-10 06:00:00,None,16.64,0.0,0.0,1,Clear,sky is clear,5886
+2018-07-10 07:00:00,None,17.22,0.0,0.0,1,Clear,sky is clear,6134
+2018-07-10 08:00:00,None,19.79,0.0,0.0,75,Clouds,broken clouds,5786
+2018-07-10 09:00:00,None,21.4,0.0,0.0,75,Clouds,broken clouds,4843
+2018-07-10 10:00:00,None,22.0,0.0,0.0,75,Rain,light rain,4442
+2018-07-10 11:00:00,None,22.26,0.0,0.0,75,Rain,light rain,4586
+2018-07-10 12:00:00,None,22.76,0.0,0.0,90,Rain,light rain,4865
+2018-07-10 13:00:00,None,23.53,0.0,0.0,75,Rain,light rain,4719
+2018-07-10 14:00:00,None,25.49,0.0,0.0,75,Clouds,broken clouds,4789
+2018-07-10 15:00:00,None,27.07,0.0,0.0,1,Clear,sky is clear,5681
+2018-07-10 16:00:00,None,28.13,0.0,0.0,40,Clouds,scattered clouds,6566
+2018-07-10 17:00:00,None,28.57,0.0,0.0,40,Clouds,scattered clouds,6081
+2018-07-10 18:00:00,None,28.65,0.0,0.0,40,Clouds,scattered clouds,4404
+2018-07-10 19:00:00,None,28.39,0.0,0.0,5,Clear,sky is clear,3219
+2018-07-10 20:00:00,None,27.23,0.0,0.0,5,Clear,sky is clear,3053
+2018-07-10 21:00:00,None,25.61,0.0,0.0,20,Clouds,few clouds,3060
+2018-07-10 22:00:00,None,23.74,0.0,0.0,20,Clouds,few clouds,2203
+2018-07-10 23:00:00,None,22.6,0.0,0.0,1,Clear,sky is clear,1311
+2018-07-11 00:00:00,None,21.74,0.0,0.0,1,Clear,sky is clear,661
+2018-07-11 01:00:00,None,20.94,0.0,0.0,1,Clear,sky is clear,401
+2018-07-11 02:00:00,None,20.28,0.0,0.0,1,Clear,sky is clear,321
+2018-07-11 03:00:00,None,19.94,0.0,0.0,1,Mist,mist,384
+2018-07-11 04:00:00,None,20.0,0.0,0.0,1,Clear,sky is clear,948
+2018-07-11 05:00:00,None,19.68,0.0,0.0,1,Clear,sky is clear,3193
+2018-07-11 06:00:00,None,19.74,0.0,0.0,1,Clear,sky is clear,5179
+2018-07-11 07:00:00,None,20.77,0.0,0.0,40,Clouds,scattered clouds,6295
+2018-07-11 08:00:00,None,22.21,0.0,0.0,40,Clouds,scattered clouds,5930
+2018-07-11 09:00:00,None,23.85,0.0,0.0,75,Clouds,broken clouds,5025
+2018-07-11 10:00:00,None,24.86,0.0,0.0,75,Clouds,broken clouds,4829
+2018-07-11 11:00:00,None,25.66,0.0,0.0,75,Clouds,broken clouds,5052
+2018-07-11 12:00:00,None,27.39,0.0,0.0,75,Clouds,broken clouds,4974
+2018-07-11 13:00:00,None,29.0,0.0,0.0,75,Clouds,broken clouds,4779
+2018-07-11 14:00:00,None,30.2,0.0,0.0,1,Clear,sky is clear,4974
+2018-07-11 15:00:00,None,30.93,0.0,0.0,75,Clouds,broken clouds,5817
+2018-07-11 16:00:00,None,31.8,0.0,0.0,75,Clouds,broken clouds,6522
+2018-07-11 17:00:00,None,31.64,0.0,0.0,40,Clouds,scattered clouds,5935
+2018-07-11 18:00:00,None,31.0,0.0,0.0,75,Clouds,broken clouds,4568
+2018-07-11 19:00:00,None,30.57,0.0,0.0,75,Clouds,broken clouds,3412
+2018-07-11 20:00:00,None,30.0,0.0,0.0,75,Clouds,broken clouds,3033
+2018-07-11 21:00:00,None,28.78,0.0,0.0,75,Thunderstorm,proximity thunderstorm,2687
+2018-07-11 22:00:00,None,28.36,0.0,0.0,75,Rain,moderate rain,1960
+2018-07-11 23:00:00,None,27.67,0.0,0.0,1,Clear,sky is clear,1294
+2018-07-12 00:00:00,None,27.29,0.0,0.0,1,Clear,sky is clear,699
+2018-07-12 01:00:00,None,26.67,0.0,0.0,1,Clear,sky is clear,408
+2018-07-12 02:00:00,None,26.36,0.0,0.0,1,Clear,sky is clear,296
+2018-07-12 03:00:00,None,25.87,0.0,0.0,1,Clear,sky is clear,364
+2018-07-12 04:00:00,None,25.47,0.0,0.0,1,Thunderstorm,proximity thunderstorm,940
+2018-07-12 05:00:00,None,24.77,0.0,0.0,1,Clear,sky is clear,3070
+2018-07-12 06:00:00,None,24.57,0.0,0.0,1,Thunderstorm,thunderstorm with light rain,5702
+2018-07-12 07:00:00,None,24.29,0.0,0.0,1,Clear,sky is clear,6456
+2018-07-12 08:00:00,None,24.47,0.0,0.0,75,Rain,light rain,5583
+2018-07-12 09:00:00,None,24.93,0.0,0.0,75,Thunderstorm,proximity thunderstorm,4958
+2018-07-12 10:00:00,None,25.8,0.0,0.0,90,Thunderstorm,proximity thunderstorm,4610
+2018-07-12 11:00:00,None,27.43,0.0,0.0,90,Thunderstorm,proximity thunderstorm,4848
+2018-07-12 12:00:00,None,28.21,0.0,0.0,90,Rain,light rain,4891
+2018-07-12 13:00:00,None,29.21,0.0,0.0,75,Clouds,broken clouds,5188
+2018-07-12 14:00:00,None,30.78,0.0,0.0,75,Haze,haze,5139
+2018-07-12 15:00:00,None,31.71,0.0,0.0,1,Clear,sky is clear,5743
+2018-07-12 16:00:00,None,32.56,0.0,0.0,75,Clouds,broken clouds,6612
+2018-07-12 17:00:00,None,32.07,0.0,0.0,1,Thunderstorm,proximity thunderstorm,5795
+2018-07-12 18:00:00,None,27.67,0.0,0.0,90,Mist,mist,3890
+2018-07-12 19:00:00,None,23.43,0.0,0.0,75,Rain,heavy intensity rain,3237
+2018-07-12 20:00:00,None,23.22,0.0,0.0,40,Mist,mist,2727
+2018-07-12 21:00:00,None,23.0,0.0,0.0,75,Thunderstorm,thunderstorm with light rain,2497
+2018-07-12 22:00:00,None,22.79,0.0,0.0,90,Rain,light rain,1870
+2018-07-12 23:00:00,None,22.72,0.0,0.0,40,Mist,mist,1320
+2018-07-13 00:00:00,None,22.57,0.0,0.0,20,Mist,mist,705
+2018-07-13 01:00:00,None,22.91,0.0,0.0,90,Mist,mist,439
+2018-07-13 02:00:00,None,22.57,0.0,0.0,90,Thunderstorm,proximity thunderstorm with rain,350
+2018-07-13 03:00:00,None,22.43,0.0,0.0,1,Thunderstorm,proximity thunderstorm with rain,373
+2018-07-13 04:00:00,None,22.07,0.0,0.0,40,Mist,mist,888
+2018-07-13 05:00:00,None,22.0,0.0,0.0,40,Mist,mist,2917
+2018-07-13 06:00:00,None,22.15,0.0,0.0,40,Rain,moderate rain,5268
+2018-07-13 07:00:00,None,22.0,0.0,0.0,90,Mist,mist,5994
+2018-07-13 08:00:00,None,22.13,0.0,0.0,75,Drizzle,light intensity drizzle,5288
+2018-07-13 09:00:00,None,22.27,0.0,0.0,90,Mist,mist,4543
+2018-07-13 10:00:00,None,22.07,0.0,0.0,90,Drizzle,light intensity drizzle,4392
+2018-07-13 11:00:00,None,22.07,0.0,0.0,40,Mist,mist,4740
+2018-07-13 12:00:00,None,22.5,0.0,0.0,40,Mist,mist,5123
+2018-07-13 13:00:00,None,23.4,0.0,0.0,90,Rain,moderate rain,5059
+2018-07-13 14:00:00,None,24.07,0.0,0.0,1,Rain,moderate rain,5363
+2018-07-13 15:00:00,None,24.74,0.0,0.0,40,Rain,light rain,5914
+2018-07-13 16:00:00,None,24.49,0.0,0.0,75,Rain,light rain,6153
+2018-07-13 17:00:00,None,25.4,0.0,0.0,75,Clouds,broken clouds,5257
+2018-07-13 18:00:00,None,26.79,0.0,0.0,75,Clouds,broken clouds,4664
+2018-07-13 19:00:00,None,26.8,0.0,0.0,75,Clouds,broken clouds,3664
+2018-07-13 20:00:00,None,26.74,0.0,0.0,1,Clear,sky is clear,3260
+2018-07-13 21:00:00,None,24.75,0.0,0.0,1,Clear,sky is clear,3064
+2018-07-13 22:00:00,None,23.28,0.0,0.0,40,Clouds,scattered clouds,2835
+2018-07-13 23:00:00,None,21.86,0.0,0.0,1,Mist,mist,1971
+2018-07-14 00:00:00,None,21.15,0.0,0.0,1,Mist,mist,1233
+2018-07-14 01:00:00,None,20.16,0.0,0.0,1,Fog,fog,696
+2018-07-14 02:00:00,None,19.86,0.0,0.0,1,Mist,mist,646
+2018-07-14 03:00:00,None,19.64,0.0,0.0,1,Mist,mist,437
+2018-07-14 04:00:00,None,18.69,0.0,0.0,90,Mist,mist,444
+2018-07-14 05:00:00,None,18.46,0.0,0.0,90,Fog,fog,858
+2018-07-14 06:00:00,None,17.83,0.0,0.0,1,Mist,mist,1422
+2018-07-14 07:00:00,None,18.85,0.0,0.0,20,Mist,mist,1991
+2018-07-14 08:00:00,None,20.54,0.0,0.0,90,Mist,mist,2714
+2018-07-14 09:00:00,None,23.0,0.0,0.0,1,Mist,mist,3471
+2018-07-14 10:00:00,None,24.92,0.0,0.0,5,Clear,sky is clear,3718
+2018-07-14 11:00:00,None,26.31,0.0,0.0,1,Clear,sky is clear,4213
+2018-07-14 12:00:00,None,27.66,0.0,0.0,40,Clouds,scattered clouds,4524
+2018-07-14 13:00:00,None,28.64,0.0,0.0,1,Clear,sky is clear,4218
+2018-07-14 14:00:00,None,29.36,0.0,0.0,40,Clouds,scattered clouds,4242
+2018-07-14 15:00:00,None,29.86,0.0,0.0,40,Clouds,scattered clouds,4306
+2018-07-14 16:00:00,None,30.0,0.0,0.0,40,Clouds,scattered clouds,4317
+2018-07-14 17:00:00,None,30.07,0.0,0.0,40,Clouds,scattered clouds,4354
+2018-07-14 18:00:00,None,30.0,0.0,0.0,40,Clouds,scattered clouds,4109
+2018-07-14 19:00:00,None,29.57,0.0,0.0,40,Clouds,scattered clouds,3446
+2018-07-14 20:00:00,None,28.64,0.0,0.0,20,Clouds,few clouds,3192
+2018-07-14 21:00:00,None,27.14,0.0,0.0,20,Clouds,few clouds,3272
+2018-07-14 22:00:00,None,24.47,0.0,0.0,5,Clear,sky is clear,3074
+2018-07-14 23:00:00,None,23.0,0.0,0.0,1,Clear,sky is clear,2275
+2018-07-15 00:00:00,None,22.23,0.0,0.0,1,Clear,sky is clear,1350
+2018-07-15 01:00:00,None,21.54,0.0,0.0,1,Mist,mist,826
+2018-07-15 02:00:00,None,20.78,0.0,0.0,1,Mist,mist,699
+2018-07-15 03:00:00,None,20.5,0.0,0.0,1,Mist,mist,435
+2018-07-15 04:00:00,None,20.4,0.0,0.0,1,Mist,mist,366
+2018-07-15 05:00:00,None,19.86,0.0,0.0,1,Mist,mist,508
+2018-07-15 06:00:00,None,19.69,0.0,0.0,1,Mist,mist,933
+2018-07-15 07:00:00,None,20.28,0.0,0.0,40,Mist,mist,1195
+2018-07-15 08:00:00,None,22.57,0.0,0.0,5,Mist,mist,1814
+2018-07-15 09:00:00,None,25.06,0.0,0.0,5,Clear,sky is clear,2911
+2018-07-15 10:00:00,None,26.57,0.0,0.0,1,Clear,sky is clear,3310
+2018-07-15 11:00:00,None,27.62,0.0,0.0,40,Clouds,scattered clouds,3655
+2018-07-15 12:00:00,None,28.46,0.0,0.0,75,Clouds,broken clouds,4245
+2018-07-15 13:00:00,None,28.77,0.0,0.0,1,Clear,sky is clear,4233
+2018-07-15 14:00:00,None,29.5,0.0,0.0,75,Clouds,broken clouds,4129
+2018-07-15 15:00:00,None,29.93,0.0,0.0,75,Clouds,broken clouds,4063
+2018-07-15 16:00:00,None,30.07,0.0,0.0,75,Clouds,broken clouds,4438
+2018-07-15 17:00:00,None,30.07,0.0,0.0,75,Clouds,broken clouds,4321
+2018-07-15 18:00:00,None,29.54,0.0,0.0,1,Clear,sky is clear,3836
+2018-07-15 19:00:00,None,28.29,0.0,0.0,75,Clouds,broken clouds,3535
+2018-07-15 20:00:00,None,26.71,0.0,0.0,75,Clouds,broken clouds,3015
+2018-07-15 21:00:00,None,24.93,0.0,0.0,75,Clouds,broken clouds,2671
+2018-07-15 22:00:00,None,23.33,0.0,0.0,75,Clouds,broken clouds,2009
+2018-07-15 23:00:00,None,22.69,0.0,0.0,1,Clear,sky is clear,1244
+2018-07-16 00:00:00,None,21.69,0.0,0.0,1,Clear,sky is clear,721
+2018-07-16 01:00:00,None,20.27,0.0,0.0,1,Clear,sky is clear,458
+2018-07-16 02:00:00,None,19.6,0.0,0.0,1,Clear,sky is clear,297
+2018-07-16 03:00:00,None,18.6,0.0,0.0,1,Clear,sky is clear,368
+2018-07-16 04:00:00,None,17.93,0.0,0.0,1,Clear,sky is clear,935
+2018-07-16 05:00:00,None,17.54,0.0,0.0,1,Clear,sky is clear,3048
+2018-07-16 06:00:00,None,16.36,0.0,0.0,1,Clear,sky is clear,5593
+2018-07-16 07:00:00,None,16.78,0.0,0.0,5,Clear,sky is clear,5793
+2018-07-16 08:00:00,None,18.84,0.0,0.0,1,Clear,sky is clear,5647
+2018-07-16 09:00:00,None,21.07,0.0,0.0,1,Clear,sky is clear,4603
+2018-07-16 10:00:00,None,23.0,0.0,0.0,1,Clear,sky is clear,4346
+2018-07-16 11:00:00,None,24.93,0.0,0.0,5,Clear,sky is clear,4504
+2018-07-16 12:00:00,None,26.36,0.0,0.0,1,Clear,sky is clear,4588
+2018-07-16 13:00:00,None,27.0,0.0,0.0,1,Clear,sky is clear,4558
+2018-07-16 14:00:00,None,28.0,0.0,0.0,1,Clear,sky is clear,4794
+2018-07-16 15:00:00,None,28.36,0.0,0.0,40,Clouds,scattered clouds,5558
+2018-07-16 16:00:00,None,28.33,0.0,0.0,40,Clouds,scattered clouds,6269
+2018-07-16 17:00:00,None,28.57,0.0,0.0,1,Clear,sky is clear,5708
+2018-07-16 18:00:00,None,28.29,0.0,0.0,40,Clouds,scattered clouds,4203
+2018-07-16 19:00:00,None,27.86,0.0,0.0,40,Clouds,scattered clouds,3277
+2018-07-16 20:00:00,None,27.07,0.0,0.0,20,Clouds,few clouds,2900
+2018-07-16 21:00:00,None,25.36,0.0,0.0,1,Clear,sky is clear,2424
+2018-07-16 22:00:00,None,23.64,0.0,0.0,40,Clouds,scattered clouds,1965
+2018-07-16 23:00:00,None,22.2,0.0,0.0,40,Clouds,scattered clouds,1096
+2018-07-17 00:00:00,None,21.43,0.0,0.0,40,Clouds,scattered clouds,595
+2018-07-17 01:00:00,None,20.85,0.0,0.0,40,Clouds,scattered clouds,407
+2018-07-17 02:00:00,None,19.23,0.0,0.0,40,Clouds,scattered clouds,274
+2018-07-17 03:00:00,None,19.0,0.0,0.0,1,Clear,sky is clear,356
+2018-07-17 04:00:00,None,18.32,0.0,0.0,1,Clear,sky is clear,930
+2018-07-17 05:00:00,None,16.86,0.0,0.0,1,Clear,sky is clear,3171
+2018-07-17 06:00:00,None,16.07,0.0,0.0,1,Clear,sky is clear,5870
+2018-07-17 07:00:00,None,16.61,0.0,0.0,20,Clouds,few clouds,6417
+2018-07-17 08:00:00,None,18.46,0.0,0.0,20,Clouds,few clouds,5455
+2018-07-17 09:00:00,None,20.14,0.0,0.0,20,Clouds,few clouds,5030
+2018-07-17 10:00:00,None,21.54,0.0,0.0,1,Clear,sky is clear,4346
+2018-07-17 11:00:00,None,22.6,0.0,0.0,40,Clouds,scattered clouds,4540
+2018-07-17 12:00:00,None,23.43,0.0,0.0,40,Clouds,scattered clouds,4952
+2018-07-17 13:00:00,None,24.0,0.0,0.0,40,Clouds,scattered clouds,4576
+2018-07-17 14:00:00,None,24.87,0.0,0.0,40,Clouds,scattered clouds,5011
+2018-07-17 15:00:00,None,25.27,0.0,0.0,40,Clouds,scattered clouds,5573
+2018-07-17 16:00:00,None,26.07,0.0,0.0,20,Clouds,few clouds,6358
+2018-07-17 17:00:00,None,26.0,0.0,0.0,20,Clouds,few clouds,5698
+2018-07-17 18:00:00,None,26.0,0.0,0.0,1,Clear,sky is clear,4360
+2018-07-17 19:00:00,None,25.94,0.0,0.0,1,Clear,sky is clear,3337
+2018-07-17 20:00:00,None,25.29,0.0,0.0,20,Clouds,few clouds,3113
+2018-07-17 21:00:00,None,23.07,0.0,0.0,20,Clouds,few clouds,2754
+2018-07-17 22:00:00,None,20.61,0.0,0.0,20,Clouds,few clouds,2209
+2018-07-17 23:00:00,None,18.94,0.0,0.0,1,Clear,sky is clear,1242
+2018-07-18 00:00:00,None,18.34,0.0,0.0,1,Clear,sky is clear,657
+2018-07-18 01:00:00,None,17.21,0.0,0.0,1,Clear,sky is clear,410
+2018-07-18 02:00:00,None,16.14,0.0,0.0,1,Clear,sky is clear,313
+2018-07-18 03:00:00,None,16.4,0.0,0.0,1,Clear,sky is clear,377
+2018-07-18 04:00:00,None,15.74,0.0,0.0,1,Clear,sky is clear,894
+2018-07-18 05:00:00,None,15.34,0.0,0.0,1,Clear,sky is clear,3189
+2018-07-18 06:00:00,None,15.14,0.0,0.0,1,Clear,sky is clear,5769
+2018-07-18 07:00:00,None,15.47,0.0,0.0,40,Clouds,scattered clouds,6200
+2018-07-18 08:00:00,None,18.29,0.0,0.0,1,Clear,sky is clear,5696
+2018-07-18 09:00:00,None,20.79,0.0,0.0,1,Clear,sky is clear,5129
+2018-07-18 10:00:00,None,22.8,0.0,0.0,75,Clouds,broken clouds,4560
+2018-07-18 11:00:00,None,24.4,0.0,0.0,75,Clouds,broken clouds,4752
+2018-07-18 12:00:00,None,25.4,0.0,0.0,75,Clouds,broken clouds,4916
+2018-07-18 13:00:00,None,26.29,0.0,0.0,75,Clouds,broken clouds,4714
+2018-07-18 14:00:00,None,26.6,0.0,0.0,75,Clouds,broken clouds,5138
+2018-07-18 15:00:00,None,26.93,0.0,0.0,75,Clouds,broken clouds,5677
+2018-07-18 16:00:00,None,26.8,0.0,0.0,75,Clouds,broken clouds,6606
+2018-07-18 17:00:00,None,26.93,0.0,0.0,75,Clouds,broken clouds,6084
+2018-07-18 18:00:00,None,26.79,0.0,0.0,1,Clear,sky is clear,4941
+2018-07-18 19:00:00,None,26.14,0.0,0.0,75,Clouds,broken clouds,3461
+2018-07-18 20:00:00,None,25.53,0.0,0.0,75,Clouds,broken clouds,3177
+2018-07-18 21:00:00,None,23.74,0.0,0.0,75,Clouds,broken clouds,2949
+2018-07-18 22:00:00,None,22.13,0.0,0.0,75,Clouds,broken clouds,2200
+2018-07-18 23:00:00,None,21.79,0.0,0.0,1,Clear,sky is clear,1271
+2018-07-19 00:00:00,None,20.73,0.0,0.0,1,Clear,sky is clear,697
+2018-07-19 01:00:00,None,20.34,0.0,0.0,1,Clear,sky is clear,423
+2018-07-19 02:00:00,None,19.94,0.0,0.0,1,Clear,sky is clear,303
+2018-07-19 03:00:00,None,19.47,0.0,0.0,1,Clear,sky is clear,369
+2018-07-19 04:00:00,None,19.58,0.0,0.0,1,Clear,sky is clear,896
+2018-07-19 05:00:00,None,19.44,0.0,0.0,1,Clear,sky is clear,3110
+2018-07-19 06:00:00,None,19.51,0.0,0.0,1,Clear,sky is clear,5752
+2018-07-19 07:00:00,None,20.08,0.0,0.0,1,Clear,sky is clear,6246
+2018-07-19 08:00:00,None,21.07,0.0,0.0,1,Rain,light rain,5702
+2018-07-19 09:00:00,None,21.86,0.0,0.0,90,Rain,moderate rain,4855
+2018-07-19 10:00:00,None,22.13,0.0,0.0,75,Mist,mist,4492
+2018-07-19 11:00:00,None,22.13,0.0,0.0,90,Drizzle,light intensity drizzle,4677
+2018-07-19 12:00:00,None,21.14,0.0,0.0,90,Rain,moderate rain,4861
+2018-07-19 13:00:00,None,21.26,0.0,0.0,90,Rain,moderate rain,4734
+2018-07-19 14:00:00,None,21.5,0.0,0.0,90,Rain,light rain,5135
+2018-07-19 15:00:00,None,21.5,0.0,0.0,90,Rain,light rain,5704
+2018-07-19 16:00:00,None,20.93,0.0,0.0,90,Rain,moderate rain,6459
+2018-07-19 17:00:00,None,20.79,0.0,0.0,90,Drizzle,drizzle,5872
+2018-07-19 18:00:00,None,20.07,0.0,0.0,90,Rain,heavy intensity rain,4497
+2018-07-19 19:00:00,None,19.29,0.0,0.0,90,Rain,light rain,3419
+2018-07-19 20:00:00,None,19.07,0.0,0.0,90,Rain,light rain,2991
+2018-07-19 21:00:00,None,18.4,0.0,0.0,90,Clouds,overcast clouds,2613
+2018-07-19 22:00:00,None,18.27,0.0,0.0,90,Rain,light rain,2282
+2018-07-19 23:00:00,None,18.27,0.0,0.0,90,Rain,moderate rain,1454
+2018-07-20 00:00:00,None,18.36,0.0,0.0,90,Rain,light rain,693
+2018-07-20 01:00:00,None,18.2,0.0,0.0,90,Drizzle,drizzle,460
+2018-07-20 02:00:00,None,18.36,0.0,0.0,90,Rain,heavy intensity rain,360
+2018-07-20 03:00:00,None,18.0,0.0,0.0,90,Mist,mist,376
+2018-07-20 04:00:00,None,18.0,0.0,0.0,90,Mist,mist,873
+2018-07-20 05:00:00,None,18.2,0.0,0.0,90,Mist,mist,2822
+2018-07-20 06:00:00,None,18.2,0.0,0.0,90,Rain,moderate rain,5266
+2018-07-20 07:00:00,None,18.4,0.0,0.0,90,Rain,moderate rain,5821
+2018-07-20 08:00:00,None,18.6,0.0,0.0,90,Drizzle,drizzle,5339
+2018-07-20 09:00:00,None,18.64,0.0,0.0,90,Rain,light rain,4816
+2018-07-20 10:00:00,None,19.07,0.0,0.0,90,Rain,light rain,4592
+2018-07-20 11:00:00,None,20.35,0.0,0.0,75,Rain,light rain,4823
+2018-07-20 12:00:00,None,21.86,0.0,0.0,75,Drizzle,light intensity drizzle,5253
+2018-07-20 13:00:00,None,23.21,0.0,0.0,75,Rain,light rain,5169
+2018-07-20 14:00:00,None,24.26,0.0,0.0,75,Rain,light rain,5413
+2018-07-20 15:00:00,None,25.27,0.0,0.0,75,Rain,light rain,5602
+2018-07-20 16:00:00,None,25.87,0.0,0.0,75,Clouds,broken clouds,6086
+2018-07-20 17:00:00,None,25.46,0.0,0.0,75,Clouds,broken clouds,4987
+2018-07-20 18:00:00,None,24.47,0.0,0.0,75,Rain,moderate rain,4465
+2018-07-20 19:00:00,None,22.41,0.0,0.0,90,Rain,moderate rain,3574
+2018-07-20 20:00:00,None,20.79,0.0,0.0,75,Rain,light rain,3124
+2018-07-20 21:00:00,None,20.13,0.0,0.0,75,Rain,light rain,3121
+2018-07-20 22:00:00,None,19.57,0.0,0.0,75,Clouds,broken clouds,3032
+2018-07-20 23:00:00,None,19.07,0.0,0.0,40,Clouds,scattered clouds,2030
+2018-07-21 00:00:00,None,18.53,0.0,0.0,1,Clear,sky is clear,1235
+2018-07-21 01:00:00,None,18.36,0.0,0.0,1,Clear,sky is clear,781
+2018-07-21 02:00:00,None,17.93,0.0,0.0,75,Clouds,broken clouds,648
+2018-07-21 03:00:00,None,17.71,0.0,0.0,40,Clouds,scattered clouds,418
+2018-07-21 04:00:00,None,17.57,0.0,0.0,1,Clear,sky is clear,478
+2018-07-21 05:00:00,None,17.07,0.0,0.0,1,Clear,sky is clear,903
+2018-07-21 06:00:00,None,16.93,0.0,0.0,1,Clear,sky is clear,1500
+2018-07-21 07:00:00,None,16.93,0.0,0.0,5,Mist,mist,2236
+2018-07-21 08:00:00,None,18.13,0.0,0.0,1,Clear,sky is clear,3031
+2018-07-21 09:00:00,None,19.86,0.0,0.0,5,Clear,sky is clear,3883
+2018-07-21 10:00:00,None,21.28,0.0,0.0,1,Clear,sky is clear,4045
+2018-07-21 11:00:00,None,22.71,0.0,0.0,1,Clear,sky is clear,4418
+2018-07-21 12:00:00,None,23.93,0.0,0.0,75,Clouds,broken clouds,4505
+2018-07-21 13:00:00,None,24.93,0.0,0.0,75,Clouds,broken clouds,4644
+2018-07-21 14:00:00,None,25.73,0.0,0.0,40,Clouds,scattered clouds,4796
+2018-07-21 15:00:00,None,26.27,0.0,0.0,75,Clouds,broken clouds,4674
+2018-07-21 16:00:00,None,26.47,0.0,0.0,75,Clouds,broken clouds,4788
+2018-07-21 17:00:00,None,26.79,0.0,0.0,75,Clouds,broken clouds,4562
+2018-07-21 18:00:00,None,26.87,0.0,0.0,40,Clouds,scattered clouds,4253
+2018-07-21 19:00:00,None,26.5,0.0,0.0,40,Clouds,scattered clouds,3815
+2018-07-21 20:00:00,None,25.8,0.0,0.0,75,Clouds,broken clouds,3434
+2018-07-21 21:00:00,None,24.4,0.0,0.0,20,Clouds,few clouds,3435
+2018-07-21 22:00:00,None,22.74,0.0,0.0,20,Clouds,few clouds,3131
+2018-07-21 23:00:00,None,21.67,0.0,0.0,1,Clear,sky is clear,2292
+2018-07-22 00:00:00,None,20.8,0.0,0.0,1,Clear,sky is clear,1408
+2018-07-22 01:00:00,None,20.07,0.0,0.0,1,Clear,sky is clear,969
+2018-07-22 02:00:00,None,19.36,0.0,0.0,1,Clear,sky is clear,749
+2018-07-22 03:00:00,None,18.79,0.0,0.0,1,Clear,sky is clear,344
+2018-07-22 04:00:00,None,18.14,0.0,0.0,1,Clear,sky is clear,355
+2018-07-22 05:00:00,None,17.53,0.0,0.0,40,Clouds,scattered clouds,525
+2018-07-22 06:00:00,None,17.07,0.0,0.0,90,Clouds,overcast clouds,902
+2018-07-22 07:00:00,None,17.2,0.0,0.0,75,Clouds,broken clouds,1297
+2018-07-22 08:00:00,None,17.57,0.0,0.0,90,Clouds,overcast clouds,2009
+2018-07-22 09:00:00,None,18.0,0.0,0.0,75,Clouds,broken clouds,2927
+2018-07-22 10:00:00,None,19.07,0.0,0.0,40,Clouds,scattered clouds,3711
+2018-07-22 11:00:00,None,20.92,0.0,0.0,40,Clouds,scattered clouds,4021
+2018-07-22 12:00:00,None,21.71,0.0,0.0,1,Clear,sky is clear,4250
+2018-07-22 13:00:00,None,23.5,0.0,0.0,1,Clear,sky is clear,4491
+2018-07-22 14:00:00,None,24.53,0.0,0.0,40,Clouds,scattered clouds,4463
+2018-07-22 15:00:00,None,25.5,0.0,0.0,40,Clouds,scattered clouds,4657
+2018-07-22 16:00:00,None,26.2,0.0,0.0,40,Clouds,scattered clouds,4875
+2018-07-22 17:00:00,None,26.67,0.0,0.0,40,Clouds,scattered clouds,4657
+2018-07-22 18:00:00,None,26.73,0.0,0.0,40,Clouds,scattered clouds,4098
+2018-07-22 19:00:00,None,26.33,0.0,0.0,40,Clouds,scattered clouds,3661
+2018-07-22 20:00:00,None,25.47,0.0,0.0,20,Clouds,few clouds,3135
+2018-07-22 21:00:00,None,23.67,0.0,0.0,20,Clouds,few clouds,2803
+2018-07-22 22:00:00,None,21.67,0.0,0.0,20,Clouds,few clouds,2224
+2018-07-22 23:00:00,None,20.4,0.0,0.0,1,Clear,sky is clear,1397
+2018-07-23 00:00:00,None,19.67,0.0,0.0,1,Clear,sky is clear,714
+2018-07-23 01:00:00,None,18.54,0.0,0.0,1,Mist,mist,402
+2018-07-23 02:00:00,None,18.01,0.0,0.0,1,Mist,mist,354
+2018-07-23 03:00:00,None,17.07,0.0,0.0,1,Fog,fog,355
+2018-07-23 04:00:00,None,16.54,0.0,0.0,1,Mist,mist,957
+2018-07-23 05:00:00,None,16.67,0.0,0.0,1,Mist,mist,3008
+2018-07-23 06:00:00,None,16.47,0.0,0.0,1,Mist,mist,5617
+2018-07-23 07:00:00,None,16.8,0.0,0.0,1,Mist,mist,6306
+2018-07-23 08:00:00,None,18.07,0.0,0.0,40,Mist,mist,5522
+2018-07-23 09:00:00,None,20.13,0.0,0.0,40,Clouds,scattered clouds,4735
+2018-07-23 10:00:00,None,21.85,0.0,0.0,40,Clouds,scattered clouds,4209
+2018-07-23 11:00:00,None,24.06,0.0,0.0,20,Clouds,few clouds,4485
+2018-07-23 12:00:00,None,25.53,0.0,0.0,75,Clouds,broken clouds,4800
+2018-07-23 13:00:00,None,26.13,0.0,0.0,90,Clouds,overcast clouds,4475
+2018-07-23 14:00:00,None,26.73,0.0,0.0,90,Clouds,overcast clouds,4677
+2018-07-23 15:00:00,None,26.79,0.0,0.0,90,Clouds,overcast clouds,5413
+2018-07-23 16:00:00,None,27.46,0.0,0.0,75,Clouds,broken clouds,6317
+2018-07-23 17:00:00,None,27.4,0.0,0.0,75,Clouds,broken clouds,5701
+2018-07-23 18:00:00,None,27.92,0.0,0.0,75,Clouds,broken clouds,4293
+2018-07-23 19:00:00,None,27.67,0.0,0.0,40,Clouds,scattered clouds,3143
+2018-07-23 20:00:00,None,26.87,0.0,0.0,40,Clouds,scattered clouds,2833
+2018-07-23 21:00:00,None,25.0,0.0,0.0,20,Clouds,few clouds,2492
+2018-07-23 22:00:00,None,22.87,0.0,0.0,5,Clear,sky is clear,1690
+2018-07-23 23:00:00,None,21.8,0.0,0.0,1,Clear,sky is clear,1182
+2018-07-24 00:00:00,None,20.73,0.0,0.0,1,Clear,sky is clear,638
+2018-07-24 01:00:00,None,20.07,0.0,0.0,1,Clear,sky is clear,391
+2018-07-24 02:00:00,None,19.14,0.0,0.0,1,Clear,sky is clear,297
+2018-07-24 03:00:00,None,18.27,0.0,0.0,1,Clear,sky is clear,390
+2018-07-24 04:00:00,None,17.54,0.0,0.0,1,Clear,sky is clear,891
+2018-07-24 05:00:00,None,16.67,0.0,0.0,1,Clear,sky is clear,3184
+2018-07-24 06:00:00,None,16.5,0.0,0.0,1,Clear,sky is clear,5782
+2018-07-24 07:00:00,None,16.79,0.0,0.0,5,Clear,sky is clear,6409
+2018-07-24 08:00:00,None,18.73,0.0,0.0,5,Clear,sky is clear,5658
+2018-07-24 09:00:00,None,21.13,0.0,0.0,1,Clear,sky is clear,4984
+2018-07-24 10:00:00,None,23.13,0.0,0.0,5,Clear,sky is clear,4386
+2018-07-24 11:00:00,None,24.28,0.0,0.0,20,Clouds,few clouds,4634
+2018-07-24 12:00:00,None,25.27,0.0,0.0,40,Clouds,scattered clouds,4805
+2018-07-24 13:00:00,None,26.43,0.0,0.0,20,Clouds,few clouds,4664
+2018-07-24 14:00:00,None,27.07,0.0,0.0,20,Clouds,few clouds,4944
+2018-07-24 15:00:00,None,27.29,0.0,0.0,1,Clear,sky is clear,5699
+2018-07-24 16:00:00,None,28.0,0.0,0.0,0,Clear,Sky is Clear,6558
+2018-07-24 17:00:00,None,28.28,0.0,0.0,20,Clouds,few clouds,5636
+2018-07-24 18:00:00,None,28.0,0.0,0.0,5,Clear,sky is clear,4430
+2018-07-24 19:00:00,None,27.46,0.0,0.0,5,Clear,sky is clear,3371
+2018-07-24 20:00:00,None,26.47,0.0,0.0,5,Clear,sky is clear,3266
+2018-07-24 21:00:00,None,24.67,0.0,0.0,5,Clear,sky is clear,2727
+2018-07-24 22:00:00,None,22.47,0.0,0.0,5,Clear,sky is clear,2178
+2018-07-24 23:00:00,None,20.87,0.0,0.0,1,Clear,sky is clear,1269
+2018-07-25 00:00:00,None,20.0,0.0,0.0,1,Clear,sky is clear,664
+2018-07-25 01:00:00,None,19.27,0.0,0.0,1,Clear,sky is clear,388
+2018-07-25 02:00:00,None,18.08,0.0,0.0,1,Clear,sky is clear,290
+2018-07-25 03:00:00,None,17.64,0.0,0.0,1,Clear,sky is clear,372
+2018-07-25 04:00:00,None,17.21,0.0,0.0,1,Clear,sky is clear,955
+2018-07-25 05:00:00,None,17.34,0.0,0.0,1,Clear,sky is clear,3121
+2018-07-25 06:00:00,None,17.31,0.0,0.0,1,Clear,sky is clear,5926
+2018-07-25 07:00:00,None,17.5,0.0,0.0,40,Clouds,scattered clouds,6595
+2018-07-25 08:00:00,None,19.0,0.0,0.0,90,Rain,light rain,5651
+2018-07-25 09:00:00,None,20.13,0.0,0.0,90,Rain,light rain,4974
+2018-07-25 10:00:00,None,20.8,0.0,0.0,90,Rain,light rain,4545
+2018-07-25 11:00:00,None,21.47,0.0,0.0,90,Rain,light rain,4879
+2018-07-25 12:00:00,None,22.66,0.0,0.0,75,Rain,light rain,4799
+2018-07-25 13:00:00,None,24.26,0.0,0.0,75,Rain,light rain,4860
+2018-07-25 14:00:00,None,25.86,0.0,0.0,75,Clouds,broken clouds,5032
+2018-07-25 15:00:00,None,26.13,0.0,0.0,75,Rain,proximity shower rain,5826
+2018-07-25 16:00:00,None,25.44,0.0,0.0,75,Rain,proximity shower rain,6668
+2018-07-25 17:00:00,None,25.07,0.0,0.0,40,Rain,proximity shower rain,6108
+2018-07-25 18:00:00,None,24.36,0.0,0.0,75,Clouds,broken clouds,4459
+2018-07-25 19:00:00,None,23.93,0.0,0.0,75,Clouds,broken clouds,3473
+2018-07-25 20:00:00,None,23.07,0.0,0.0,20,Clouds,few clouds,3053
+2018-07-25 21:00:00,None,21.67,0.0,0.0,5,Clear,sky is clear,3072
+2018-07-25 22:00:00,None,20.27,0.0,0.0,5,Clear,sky is clear,2422
+2018-07-25 23:00:00,None,19.2,0.0,0.0,1,Clear,sky is clear,1922
+2018-07-26 00:00:00,None,18.13,0.0,0.0,1,Clear,sky is clear,750
+2018-07-26 01:00:00,None,17.56,0.0,0.0,1,Clear,sky is clear,411
+2018-07-26 02:00:00,None,17.15,0.0,0.0,1,Clear,sky is clear,306
+2018-07-26 03:00:00,None,16.5,0.0,0.0,1,Clear,sky is clear,409
+2018-07-26 04:00:00,None,16.36,0.0,0.0,90,Clouds,overcast clouds,911
+2018-07-26 05:00:00,None,15.6,0.0,0.0,1,Clear,sky is clear,3147
+2018-07-26 06:00:00,None,15.33,0.0,0.0,1,Clear,sky is clear,5813
+2018-07-26 07:00:00,None,15.43,0.0,0.0,1,Clear,sky is clear,6299
+2018-07-26 08:00:00,None,16.14,0.0,0.0,75,Clouds,broken clouds,5866
+2018-07-26 09:00:00,None,16.4,0.0,0.0,90,Clouds,overcast clouds,4925
+2018-07-26 10:00:00,None,17.0,0.0,0.0,90,Clouds,overcast clouds,4390
+2018-07-26 11:00:00,None,17.5,0.0,0.0,90,Clouds,overcast clouds,4654
+2018-07-26 12:00:00,None,18.14,0.0,0.0,90,Clouds,overcast clouds,4806
+2018-07-26 13:00:00,None,18.86,0.0,0.0,90,Rain,light rain,5029
+2018-07-26 14:00:00,None,19.07,0.0,0.0,75,Drizzle,light intensity drizzle,5264
+2018-07-26 15:00:00,None,19.71,0.0,0.0,75,Rain,moderate rain,5752
+2018-07-26 16:00:00,None,20.5,0.0,0.0,75,Rain,proximity shower rain,6566
+2018-07-26 17:00:00,None,20.07,0.0,0.0,75,Rain,proximity shower rain,5905
+2018-07-26 18:00:00,None,19.6,0.0,0.0,75,Rain,proximity shower rain,4555
+2018-07-26 19:00:00,None,19.6,0.0,0.0,40,Rain,proximity shower rain,3707
+2018-07-26 20:00:00,None,19.07,0.0,0.0,75,Rain,light rain,3154
+2018-07-26 21:00:00,None,18.43,0.0,0.0,40,Clouds,scattered clouds,3206
+2018-07-26 22:00:00,None,17.73,0.0,0.0,75,Clouds,broken clouds,2959
+2018-07-26 23:00:00,None,17.29,0.0,0.0,90,Clouds,overcast clouds,1412
+2018-07-27 00:00:00,None,17.0,0.0,0.0,90,Clouds,overcast clouds,774
+2018-07-27 01:00:00,None,16.67,0.0,0.0,1,Clear,sky is clear,456
+2018-07-27 02:00:00,None,15.74,0.0,0.0,1,Clear,sky is clear,344
+2018-07-27 03:00:00,None,14.87,0.0,0.0,1,Clear,sky is clear,390
+2018-07-27 04:00:00,None,14.65,0.0,0.0,1,Clear,sky is clear,836
+2018-07-27 05:00:00,None,14.15,0.0,0.0,1,Clear,sky is clear,2945
+2018-07-27 06:00:00,None,13.29,0.0,0.0,1,Clear,sky is clear,5353
+2018-07-27 07:00:00,None,13.36,0.0,0.0,5,Clear,sky is clear,5950
+2018-07-27 08:00:00,None,14.78,0.0,0.0,5,Clear,sky is clear,5232
+2018-07-27 09:00:00,None,16.85,0.0,0.0,5,Clear,sky is clear,4674
+2018-07-27 10:00:00,None,18.64,0.0,0.0,1,Clear,sky is clear,4571
+2018-07-27 11:00:00,None,20.8,0.0,0.0,5,Clear,sky is clear,4813
+2018-07-27 12:00:00,None,22.21,0.0,0.0,75,Clouds,broken clouds,5121
+2018-07-27 13:00:00,None,23.13,0.0,0.0,40,Clouds,scattered clouds,5228
+2018-07-27 14:00:00,None,23.71,0.0,0.0,40,Clouds,scattered clouds,5400
+2018-07-27 15:00:00,None,24.13,0.0,0.0,40,Clouds,scattered clouds,5795
+2018-07-27 16:00:00,None,24.33,0.0,0.0,40,Clouds,scattered clouds,6254
+2018-07-27 17:00:00,None,24.67,0.0,0.0,40,Clouds,scattered clouds,5160
+2018-07-27 18:00:00,None,24.33,0.0,0.0,40,Clouds,scattered clouds,4303
+2018-07-27 19:00:00,None,23.86,0.0,0.0,40,Clouds,scattered clouds,3506
+2018-07-27 20:00:00,None,22.79,0.0,0.0,1,Clear,sky is clear,3184
+2018-07-27 21:00:00,None,20.94,0.0,0.0,1,Clear,sky is clear,3191
+2018-07-27 22:00:00,None,18.2,0.0,0.0,5,Clear,sky is clear,3112
+2018-07-27 23:00:00,None,16.87,0.0,0.0,1,Clear,sky is clear,2048
+2018-07-28 00:00:00,None,15.14,0.0,0.0,1,Clear,sky is clear,1225
+2018-07-28 01:00:00,None,14.15,0.0,0.0,1,Clear,sky is clear,871
+2018-07-28 02:00:00,None,13.58,0.0,0.0,1,Clear,sky is clear,581
+2018-07-28 03:00:00,None,13.14,0.0,0.0,1,Mist,mist,384
+2018-07-28 04:00:00,None,12.14,0.0,0.0,1,Mist,mist,451
+2018-07-28 05:00:00,None,12.29,0.0,0.0,1,Mist,mist,902
+2018-07-28 06:00:00,None,11.64,0.0,0.0,1,Clear,sky is clear,1530
+2018-07-28 07:00:00,None,11.71,0.0,0.0,1,Clear,sky is clear,1974
+2018-07-28 08:00:00,None,14.59,0.0,0.0,5,Clear,sky is clear,2713
+2018-07-28 09:00:00,None,17.92,0.0,0.0,1,Clear,sky is clear,3457
+2018-07-28 10:00:00,None,20.59,0.0,0.0,5,Clear,sky is clear,3639
+2018-07-28 11:00:00,None,22.43,0.0,0.0,1,Clear,sky is clear,4009
+2018-07-28 12:00:00,None,23.73,0.0,0.0,1,Clear,sky is clear,4158
+2018-07-28 13:00:00,None,24.2,0.0,0.0,75,Clouds,broken clouds,4229
+2018-07-28 14:00:00,None,25.08,0.0,0.0,40,Clouds,scattered clouds,4175
+2018-07-28 15:00:00,None,25.53,0.0,0.0,40,Clouds,scattered clouds,3948
+2018-07-28 16:00:00,None,25.67,0.0,0.0,40,Clouds,scattered clouds,3974
+2018-07-28 17:00:00,None,25.73,0.0,0.0,40,Clouds,scattered clouds,4007
+2018-07-28 18:00:00,None,25.72,0.0,0.0,75,Clouds,broken clouds,3657
+2018-07-28 19:00:00,None,23.94,0.0,0.0,90,Thunderstorm,proximity thunderstorm,3247
+2018-07-28 20:00:00,None,22.14,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2937
+2018-07-28 21:00:00,None,20.21,0.0,0.0,40,Rain,light rain,3001
+2018-07-28 22:00:00,None,18.57,0.0,0.0,40,Rain,light rain,3005
+2018-07-28 23:00:00,None,17.5,0.0,0.0,1,Clear,sky is clear,1968
+2018-07-29 00:00:00,None,16.29,0.0,0.0,1,Clear,sky is clear,1487
+2018-07-29 01:00:00,None,15.67,0.0,0.0,1,Mist,mist,924
+2018-07-29 02:00:00,None,14.93,0.0,0.0,1,Mist,mist,869
+2018-07-29 03:00:00,None,14.15,0.0,0.0,1,Clear,sky is clear,546
+2018-07-29 04:00:00,None,14.0,0.0,0.0,1,Mist,mist,378
+2018-07-29 05:00:00,None,13.14,0.0,0.0,1,Mist,mist,657
+2018-07-29 06:00:00,None,13.0,0.0,0.0,1,Mist,mist,1210
+2018-07-29 07:00:00,None,13.4,0.0,0.0,90,Mist,mist,1286
+2018-07-29 08:00:00,None,15.99,0.0,0.0,5,Fog,fog,1866
+2018-07-29 09:00:00,None,18.71,0.0,0.0,5,Fog,fog,2855
+2018-07-29 10:00:00,None,21.71,0.0,0.0,5,Clear,sky is clear,3500
+2018-07-29 11:00:00,None,23.46,0.0,0.0,1,Clear,sky is clear,3824
+2018-07-29 12:00:00,None,25.0,0.0,0.0,1,Clear,sky is clear,4016
+2018-07-29 13:00:00,None,25.93,0.0,0.0,40,Clouds,scattered clouds,4489
+2018-07-29 14:00:00,None,26.64,0.0,0.0,40,Clouds,scattered clouds,4435
+2018-07-29 15:00:00,None,26.67,0.0,0.0,20,Rain,proximity shower rain,4412
+2018-07-29 16:00:00,None,26.36,0.0,0.0,75,Haze,haze,4485
+2018-07-29 17:00:00,None,25.15,0.0,0.0,75,Rain,proximity shower rain,4146
+2018-07-29 18:00:00,None,24.34,0.0,0.0,1,Clear,sky is clear,3947
+2018-07-29 19:00:00,None,24.67,0.0,0.0,75,Thunderstorm,proximity thunderstorm,3604
+2018-07-29 20:00:00,None,23.94,0.0,0.0,1,Thunderstorm,proximity thunderstorm,3344
+2018-07-29 21:00:00,None,21.8,0.0,0.0,40,Rain,light rain,2794
+2018-07-29 22:00:00,None,20.07,0.0,0.0,40,Clouds,scattered clouds,2084
+2018-07-29 23:00:00,None,18.8,0.0,0.0,1,Clear,sky is clear,1224
+2018-07-30 00:00:00,None,17.0,0.0,0.0,1,Clear,sky is clear,640
+2018-07-30 01:00:00,None,16.07,0.0,0.0,1,Clear,sky is clear,384
+2018-07-30 02:00:00,None,15.29,0.0,0.0,1,Mist,mist,317
+2018-07-30 03:00:00,None,15.14,0.0,0.0,1,Clear,sky is clear,333
+2018-07-30 04:00:00,None,14.47,0.0,0.0,1,Mist,mist,915
+2018-07-30 05:00:00,None,14.0,0.0,0.0,1,Mist,mist,3051
+2018-07-30 06:00:00,None,14.0,0.0,0.0,1,Mist,mist,5560
+2018-07-30 07:00:00,None,14.0,0.0,0.0,5,Mist,mist,6313
+2018-07-30 08:00:00,None,16.26,0.0,0.0,1,Mist,mist,5427
+2018-07-30 09:00:00,None,19.7,0.0,0.0,5,Clear,sky is clear,4638
+2018-07-30 10:00:00,None,22.33,0.0,0.0,5,Clear,sky is clear,4233
+2018-07-30 11:00:00,None,24.99,0.0,0.0,1,Clear,sky is clear,4491
+2018-07-30 12:00:00,None,26.42,0.0,0.0,20,Clouds,few clouds,4522
+2018-07-30 13:00:00,None,27.0,0.0,0.0,40,Clouds,scattered clouds,4625
+2018-07-30 14:00:00,None,27.42,0.0,0.0,40,Clouds,scattered clouds,4808
+2018-07-30 15:00:00,None,27.66,0.0,0.0,20,Clouds,few clouds,5483
+2018-07-30 16:00:00,None,28.07,0.0,0.0,40,Clouds,scattered clouds,5632
+2018-07-30 17:00:00,None,27.71,0.0,0.0,40,Thunderstorm,proximity thunderstorm,5590
+2018-07-30 18:00:00,None,27.85,0.0,0.0,40,Thunderstorm,proximity thunderstorm,4288
+2018-07-30 19:00:00,None,27.23,0.0,0.0,40,Thunderstorm,proximity thunderstorm,3190
+2018-07-30 20:00:00,None,25.86,0.0,0.0,20,Clouds,few clouds,2911
+2018-07-30 21:00:00,None,23.71,0.0,0.0,20,Clouds,few clouds,2431
+2018-07-30 22:00:00,None,19.78,0.0,0.0,1,Clear,sky is clear,1742
+2018-07-30 23:00:00,None,19.05,0.0,0.0,1,Clear,sky is clear,1116
+2018-07-31 00:00:00,None,17.7,0.0,0.0,1,Clear,sky is clear,625
+2018-07-31 01:00:00,None,16.7,0.0,0.0,1,Clear,sky is clear,368
+2018-07-31 02:00:00,None,16.13,0.0,0.0,1,Clear,sky is clear,299
+2018-07-31 03:00:00,None,15.79,0.0,0.0,1,Clear,sky is clear,352
+2018-07-31 04:00:00,None,15.59,0.0,0.0,1,Mist,mist,819
+2018-07-31 05:00:00,None,14.84,0.0,0.0,1,Mist,mist,2764
+2018-07-31 06:00:00,None,14.49,0.0,0.0,1,Mist,mist,4240
+2018-07-31 07:00:00,None,15.59,0.0,0.0,20,Clouds,few clouds,5655
+2018-07-31 08:00:00,None,19.19,0.0,0.0,5,Haze,haze,5960
+2018-07-31 09:00:00,None,22.32,0.0,0.0,1,Clear,sky is clear,4925
+2018-07-31 10:00:00,None,25.06,0.0,0.0,1,Clear,sky is clear,4455
+2018-07-31 11:00:00,None,26.46,0.0,0.0,20,Clouds,few clouds,4727
+2018-07-31 12:00:00,None,27.26,0.0,0.0,20,Clouds,few clouds,4998
+2018-07-31 13:00:00,None,27.71,0.0,0.0,20,Clouds,few clouds,4875
+2018-07-31 14:00:00,None,28.14,0.0,0.0,20,Clouds,few clouds,4922
+2018-07-31 15:00:00,None,28.28,0.0,0.0,40,Clouds,scattered clouds,5722
+2018-07-31 16:00:00,None,28.85,0.0,0.0,40,Clouds,scattered clouds,6357
+2018-07-31 17:00:00,None,29.14,0.0,0.0,20,Clouds,few clouds,5912
+2018-07-31 18:00:00,None,28.78,0.0,0.0,20,Clouds,few clouds,4740
+2018-07-31 19:00:00,None,27.93,0.0,0.0,20,Clouds,few clouds,3288
+2018-07-31 20:00:00,None,26.6,0.0,0.0,20,Clouds,few clouds,3076
+2018-07-31 21:00:00,None,24.33,0.0,0.0,20,Clouds,few clouds,2686
+2018-07-31 22:00:00,None,21.71,0.0,0.0,1,Clear,sky is clear,2152
+2018-07-31 23:00:00,None,20.59,0.0,0.0,20,Clouds,few clouds,1263
+2018-08-01 00:00:00,None,20.19,0.0,0.0,40,Clouds,scattered clouds,662
+2018-08-01 01:00:00,None,19.92,0.0,0.0,75,Clouds,broken clouds,398
+2018-08-01 02:00:00,None,19.39,0.0,0.0,75,Clouds,broken clouds,352
+2018-08-01 03:00:00,None,19.32,0.0,0.0,40,Clouds,scattered clouds,409
+2018-08-01 04:00:00,None,19.12,0.0,0.0,40,Clouds,scattered clouds,908
+2018-08-01 05:00:00,None,18.93,0.0,0.0,75,Thunderstorm,proximity thunderstorm,3063
+2018-08-01 06:00:00,None,19.06,0.0,0.0,90,Thunderstorm,thunderstorm,5431
+2018-08-01 07:00:00,None,18.86,0.0,0.0,90,Thunderstorm,proximity thunderstorm,5853
+2018-08-01 08:00:00,None,19.0,0.0,0.0,90,Rain,light rain,5873
+2018-08-01 09:00:00,None,19.5,0.0,0.0,75,Mist,mist,5068
+2018-08-01 10:00:00,None,21.36,0.0,0.0,75,Rain,light rain,4665
+2018-08-01 11:00:00,None,21.87,0.0,0.0,75,Clouds,broken clouds,4986
+2018-08-01 12:00:00,None,23.43,0.0,0.0,75,Clouds,broken clouds,5141
+2018-08-01 13:00:00,None,23.54,0.0,0.0,90,Clouds,overcast clouds,4874
+2018-08-01 14:00:00,None,23.64,0.0,0.0,75,Clouds,broken clouds,5044
+2018-08-01 15:00:00,None,23.46,0.0,0.0,75,Thunderstorm,proximity thunderstorm,5655
+2018-08-01 16:00:00,None,22.4,0.0,0.0,90,Rain,light rain,6455
+2018-08-01 17:00:00,None,21.29,0.0,0.0,90,Clouds,overcast clouds,5773
+2018-08-01 18:00:00,None,19.87,0.0,0.0,90,Clouds,overcast clouds,4500
+2018-08-01 19:00:00,None,19.14,0.0,0.0,90,Clouds,overcast clouds,3389
+2018-08-01 20:00:00,None,18.29,0.0,0.0,90,Rain,light rain,2992
+2018-08-01 21:00:00,None,17.27,0.0,0.0,90,Rain,moderate rain,2559
+2018-08-01 22:00:00,None,16.43,0.0,0.0,75,Rain,moderate rain,2344
+2018-08-01 23:00:00,None,15.93,0.0,0.0,75,Rain,moderate rain,1320
+2018-08-02 00:00:00,None,15.53,0.0,0.0,90,Drizzle,light intensity drizzle,709
+2018-08-02 01:00:00,None,15.07,0.0,0.0,90,Clouds,overcast clouds,413
+2018-08-02 02:00:00,None,14.6,0.0,0.0,90,Clouds,overcast clouds,324
+2018-08-02 03:00:00,None,14.47,0.0,0.0,90,Clouds,overcast clouds,403
+2018-08-02 04:00:00,None,14.07,0.0,0.0,90,Clouds,overcast clouds,887
+2018-08-02 05:00:00,None,14.14,0.0,0.0,90,Clouds,overcast clouds,3091
+2018-08-02 06:00:00,None,13.67,0.0,0.0,90,Clouds,overcast clouds,5589
+2018-08-02 07:00:00,None,13.53,0.0,0.0,90,Clouds,overcast clouds,6435
+2018-08-02 08:00:00,None,13.54,0.0,0.0,90,Clouds,overcast clouds,5736
+2018-08-02 09:00:00,None,14.47,0.0,0.0,90,Clouds,overcast clouds,4976
+2018-08-02 10:00:00,None,15.64,0.0,0.0,90,Clouds,overcast clouds,4388
+2018-08-02 11:00:00,None,16.33,0.0,0.0,90,Clouds,overcast clouds,4652
+2018-08-02 12:00:00,None,17.0,0.0,0.0,90,Clouds,overcast clouds,4977
+2018-08-02 13:00:00,None,17.71,0.0,0.0,90,Clouds,overcast clouds,4931
+2018-08-02 14:00:00,None,18.78,0.0,0.0,75,Clouds,broken clouds,5104
+2018-08-02 15:00:00,None,19.67,0.0,0.0,75,Clouds,broken clouds,5707
+2018-08-02 16:00:00,None,20.53,0.0,0.0,40,Clouds,scattered clouds,6303
+2018-08-02 17:00:00,None,21.2,0.0,0.0,1,Clear,sky is clear,5783
+2018-08-02 18:00:00,None,21.53,0.0,0.0,1,Clear,sky is clear,4569
+2018-08-02 19:00:00,None,21.07,0.0,0.0,40,Clouds,scattered clouds,3570
+2018-08-02 20:00:00,None,20.4,0.0,0.0,1,Clear,sky is clear,3103
+2018-08-02 21:00:00,None,17.93,0.0,0.0,5,Clear,sky is clear,3023
+2018-08-02 22:00:00,None,16.47,0.0,0.0,5,Clear,sky is clear,2303
+2018-08-02 23:00:00,None,15.67,0.0,0.0,1,Clear,sky is clear,1379
+2018-08-03 00:00:00,None,15.34,0.0,0.0,1,Clear,sky is clear,778
+2018-08-03 01:00:00,None,14.6,0.0,0.0,1,Clear,sky is clear,435
+2018-08-03 02:00:00,None,14.87,0.0,0.0,1,Clear,sky is clear,371
+2018-08-03 03:00:00,None,15.07,0.0,0.0,1,Clear,sky is clear,398
+2018-08-03 04:00:00,None,15.62,0.0,0.0,1,Clear,sky is clear,853
+2018-08-03 05:00:00,None,15.93,0.0,0.0,1,Clear,sky is clear,2900
+2018-08-03 06:00:00,None,16.14,0.0,0.0,75,Clouds,broken clouds,5265
+2018-08-03 07:00:00,None,16.54,0.0,0.0,75,Clouds,broken clouds,5783
+2018-08-03 08:00:00,None,17.2,0.0,0.0,75,Thunderstorm,proximity thunderstorm,5213
+2018-08-03 09:00:00,None,18.71,0.0,0.0,75,Thunderstorm,proximity thunderstorm,4577
+2018-08-03 10:00:00,None,18.72,0.0,0.0,20,Thunderstorm,thunderstorm,4384
+2018-08-03 11:00:00,None,20.06,0.0,0.0,75,Thunderstorm,proximity thunderstorm,4820
+2018-08-03 12:00:00,None,21.86,0.0,0.0,1,Clear,sky is clear,5073
+2018-08-03 13:00:00,None,23.36,0.0,0.0,1,Thunderstorm,proximity thunderstorm,5067
+2018-08-03 14:00:00,None,24.42,0.0,0.0,1,Thunderstorm,proximity thunderstorm,5456
+2018-08-03 15:00:00,None,26.4,0.0,0.0,1,Thunderstorm,proximity thunderstorm,5646
+2018-08-03 16:00:00,None,27.13,0.0,0.0,75,Clouds,broken clouds,5888
+2018-08-03 17:00:00,None,28.0,0.0,0.0,75,Clouds,broken clouds,5135
+2018-08-03 18:00:00,None,27.26,0.0,0.0,1,Clear,sky is clear,4753
+2018-08-03 19:00:00,None,26.33,0.0,0.0,90,Clouds,overcast clouds,3767
+2018-08-03 20:00:00,None,25.2,0.0,0.0,1,Thunderstorm,proximity thunderstorm,3461
+2018-08-03 21:00:00,None,22.8,0.0,0.0,90,Mist,mist,2632
+2018-08-03 22:00:00,None,20.65,0.0,0.0,90,Rain,heavy intensity rain,2594
+2018-08-03 23:00:00,None,20.8,0.0,0.0,1,Thunderstorm,proximity thunderstorm,1833
+2018-08-04 00:00:00,None,20.93,0.0,0.0,75,Thunderstorm,proximity thunderstorm,1078
+2018-08-04 01:00:00,None,21.0,0.0,0.0,1,Rain,heavy intensity rain,668
+2018-08-04 02:00:00,None,21.36,0.0,0.0,1,Thunderstorm,thunderstorm with light rain,519
+2018-08-04 03:00:00,None,21.57,0.0,0.0,1,Clear,sky is clear,362
+2018-08-04 04:00:00,None,22.36,0.0,0.0,1,Clear,sky is clear,423
+2018-08-04 05:00:00,None,22.33,0.0,0.0,75,Clouds,broken clouds,850
+2018-08-04 06:00:00,None,22.4,0.0,0.0,1,Mist,mist,1427
+2018-08-04 07:00:00,None,22.07,0.0,0.0,90,Rain,light rain,1817
+2018-08-04 08:00:00,None,21.64,0.0,0.0,90,Rain,light rain,2559
+2018-08-04 09:00:00,None,21.66,0.0,0.0,90,Rain,moderate rain,3477
+2018-08-04 10:00:00,None,22.0,0.0,0.0,1,Rain,moderate rain,3962
+2018-08-04 11:00:00,None,22.5,0.0,0.0,90,Drizzle,drizzle,4236
+2018-08-04 12:00:00,None,22.64,0.0,0.0,90,Rain,light rain,4263
+2018-08-04 13:00:00,None,22.14,0.0,0.0,90,Drizzle,light intensity drizzle,4552
+2018-08-04 14:00:00,None,21.57,0.0,0.0,90,Drizzle,light intensity drizzle,4379
+2018-08-04 15:00:00,None,22.43,0.0,0.0,90,Clouds,overcast clouds,4493
+2018-08-04 16:00:00,None,23.0,0.0,0.0,90,Clouds,overcast clouds,4300
+2018-08-04 17:00:00,None,23.35,0.0,0.0,90,Clouds,overcast clouds,4602
+2018-08-04 18:00:00,None,24.0,0.0,0.0,40,Clouds,scattered clouds,4087
+2018-08-04 19:00:00,None,24.6,0.0,0.0,40,Clouds,scattered clouds,3237
+2018-08-04 20:00:00,None,24.53,0.0,0.0,40,Clouds,scattered clouds,2962
+2018-08-04 21:00:00,None,23.85,0.0,0.0,1,Clear,sky is clear,2938
+2018-08-04 22:00:00,None,22.93,0.0,0.0,40,Clouds,scattered clouds,2573
+2018-08-04 23:00:00,None,22.07,0.0,0.0,1,Clear,sky is clear,2015
+2018-08-05 00:00:00,None,21.8,0.0,0.0,1,Mist,mist,1323
+2018-08-05 01:00:00,None,22.21,0.0,0.0,1,Thunderstorm,proximity thunderstorm,812
+2018-08-05 02:00:00,None,21.93,0.0,0.0,1,Mist,mist,689
+2018-08-05 03:00:00,None,21.57,0.0,0.0,40,Mist,mist,396
+2018-08-05 04:00:00,None,21.5,0.0,0.0,1,Thunderstorm,thunderstorm,356
+2018-08-05 05:00:00,None,21.27,0.0,0.0,1,Mist,mist,504
+2018-08-05 06:00:00,None,21.4,0.0,0.0,1,Thunderstorm,proximity thunderstorm,962
+2018-08-05 07:00:00,None,21.46,0.0,0.0,90,Mist,mist,1210
+2018-08-05 08:00:00,None,21.64,0.0,0.0,1,Mist,mist,1903
+2018-08-05 09:00:00,None,23.5,0.0,0.0,1,Clear,sky is clear,3030
+2018-08-05 10:00:00,None,25.42,0.0,0.0,1,Clear,sky is clear,3735
+2018-08-05 11:00:00,None,26.78,0.0,0.0,1,Clear,sky is clear,4072
+2018-08-05 12:00:00,None,27.86,0.0,0.0,40,Clouds,scattered clouds,4454
+2018-08-05 13:00:00,None,28.36,0.0,0.0,1,Clear,sky is clear,4507
+2018-08-05 14:00:00,None,28.28,0.0,0.0,75,Clouds,broken clouds,4396
+2018-08-05 15:00:00,None,28.08,0.0,0.0,1,Clear,sky is clear,4595
+2018-08-05 16:00:00,None,27.65,0.0,0.0,1,Clear,sky is clear,4875
+2018-08-05 17:00:00,None,27.07,0.0,0.0,90,Clouds,overcast clouds,4555
+2018-08-05 18:00:00,None,26.79,0.0,0.0,90,Clouds,overcast clouds,4229
+2018-08-05 19:00:00,None,26.2,0.0,0.0,90,Clouds,overcast clouds,3684
+2018-08-05 20:00:00,None,25.47,0.0,0.0,90,Clouds,overcast clouds,3316
+2018-08-05 21:00:00,None,24.85,0.0,0.0,75,Clouds,broken clouds,2735
+2018-08-05 22:00:00,None,23.87,0.0,0.0,75,Clouds,broken clouds,2109
+2018-08-05 23:00:00,None,22.78,0.0,0.0,1,Clear,sky is clear,1560
+2018-08-06 00:00:00,None,22.43,0.0,0.0,1,Clear,sky is clear,703
+2018-08-06 01:00:00,None,21.93,0.0,0.0,1,Clear,sky is clear,421
+2018-08-06 02:00:00,None,20.93,0.0,0.0,40,Mist,mist,327
+2018-08-06 03:00:00,None,20.0,0.0,0.0,1,Mist,mist,375
+2018-08-06 04:00:00,None,19.07,0.0,0.0,1,Fog,fog,890
+2018-08-06 05:00:00,None,18.36,0.0,0.0,90,Fog,fog,3047
+2018-08-06 06:00:00,None,17.93,0.0,0.0,1,Mist,mist,5580
+2018-08-06 07:00:00,None,17.78,0.0,0.0,20,Mist,mist,6280
+2018-08-06 08:00:00,None,19.07,0.0,0.0,40,Fog,fog,5582
+2018-08-06 09:00:00,None,19.73,0.0,0.0,75,Fog,fog,4694
+2018-08-06 10:00:00,None,21.07,0.0,0.0,90,Mist,mist,4357
+2018-08-06 11:00:00,None,21.47,0.0,0.0,90,Clouds,overcast clouds,4432
+2018-08-06 12:00:00,None,22.78,0.0,0.0,75,Clouds,broken clouds,4606
+2018-08-06 13:00:00,None,23.99,0.0,0.0,40,Clouds,scattered clouds,4669
+2018-08-06 14:00:00,None,25.35,0.0,0.0,40,Clouds,scattered clouds,4814
+2018-08-06 15:00:00,None,26.53,0.0,0.0,40,Clouds,scattered clouds,5395
+2018-08-06 16:00:00,None,27.0,0.0,0.0,75,Clouds,broken clouds,6651
+2018-08-06 17:00:00,None,27.5,0.0,0.0,40,Clouds,scattered clouds,5590
+2018-08-06 18:00:00,None,27.43,0.0,0.0,40,Clouds,scattered clouds,4308
+2018-08-06 19:00:00,None,26.5,0.0,0.0,75,Clouds,broken clouds,3314
+2018-08-06 20:00:00,None,24.67,0.0,0.0,1,Clear,sky is clear,2795
+2018-08-06 21:00:00,None,23.47,0.0,0.0,75,Rain,light rain,2330
+2018-08-06 22:00:00,None,21.5,0.0,0.0,40,Clouds,scattered clouds,1723
+2018-08-06 23:00:00,None,20.36,0.0,0.0,1,Mist,mist,1148
+2018-08-07 00:00:00,None,19.43,0.0,0.0,1,Clear,sky is clear,606
+2018-08-07 01:00:00,None,18.64,0.0,0.0,1,Mist,mist,376
+2018-08-07 02:00:00,None,17.85,0.0,0.0,1,Mist,mist,288
+2018-08-07 03:00:00,None,17.94,0.0,0.0,1,Mist,mist,362
+2018-08-07 04:00:00,None,17.36,0.0,0.0,1,Mist,mist,912
+2018-08-07 05:00:00,None,17.28,0.0,0.0,1,Mist,mist,3153
+2018-08-07 06:00:00,None,17.4,0.0,0.0,1,Mist,mist,5814
+2018-08-07 10:00:00,None,24.83,0.0,0.0,44,Clouds,scattered clouds,4416
+2018-08-07 11:00:00,None,21.4,0.0,0.0,90,Drizzle,light intensity drizzle,4515
+2018-08-07 12:00:00,None,22.07,0.0,0.0,40,Drizzle,light intensity drizzle,4940
+2018-08-07 13:00:00,None,22.86,0.0,0.0,90,Drizzle,light intensity drizzle,4726
+2018-08-07 14:00:00,None,23.22,0.0,0.0,40,Rain,moderate rain,5040
+2018-08-07 15:00:00,None,23.65,0.0,0.0,1,Thunderstorm,proximity thunderstorm,5555
+2018-08-07 16:00:00,None,23.99,0.0,0.0,75,Clouds,broken clouds,6471
+2018-08-07 17:00:00,None,24.21,0.0,0.0,75,Clouds,broken clouds,5656
+2018-08-07 18:00:00,None,24.85,0.0,0.0,75,Clouds,broken clouds,4121
+2018-08-07 19:00:00,None,25.07,0.0,0.0,75,Clouds,broken clouds,3272
+2018-08-07 20:00:00,None,23.87,0.0,0.0,75,Clouds,broken clouds,2888
+2018-08-07 21:00:00,None,21.93,0.0,0.0,40,Clouds,scattered clouds,2532
+2018-08-07 22:00:00,None,20.67,0.0,0.0,40,Mist,mist,1771
+2018-08-07 23:00:00,None,19.36,0.0,0.0,1,Mist,mist,1168
+2018-08-08 00:00:00,None,18.79,0.0,0.0,1,Mist,mist,643
+2018-08-08 01:00:00,None,18.07,0.0,0.0,1,Mist,mist,393
+2018-08-08 02:00:00,None,18.0,0.0,0.0,1,Haze,haze,295
+2018-08-08 03:00:00,None,16.86,0.0,0.0,1,Mist,mist,374
+2018-08-08 04:00:00,None,16.6,0.0,0.0,1,Mist,mist,912
+2018-08-08 05:00:00,None,16.4,0.0,0.0,40,Mist,mist,3119
+2018-08-08 06:00:00,None,16.57,0.0,0.0,1,Mist,mist,5730
+2018-08-08 07:00:00,None,16.86,0.0,0.0,1,Mist,mist,6430
+2018-08-08 08:00:00,None,17.86,0.0,0.0,1,Mist,mist,5864
+2018-08-08 09:00:00,None,19.85,0.0,0.0,1,Clear,sky is clear,4902
+2018-08-08 10:00:00,None,22.71,0.0,0.0,1,Clear,sky is clear,4610
+2018-08-08 11:00:00,None,24.92,0.0,0.0,1,Clear,sky is clear,4838
+2018-08-08 12:00:00,None,26.66,0.0,0.0,40,Clouds,scattered clouds,5004
+2018-08-08 13:00:00,None,28.21,0.0,0.0,1,Clear,sky is clear,4741
+2018-08-08 14:00:00,None,29.43,0.0,0.0,1,Clear,sky is clear,5128
+2018-08-08 15:00:00,None,30.66,0.0,0.0,20,Clouds,few clouds,5798
+2018-08-08 16:00:00,None,31.13,0.0,0.0,1,Clear,sky is clear,6652
+2018-08-08 17:00:00,None,31.07,0.0,0.0,1,Clear,sky is clear,6043
+2018-08-08 18:00:00,None,31.0,0.0,0.0,20,Clouds,few clouds,4806
+2018-08-08 19:00:00,None,30.47,0.0,0.0,40,Clouds,scattered clouds,3655
+2018-08-08 20:00:00,None,29.27,0.0,0.0,75,Clouds,broken clouds,3130
+2018-08-08 21:00:00,None,27.14,0.0,0.0,40,Clouds,scattered clouds,3267
+2018-08-08 22:00:00,None,25.47,0.0,0.0,5,Clear,sky is clear,2711
+2018-08-08 23:00:00,None,23.92,0.0,0.0,1,Clear,sky is clear,1478
+2018-08-09 00:00:00,None,23.28,0.0,0.0,1,Clear,sky is clear,801
+2018-08-09 01:00:00,None,22.87,0.0,0.0,1,Thunderstorm,proximity thunderstorm,482
+2018-08-09 02:00:00,None,21.5,0.0,0.0,1,Thunderstorm,thunderstorm,336
+2018-08-09 03:00:00,None,21.27,0.0,0.0,1,Thunderstorm,proximity thunderstorm,379
+2018-08-09 04:00:00,None,20.6,0.0,0.0,90,Fog,fog,936
+2018-08-09 05:00:00,None,19.21,0.0,0.0,90,Fog,fog,3022
+2018-08-09 06:00:00,None,19.13,0.0,0.0,75,Mist,mist,5423
+2018-08-09 07:00:00,None,18.86,0.0,0.0,1,Fog,fog,6313
+2018-08-09 08:00:00,None,20.19,0.0,0.0,5,Mist,mist,5908
+2018-08-09 09:00:00,None,22.19,0.0,0.0,5,Clear,sky is clear,4788
+2018-08-09 10:00:00,None,24.13,0.0,0.0,5,Clear,sky is clear,4517
+2018-08-09 11:00:00,None,26.59,0.0,0.0,5,Clear,sky is clear,4675
+2018-08-09 12:00:00,None,28.28,0.0,0.0,5,Clear,sky is clear,4927
+2018-08-09 13:00:00,None,29.0,0.0,0.0,20,Clouds,few clouds,4990
+2018-08-09 14:00:00,None,29.67,0.0,0.0,20,Clouds,few clouds,5155
+2018-08-09 15:00:00,None,29.81,0.0,0.0,40,Clouds,scattered clouds,5654
+2018-08-09 16:00:00,None,30.4,0.0,0.0,40,Clouds,scattered clouds,6532
+2018-08-09 17:00:00,None,30.22,0.0,0.0,75,Clouds,broken clouds,5871
+2018-08-09 18:00:00,None,29.54,0.0,0.0,20,Clouds,few clouds,4426
+2018-08-09 19:00:00,None,28.43,0.0,0.0,40,Clouds,scattered clouds,3530
+2018-08-09 20:00:00,None,27.34,0.0,0.0,20,Clouds,few clouds,3290
+2018-08-09 21:00:00,None,24.94,0.0,0.0,1,Clear,sky is clear,3176
+2018-08-09 22:00:00,None,23.13,0.0,0.0,5,Clear,sky is clear,2420
+2018-08-09 23:00:00,None,22.07,0.0,0.0,1,Haze,haze,1406
+2018-08-10 00:00:00,None,21.0,0.0,0.0,1,Clear,sky is clear,731
+2018-08-10 01:00:00,None,20.27,0.0,0.0,1,Clear,sky is clear,471
+2018-08-10 02:00:00,None,19.53,0.0,0.0,1,Mist,mist,374
+2018-08-10 03:00:00,None,18.94,0.0,0.0,1,Mist,mist,404
+2018-08-10 04:00:00,None,18.2,0.0,0.0,1,Mist,mist,818
+2018-08-10 05:00:00,None,17.67,0.0,0.0,1,Mist,mist,2854
+2018-08-10 06:00:00,None,17.07,0.0,0.0,1,Mist,mist,5227
+2018-08-10 07:00:00,None,17.26,0.0,0.0,5,Mist,mist,5950
+2018-08-10 08:00:00,None,18.85,0.0,0.0,5,Mist,mist,5211
+2018-08-10 09:00:00,None,21.77,0.0,0.0,5,Clear,sky is clear,4584
+2018-08-10 10:00:00,None,23.46,0.0,0.0,1,Clear,sky is clear,4512
+2018-08-10 11:00:00,None,25.77,0.0,0.0,5,Clear,sky is clear,4796
+2018-08-10 12:00:00,None,27.5,0.0,0.0,1,Clear,sky is clear,4941
+2018-08-10 13:00:00,None,28.6,0.0,0.0,5,Clear,sky is clear,5053
+2018-08-10 14:00:00,None,29.26,0.0,0.0,20,Clouds,few clouds,5367
+2018-08-10 15:00:00,None,29.8,0.0,0.0,20,Clouds,few clouds,5684
+2018-08-10 16:00:00,None,29.82,0.0,0.0,20,Clouds,few clouds,5868
+2018-08-10 17:00:00,None,30.27,0.0,0.0,40,Clouds,scattered clouds,5309
+2018-08-10 18:00:00,None,29.87,0.0,0.0,1,Clear,sky is clear,4616
+2018-08-10 19:00:00,None,28.57,0.0,0.0,40,Clouds,scattered clouds,3713
+2018-08-10 20:00:00,None,27.41,0.0,0.0,1,Clear,sky is clear,3344
+2018-08-10 21:00:00,None,24.61,0.0,0.0,1,Clear,sky is clear,3374
+2018-08-10 22:00:00,None,22.22,0.0,0.0,1,Clear,sky is clear,3117
+2018-08-10 23:00:00,None,20.79,0.0,0.0,1,Clear,sky is clear,2271
+2018-08-11 00:00:00,None,20.14,0.0,0.0,1,Clear,sky is clear,1412
+2018-08-11 01:00:00,None,19.5,0.0,0.0,1,Clear,sky is clear,831
+2018-08-11 02:00:00,None,18.79,0.0,0.0,1,Mist,mist,665
+2018-08-11 03:00:00,None,18.35,0.0,0.0,1,Mist,mist,423
+2018-08-11 04:00:00,None,17.71,0.0,0.0,1,Clear,sky is clear,459
+2018-08-11 05:00:00,None,17.43,0.0,0.0,1,Mist,mist,876
+2018-08-11 06:00:00,None,17.14,0.0,0.0,1,Mist,mist,1560
+2018-08-11 07:00:00,None,17.07,0.0,0.0,1,Fog,fog,2004
+2018-08-11 08:00:00,None,18.0,0.0,0.0,5,Mist,mist,2806
+2018-08-11 09:00:00,None,21.0,0.0,0.0,1,Mist,mist,3514
+2018-08-11 10:00:00,None,23.14,0.0,0.0,1,Haze,haze,3971
+2018-08-11 11:00:00,None,25.99,0.0,0.0,1,Clear,sky is clear,4198
+2018-08-11 12:00:00,None,27.33,0.0,0.0,1,Clear,sky is clear,4310
+2018-08-11 13:00:00,None,28.71,0.0,0.0,1,Clear,sky is clear,4262
+2018-08-11 14:00:00,None,29.21,0.0,0.0,1,Haze,haze,4280
+2018-08-11 15:00:00,None,30.0,0.0,0.0,1,Clear,sky is clear,4188
+2018-08-11 16:00:00,None,30.14,0.0,0.0,1,Clear,sky is clear,4305
+2018-08-11 17:00:00,None,30.13,0.0,0.0,90,Clouds,overcast clouds,4134
+2018-08-11 18:00:00,None,29.73,0.0,0.0,75,Clouds,broken clouds,3920
+2018-08-11 19:00:00,None,28.94,0.0,0.0,1,Clear,sky is clear,3567
+2018-08-11 20:00:00,None,27.36,0.0,0.0,1,Clear,sky is clear,3362
+2018-08-11 21:00:00,None,25.47,0.0,0.0,1,Clear,sky is clear,3378
+2018-08-11 22:00:00,None,23.22,0.0,0.0,40,Clouds,scattered clouds,3167
+2018-08-11 23:00:00,None,21.43,0.0,0.0,1,Mist,mist,2511
+2018-08-12 00:00:00,None,20.64,0.0,0.0,1,Mist,mist,1406
+2018-08-12 01:00:00,None,19.79,0.0,0.0,1,Mist,mist,868
+2018-08-12 02:00:00,None,19.28,0.0,0.0,1,Mist,mist,678
+2018-08-12 03:00:00,None,18.65,0.0,0.0,1,Mist,mist,392
+2018-08-12 04:00:00,None,18.43,0.0,0.0,1,Fog,fog,365
+2018-08-12 05:00:00,None,18.07,0.0,0.0,1,Mist,mist,529
+2018-08-12 06:00:00,None,18.01,0.0,0.0,1,Fog,fog,984
+2018-08-12 07:00:00,None,17.42,0.0,0.0,1,Fog,fog,1196
+2018-08-12 08:00:00,None,19.0,0.0,0.0,5,Haze,haze,1850
+2018-08-12 09:00:00,None,21.78,0.0,0.0,1,Haze,haze,2713
+2018-08-12 10:00:00,None,24.53,0.0,0.0,5,Clear,sky is clear,3534
+2018-08-12 11:00:00,None,26.29,0.0,0.0,1,Clear,sky is clear,3856
+2018-08-12 12:00:00,None,27.73,0.0,0.0,5,Clear,sky is clear,4037
+2018-08-12 13:00:00,None,28.71,0.0,0.0,5,Clear,sky is clear,4522
+2018-08-12 14:00:00,None,29.6,0.0,0.0,1,Clear,sky is clear,4468
+2018-08-12 15:00:00,None,30.0,0.0,0.0,1,Clear,sky is clear,4351
+2018-08-12 16:00:00,None,30.73,0.0,0.0,5,Clear,sky is clear,4466
+2018-08-12 17:00:00,None,30.73,0.0,0.0,5,Clear,sky is clear,4313
+2018-08-12 18:00:00,None,30.67,0.0,0.0,40,Clouds,scattered clouds,4012
+2018-08-12 19:00:00,None,29.43,0.0,0.0,5,Clear,sky is clear,3658
+2018-08-12 20:00:00,None,28.27,0.0,0.0,1,Clear,sky is clear,3151
+2018-08-12 21:00:00,None,26.21,0.0,0.0,1,Clear,sky is clear,2708
+2018-08-12 22:00:00,None,24.07,0.0,0.0,5,Clear,sky is clear,1930
+2018-08-12 23:00:00,None,23.2,0.0,0.0,1,Clear,sky is clear,1282
+2018-08-13 00:00:00,None,22.6,0.0,0.0,1,Clear,sky is clear,651
+2018-08-13 01:00:00,None,22.42,0.0,0.0,1,Clear,sky is clear,434
+2018-08-13 02:00:00,None,22.2,0.0,0.0,1,Clear,sky is clear,355
+2018-08-13 03:00:00,None,22.14,0.0,0.0,1,Clear,sky is clear,348
+2018-08-13 04:00:00,None,21.54,0.0,0.0,1,Clear,sky is clear,924
+2018-08-13 05:00:00,None,20.92,0.0,0.0,1,Clear,sky is clear,3025
+2018-08-13 06:00:00,None,20.78,0.0,0.0,1,Clear,sky is clear,5546
+2018-08-13 07:00:00,None,20.85,0.0,0.0,1,Clear,sky is clear,6383
+2018-08-13 08:00:00,None,21.47,0.0,0.0,1,Clear,sky is clear,5642
+2018-08-13 09:00:00,None,23.21,0.0,0.0,1,Clear,sky is clear,4714
+2018-08-13 10:00:00,None,25.28,0.0,0.0,1,Clear,sky is clear,4216
+2018-08-13 11:00:00,None,27.6,0.0,0.0,5,Clear,sky is clear,4440
+2018-08-13 12:00:00,None,29.0,0.0,0.0,1,Haze,haze,4673
+2018-08-13 13:00:00,None,30.8,0.0,0.0,1,Clear,sky is clear,4494
+2018-08-13 14:00:00,None,31.46,0.0,0.0,20,Clouds,few clouds,4811
+2018-08-13 15:00:00,None,31.87,0.0,0.0,1,Clear,sky is clear,5245
+2018-08-13 16:00:00,None,31.85,0.0,0.0,1,Clear,sky is clear,6163
+2018-08-13 17:00:00,None,31.93,0.0,0.0,20,Clouds,few clouds,5603
+2018-08-13 18:00:00,None,31.67,0.0,0.0,20,Clouds,few clouds,4077
+2018-08-13 19:00:00,None,30.73,0.0,0.0,5,Clear,sky is clear,3247
+2018-08-13 20:00:00,None,29.27,0.0,0.0,5,Clear,sky is clear,2835
+2018-08-13 21:00:00,None,26.65,0.0,0.0,5,Clear,sky is clear,2615
+2018-08-13 22:00:00,None,24.93,0.0,0.0,1,Clear,sky is clear,1823
+2018-08-13 23:00:00,None,24.36,0.0,0.0,1,Clear,sky is clear,1117
+2018-08-14 00:00:00,None,24.4,0.0,0.0,1,Clear,sky is clear,571
+2018-08-14 01:00:00,None,23.71,0.0,0.0,40,Clouds,scattered clouds,394
+2018-08-14 02:00:00,None,23.36,0.0,0.0,1,Clear,sky is clear,284
+2018-08-14 03:00:00,None,22.73,0.0,0.0,75,Clouds,broken clouds,340
+2018-08-14 04:00:00,None,22.53,0.0,0.0,20,Clouds,few clouds,940
+2018-08-14 05:00:00,None,22.0,0.0,0.0,40,Clouds,scattered clouds,3184
+2018-08-14 06:00:00,None,21.53,0.0,0.0,20,Mist,mist,5702
+2018-08-14 07:00:00,None,20.86,0.0,0.0,1,Mist,mist,6573
+2018-08-14 08:00:00,None,22.33,0.0,0.0,1,Clear,sky is clear,5841
+2018-08-14 09:00:00,None,24.33,0.0,0.0,75,Clouds,broken clouds,4766
+2018-08-14 10:00:00,None,25.64,0.0,0.0,75,Clouds,broken clouds,4478
+2018-08-14 11:00:00,None,26.8,0.0,0.0,75,Clouds,broken clouds,4741
+2018-08-14 12:00:00,None,28.14,0.0,0.0,90,Clouds,overcast clouds,4996
+2018-08-14 13:00:00,None,29.0,0.0,0.0,1,Clear,sky is clear,4832
+2018-08-14 14:00:00,None,29.5,0.0,0.0,75,Clouds,broken clouds,4985
+2018-08-14 15:00:00,None,30.35,0.0,0.0,75,Clouds,broken clouds,5672
+2018-08-14 16:00:00,None,30.2,0.0,0.0,75,Thunderstorm,thunderstorm,6373
+2018-08-14 17:00:00,None,29.08,0.0,0.0,40,Clouds,scattered clouds,6014
+2018-08-14 18:00:00,None,28.5,0.0,0.0,90,Thunderstorm,proximity thunderstorm,4525
+2018-08-14 19:00:00,None,26.6,0.0,0.0,75,Haze,haze,3423
+2018-08-14 20:00:00,None,25.59,0.0,0.0,90,Clouds,overcast clouds,3046
+2018-08-14 21:00:00,None,24.6,0.0,0.0,75,Clouds,broken clouds,2784
+2018-08-14 22:00:00,None,23.27,0.0,0.0,1,Clear,sky is clear,2287
+2018-08-14 23:00:00,None,22.53,0.0,0.0,40,Clouds,scattered clouds,2772
+2018-08-15 00:00:00,None,22.0,0.0,0.0,75,Rain,light rain,793
+2018-08-15 01:00:00,None,21.64,0.0,0.0,1,Clear,sky is clear,492
+2018-08-15 02:00:00,None,20.64,0.0,0.0,75,Clouds,broken clouds,335
+2018-08-15 03:00:00,None,20.4,0.0,0.0,1,Clear,sky is clear,403
+2018-08-15 04:00:00,None,19.8,0.0,0.0,1,Clear,sky is clear,948
+2018-08-15 05:00:00,None,18.78,0.0,0.0,1,Clear,sky is clear,3181
+2018-08-15 06:00:00,None,18.29,0.0,0.0,1,Clear,sky is clear,5767
+2018-08-15 07:00:00,None,18.27,0.0,0.0,90,Mist,mist,6561
+2018-08-15 08:00:00,None,19.33,0.0,0.0,1,Clear,sky is clear,5930
+2018-08-15 09:00:00,None,20.79,0.0,0.0,75,Clouds,broken clouds,4672
+2018-08-15 10:00:00,None,22.8,0.0,0.0,1,Clear,sky is clear,4638
+2018-08-15 11:00:00,None,24.53,0.0,0.0,20,Clouds,few clouds,4979
+2018-08-15 12:00:00,None,26.46,0.0,0.0,1,Clear,sky is clear,5016
+2018-08-15 13:00:00,None,27.13,0.0,0.0,1,Clear,sky is clear,4841
+2018-08-15 14:00:00,None,27.78,0.0,0.0,40,Clouds,scattered clouds,4968
+2018-08-15 15:00:00,None,28.67,0.0,0.0,1,Clear,sky is clear,5428
+2018-08-15 16:00:00,None,28.85,0.0,0.0,40,Clouds,scattered clouds,5541
+2018-08-15 17:00:00,None,28.72,0.0,0.0,20,Clouds,few clouds,5920
+2018-08-15 18:00:00,None,28.73,0.0,0.0,40,Clouds,scattered clouds,4545
+2018-08-15 19:00:00,None,27.86,0.0,0.0,1,Clear,sky is clear,3358
+2018-08-15 20:00:00,None,26.73,0.0,0.0,20,Clouds,few clouds,3133
+2018-08-15 21:00:00,None,24.94,0.0,0.0,5,Clear,sky is clear,2687
+2018-08-15 22:00:00,None,23.14,0.0,0.0,1,Haze,haze,1742
+2018-08-15 23:00:00,None,22.07,0.0,0.0,1,Clear,sky is clear,1051
+2018-08-16 00:00:00,None,21.6,0.0,0.0,1,Clear,sky is clear,652
+2018-08-16 01:00:00,None,20.45,0.0,0.0,20,Clouds,few clouds,399
+2018-08-16 02:00:00,None,20.06,0.0,0.0,1,Clear,sky is clear,300
+2018-08-16 03:00:00,None,19.73,0.0,0.0,1,Clear,sky is clear,412
+2018-08-16 04:00:00,None,19.54,0.0,0.0,1,Clear,sky is clear,977
+2018-08-16 05:00:00,None,18.72,0.0,0.0,20,Clouds,few clouds,3150
+2018-08-16 06:00:00,None,18.73,0.0,0.0,1,Mist,mist,5386
+2018-08-16 07:00:00,None,18.4,0.0,0.0,1,Mist,mist,6494
+2018-08-16 08:00:00,None,19.4,0.0,0.0,40,Clouds,scattered clouds,5847
+2018-08-16 09:00:00,None,21.99,0.0,0.0,20,Clouds,few clouds,4976
+2018-08-16 10:00:00,None,24.49,0.0,0.0,20,Clouds,few clouds,4466
+2018-08-16 11:00:00,None,26.07,0.0,0.0,1,Clear,sky is clear,4574
+2018-08-16 12:00:00,None,27.64,0.0,0.0,1,Clear,sky is clear,4961
+2018-08-16 13:00:00,None,28.13,0.0,0.0,75,Clouds,broken clouds,4785
+2018-08-16 14:00:00,None,28.64,0.0,0.0,75,Clouds,broken clouds,4927
+2018-08-16 15:00:00,None,27.51,0.0,0.0,75,Thunderstorm,proximity thunderstorm,5729
+2018-08-16 16:00:00,None,26.54,0.0,0.0,75,Thunderstorm,proximity thunderstorm,6272
+2018-08-16 17:00:00,None,26.08,0.0,0.0,1,Rain,heavy intensity rain,5928
+2018-08-16 18:00:00,None,26.14,0.0,0.0,1,Rain,light rain,4580
+2018-08-16 19:00:00,None,26.13,0.0,0.0,75,Rain,light rain,3725
+2018-08-16 20:00:00,None,25.86,0.0,0.0,1,Clear,sky is clear,3205
+2018-08-16 21:00:00,None,23.46,0.0,0.0,75,Clouds,broken clouds,3090
+2018-08-16 22:00:00,None,23.14,0.0,0.0,75,Mist,mist,2377
+2018-08-16 23:00:00,None,21.84,0.0,0.0,1,Mist,mist,1380
+2018-08-17 00:00:00,None,20.78,0.0,0.0,1,Rain,light rain,809
+2018-08-17 01:00:00,None,19.63,0.0,0.0,1,Mist,mist,449
+2018-08-17 02:00:00,None,19.22,0.0,0.0,1,Haze,haze,363
+2018-08-17 03:00:00,None,18.92,0.0,0.0,20,Mist,mist,408
+2018-08-17 04:00:00,None,18.87,0.0,0.0,1,Mist,mist,899
+2018-08-17 05:00:00,None,18.4,0.0,0.0,1,Mist,mist,2821
+2018-08-17 06:00:00,None,17.92,0.0,0.0,20,Mist,mist,5243
+2018-08-17 07:00:00,None,17.42,0.0,0.0,20,Fog,fog,5994
+2018-08-17 08:00:00,None,18.13,0.0,0.0,40,Mist,mist,5406
+2018-08-17 09:00:00,None,21.05,0.0,0.0,20,Clouds,few clouds,4719
+2018-08-17 10:00:00,None,22.66,0.0,0.0,75,Clouds,broken clouds,4510
+2018-08-17 11:00:00,None,24.47,0.0,0.0,75,Clouds,broken clouds,4948
+2018-08-17 12:00:00,None,25.4,0.0,0.0,90,Clouds,overcast clouds,5076
+2018-08-17 13:00:00,None,26.36,0.0,0.0,90,Clouds,overcast clouds,5027
+2018-08-17 14:00:00,None,26.54,0.0,0.0,90,Clouds,overcast clouds,5289
+2018-08-17 15:00:00,None,27.2,0.0,0.0,75,Clouds,broken clouds,5581
+2018-08-17 16:00:00,None,27.8,0.0,0.0,1,Clear,sky is clear,5734
+2018-08-17 17:00:00,None,28.07,0.0,0.0,90,Clouds,overcast clouds,5141
+2018-08-17 18:00:00,None,28.21,0.0,0.0,1,Clear,sky is clear,4536
+2018-08-17 19:00:00,None,27.33,0.0,0.0,1,Clear,sky is clear,3703
+2018-08-17 20:00:00,None,26.14,0.0,0.0,1,Clear,sky is clear,3279
+2018-08-17 21:00:00,None,23.41,0.0,0.0,1,Clear,sky is clear,3177
+2018-08-17 22:00:00,None,21.08,0.0,0.0,40,Mist,mist,2903
+2018-08-17 23:00:00,None,19.64,0.0,0.0,1,Mist,mist,2126
+2018-08-18 00:00:00,None,19.07,0.0,0.0,1,Mist,mist,1569
+2018-08-18 01:00:00,None,18.5,0.0,0.0,1,Mist,mist,806
+2018-08-18 02:00:00,None,18.0,0.0,0.0,1,Mist,mist,598
+2018-08-18 03:00:00,None,17.28,0.0,0.0,1,Mist,mist,448
+2018-08-18 04:00:00,None,16.86,0.0,0.0,1,Fog,fog,523
+2018-08-18 05:00:00,None,16.74,0.0,0.0,90,Fog,fog,940
+2018-08-18 06:00:00,None,16.64,0.0,0.0,1,Fog,fog,1648
+2018-08-18 07:00:00,None,16.0,0.0,0.0,1,Mist,mist,2229
+2018-08-18 08:00:00,None,17.49,0.0,0.0,1,Fog,fog,2987
+2018-08-18 09:00:00,None,18.57,0.0,0.0,5,Mist,mist,3922
+2018-08-18 10:00:00,None,20.57,0.0,0.0,5,Mist,mist,5146
+2018-08-18 11:00:00,None,22.85,0.0,0.0,5,Clear,sky is clear,4916
+2018-08-18 12:00:00,None,25.19,0.0,0.0,1,Smoke,smoke,4448
+2018-08-18 13:00:00,None,26.99,0.0,0.0,75,Smoke,smoke,4438
+2018-08-18 14:00:00,None,27.66,0.0,0.0,1,Clear,sky is clear,4710
+2018-08-18 15:00:00,None,28.33,0.0,0.0,90,Haze,haze,4893
+2018-08-18 16:00:00,None,28.47,0.0,0.0,1,Clear,sky is clear,4897
+2018-08-18 17:00:00,None,28.22,0.0,0.0,1,Clear,sky is clear,4664
+2018-08-18 18:00:00,None,27.86,0.0,0.0,75,Clouds,broken clouds,4157
+2018-08-18 19:00:00,None,27.13,0.0,0.0,40,Clouds,scattered clouds,3619
+2018-08-18 20:00:00,None,25.54,0.0,0.0,75,Clouds,broken clouds,3543
+2018-08-18 21:00:00,None,23.2,0.0,0.0,75,Clouds,broken clouds,3442
+2018-08-18 22:00:00,None,21.72,0.0,0.0,5,Clear,sky is clear,3128
+2018-08-18 23:00:00,None,20.86,0.0,0.0,1,Clear,sky is clear,2044
+2018-08-19 00:00:00,None,20.2,0.0,0.0,1,Clear,sky is clear,1346
+2018-08-19 01:00:00,None,19.67,0.0,0.0,1,Clear,sky is clear,997
+2018-08-19 02:00:00,None,19.34,0.0,0.0,1,Clear,sky is clear,726
+2018-08-19 03:00:00,None,18.94,0.0,0.0,1,Clear,sky is clear,386
+2018-08-19 04:00:00,None,18.43,0.0,0.0,1,Clear,sky is clear,388
+2018-08-19 05:00:00,None,18.29,0.0,0.0,1,Mist,mist,552
+2018-08-19 06:00:00,None,18.07,0.0,0.0,1,Clear,sky is clear,994
+2018-08-19 07:00:00,None,17.93,0.0,0.0,1,Mist,mist,1277
+2018-08-19 08:00:00,None,18.85,0.0,0.0,1,Haze,haze,1971
+2018-08-19 09:00:00,None,20.46,0.0,0.0,1,Clear,sky is clear,2895
+2018-08-19 10:00:00,None,22.71,0.0,0.0,75,Clouds,broken clouds,3766
+2018-08-19 11:00:00,None,24.14,0.0,0.0,1,Clear,sky is clear,4384
+2018-08-19 12:00:00,None,26.26,0.0,0.0,90,Clouds,overcast clouds,4624
+2018-08-19 13:00:00,None,27.21,0.0,0.0,90,Clouds,overcast clouds,4596
+2018-08-19 14:00:00,None,27.8,0.0,0.0,90,Clouds,overcast clouds,4742
+2018-08-19 15:00:00,None,28.27,0.0,0.0,90,Clouds,overcast clouds,4779
+2018-08-19 16:00:00,None,28.53,0.0,0.0,90,Clouds,overcast clouds,4989
+2018-08-19 17:00:00,None,28.54,0.0,0.0,1,Clear,sky is clear,4870
+2018-08-19 18:00:00,None,27.87,0.0,0.0,40,Clouds,scattered clouds,4287
+2018-08-19 19:00:00,None,27.07,0.0,0.0,1,Clear,sky is clear,3792
+2018-08-19 20:00:00,None,25.87,0.0,0.0,1,Clear,sky is clear,3213
+2018-08-19 21:00:00,None,24.94,0.0,0.0,1,Clear,sky is clear,2682
+2018-08-19 22:00:00,None,24.27,0.0,0.0,1,Clear,sky is clear,1973
+2018-08-19 23:00:00,None,23.61,0.0,0.0,1,Rain,light rain,2369
+2018-08-20 00:00:00,None,23.07,0.0,0.0,1,Rain,light rain,922
+2018-08-20 01:00:00,None,22.47,0.0,0.0,1,Clear,sky is clear,473
+2018-08-20 02:00:00,None,21.67,0.0,0.0,75,Clouds,broken clouds,346
+2018-08-20 03:00:00,None,21.54,0.0,0.0,40,Clouds,scattered clouds,369
+2018-08-20 04:00:00,None,21.34,0.0,0.0,40,Clouds,scattered clouds,941
+2018-08-20 05:00:00,None,20.8,0.0,0.0,75,Thunderstorm,proximity thunderstorm,3005
+2018-08-20 06:00:00,None,20.53,0.0,0.0,40,Mist,mist,5352
+2018-08-20 07:00:00,None,20.36,0.0,0.0,1,Mist,mist,6077
+2018-08-20 08:00:00,None,20.4,0.0,0.0,90,Mist,mist,5349
+2018-08-20 09:00:00,None,20.4,0.0,0.0,90,Mist,mist,4777
+2018-08-20 10:00:00,None,20.93,0.0,0.0,90,Rain,light rain,4375
+2018-08-20 11:00:00,None,21.57,0.0,0.0,1,Haze,haze,4532
+2018-08-20 12:00:00,None,22.78,0.0,0.0,40,Mist,mist,4842
+2018-08-20 13:00:00,None,23.61,0.0,0.0,75,Clouds,broken clouds,4690
+2018-08-20 14:00:00,None,23.27,0.0,0.0,90,Haze,haze,5001
+2018-08-20 15:00:00,None,23.78,0.0,0.0,1,Haze,haze,5388
+2018-08-20 16:00:00,None,23.86,0.0,0.0,1,Rain,light rain,6423
+2018-08-20 17:00:00,None,24.39,0.0,0.0,40,Haze,haze,5848
+2018-08-20 18:00:00,None,23.48,0.0,0.0,1,Rain,moderate rain,4285
+2018-08-20 19:00:00,None,22.42,0.0,0.0,90,Rain,light intensity shower rain,3231
+2018-08-20 20:00:00,None,20.88,0.0,0.0,40,Mist,mist,2726
+2018-08-20 21:00:00,None,19.88,0.0,0.0,75,Rain,heavy intensity rain,2240
+2018-08-20 22:00:00,None,19.21,0.0,0.0,90,Rain,light rain,1617
+2018-08-20 23:00:00,None,18.65,0.0,0.0,20,Mist,mist,1005
+2018-08-21 00:00:00,None,18.5,0.0,0.0,40,Clouds,scattered clouds,659
+2018-08-21 01:00:00,None,18.33,0.0,0.0,40,Mist,mist,416
+2018-08-21 02:00:00,None,17.29,0.0,0.0,88,Clouds,overcast clouds,316
+2018-08-21 03:00:00,None,18.01,0.0,0.0,90,Mist,mist,336
+2018-08-21 04:00:00,None,17.72,0.0,0.0,90,Mist,mist,996
+2018-08-21 05:00:00,None,17.86,0.0,0.0,90,Mist,mist,3136
+2018-08-21 06:00:00,None,17.57,0.0,0.0,90,Drizzle,light intensity drizzle,5701
+2018-08-21 07:00:00,None,17.36,0.0,0.0,90,Clouds,overcast clouds,6837
+2018-08-21 08:00:00,None,17.43,0.0,0.0,90,Clouds,overcast clouds,6123
+2018-08-21 09:00:00,None,17.8,0.0,0.0,90,Mist,mist,5053
+2018-08-21 10:00:00,None,18.45,0.0,0.0,40,Clouds,scattered clouds,4540
+2018-08-21 11:00:00,None,19.0,0.0,0.0,40,Mist,mist,4652
+2018-08-21 12:00:00,None,19.0,0.0,0.0,20,Clouds,few clouds,4794
+2018-08-21 13:00:00,None,19.29,0.0,0.0,75,Clouds,broken clouds,4762
+2018-08-21 14:00:00,None,20.59,0.0,0.0,40,Clouds,scattered clouds,4994
+2018-08-21 15:00:00,None,21.35,0.0,0.0,90,Haze,haze,5660
+2018-08-21 16:00:00,None,22.06,0.0,0.0,75,Clouds,broken clouds,6229
+2018-08-21 17:00:00,None,22.07,0.0,0.0,75,Clouds,broken clouds,5875
+2018-08-21 18:00:00,None,22.33,0.0,0.0,40,Clouds,scattered clouds,4435
+2018-08-21 19:00:00,None,22.07,0.0,0.0,20,Clouds,few clouds,3410
+2018-08-21 20:00:00,None,20.47,0.0,0.0,20,Clouds,few clouds,3003
+2018-08-21 21:00:00,None,18.01,0.0,0.0,5,Clear,sky is clear,2504
+2018-08-21 22:00:00,None,15.71,0.0,0.0,1,Clear,sky is clear,1747
+2018-08-21 23:00:00,None,14.87,0.0,0.0,1,Clear,sky is clear,1117
+2018-08-22 00:00:00,None,14.06,0.0,0.0,1,Clear,sky is clear,635
+2018-08-22 01:00:00,None,13.79,0.0,0.0,1,Mist,mist,425
+2018-08-22 02:00:00,None,13.87,0.0,0.0,1,Clear,sky is clear,279
+2018-08-22 03:00:00,None,13.27,0.0,0.0,1,Mist,mist,393
+2018-08-22 04:00:00,None,12.67,0.0,0.0,1,Mist,mist,994
+2018-08-22 05:00:00,None,14.0,0.0,0.0,1,Clear,sky is clear,3163
+2018-08-22 06:00:00,None,11.93,0.0,0.0,1,Mist,mist,5766
+2018-08-22 07:00:00,None,11.27,0.0,0.0,5,Fog,fog,6589
+2018-08-22 08:00:00,None,12.98,0.0,0.0,1,Clear,sky is clear,6056
+2018-08-22 09:00:00,None,15.26,0.0,0.0,1,Clear,sky is clear,5116
+2018-08-22 10:00:00,None,18.46,0.0,0.0,1,Clear,sky is clear,4583
+2018-08-22 11:00:00,None,21.53,0.0,0.0,1,Clear,sky is clear,4734
+2018-08-22 12:00:00,None,24.0,0.0,0.0,1,Clear,sky is clear,5043
+2018-08-22 13:00:00,None,25.49,0.0,0.0,20,Clouds,few clouds,4938
+2018-08-22 14:00:00,None,25.8,0.0,0.0,40,Clouds,scattered clouds,5216
+2018-08-22 15:00:00,None,26.46,0.0,0.0,1,Clear,sky is clear,5707
+2018-08-22 16:00:00,None,26.73,0.0,0.0,20,Clouds,few clouds,6470
+2018-08-22 17:00:00,None,26.83,0.0,0.0,40,Clouds,scattered clouds,5819
+2018-08-22 18:00:00,None,26.48,0.0,0.0,20,Clouds,few clouds,4446
+2018-08-22 19:00:00,None,25.58,0.0,0.0,5,Clear,sky is clear,3444
+2018-08-22 20:00:00,None,23.79,0.0,0.0,5,Clear,sky is clear,3154
+2018-08-22 21:00:00,None,20.59,0.0,0.0,1,Clear,sky is clear,2627
+2018-08-22 22:00:00,None,18.2,0.0,0.0,1,Clear,sky is clear,1928
+2018-08-22 23:00:00,None,16.45,0.0,0.0,1,Clear,sky is clear,1169
+2018-08-23 00:00:00,State Fair,15.87,0.0,0.0,1,Clear,sky is clear,596
+2018-08-23 01:00:00,State Fair,15.51,0.0,0.0,1,Clear,sky is clear,402
+2018-08-23 03:00:00,State Fair,15.16,0.0,0.0,1,Clear,sky is clear,381
+2018-08-23 04:00:00,State Fair,14.39,0.0,0.0,1,Clear,sky is clear,976
+2018-08-23 05:00:00,State Fair,14.22,0.0,0.0,1,Clear,sky is clear,3163
+2018-08-23 06:00:00,State Fair,13.02,0.0,0.0,1,Clear,sky is clear,5860
+2018-08-23 07:00:00,State Fair,12.82,0.0,0.0,5,Clear,sky is clear,6815
+2018-08-23 08:00:00,State Fair,14.5,0.0,0.0,1,Mist,mist,6162
+2018-08-23 09:00:00,State Fair,16.8,0.0,0.0,1,Clear,sky is clear,5583
+2018-08-23 10:00:00,State Fair,19.76,0.0,0.0,1,Clear,sky is clear,4837
+2018-08-23 11:00:00,State Fair,22.33,0.0,0.0,5,Clear,sky is clear,5015
+2018-08-23 12:00:00,State Fair,23.58,0.0,0.0,1,Clear,sky is clear,5136
+2018-08-23 13:00:00,State Fair,24.75,0.0,0.0,20,Clouds,few clouds,5051
+2018-08-23 14:00:00,State Fair,25.43,0.0,0.0,75,Clouds,broken clouds,5312
+2018-08-23 15:00:00,State Fair,25.54,0.0,0.0,75,Clouds,broken clouds,5848
+2018-08-23 16:00:00,State Fair,25.82,0.0,0.0,75,Clouds,broken clouds,6586
+2018-08-23 17:00:00,State Fair,25.2,0.0,0.0,90,Clouds,overcast clouds,5780
+2018-08-23 18:00:00,State Fair,24.77,0.0,0.0,90,Clouds,overcast clouds,4750
+2018-08-23 19:00:00,State Fair,24.1,0.0,0.0,75,Clouds,broken clouds,3519
+2018-08-23 20:00:00,State Fair,23.46,0.0,0.0,75,Clouds,broken clouds,2996
+2018-08-23 21:00:00,State Fair,22.56,0.0,0.0,40,Clouds,scattered clouds,2717
+2018-08-23 22:00:00,State Fair,22.18,0.0,0.0,40,Clouds,scattered clouds,2107
+2018-08-23 23:00:00,State Fair,22.36,0.0,0.0,90,Clouds,overcast clouds,1904
+2018-08-24 00:00:00,None,21.74,0.0,0.0,90,Thunderstorm,proximity thunderstorm,790
+2018-08-24 01:00:00,None,21.28,0.0,0.0,90,Rain,light rain,505
+2018-08-24 02:00:00,None,20.51,1.02,0.0,90,Rain,moderate rain,387
+2018-08-24 03:00:00,None,20.04,1.27,0.0,90,Drizzle,light intensity drizzle,424
+2018-08-24 04:00:00,None,19.94,0.25,0.0,90,Rain,light rain,916
+2018-08-24 05:00:00,None,19.52,0.51,0.0,90,Rain,light rain,2950
+2018-08-24 06:00:00,None,18.74,0.98,0.0,90,Drizzle,heavy intensity drizzle,5259
+2018-08-24 07:00:00,None,18.64,0.42,0.0,90,Drizzle,light intensity drizzle,6243
+2018-08-24 08:00:00,None,18.63,0.38,0.0,90,Rain,light rain,5687
+2018-08-24 09:00:00,None,18.7,2.41,0.0,90,Rain,heavy intensity rain,4971
+2018-08-24 10:00:00,None,18.64,2.03,0.0,90,Mist,mist,4539
+2018-08-24 11:00:00,None,18.59,4.0,0.0,90,Thunderstorm,thunderstorm with light drizzle,4391
+2018-08-24 12:00:00,None,18.63,5.84,0.0,90,Thunderstorm,thunderstorm with light drizzle,4971
+2018-08-24 13:00:00,None,18.94,2.76,0.0,90,Thunderstorm,proximity thunderstorm,5149
+2018-08-24 14:00:00,None,19.41,2.2,0.0,90,Rain,heavy intensity rain,5499
+2018-08-24 15:00:00,None,19.57,2.88,0.0,90,Mist,mist,5879
+2018-08-24 16:00:00,None,19.24,1.82,0.0,90,Rain,proximity shower rain,6088
+2018-08-24 17:00:00,None,19.47,5.62,0.0,90,Mist,mist,5750
+2018-08-24 18:00:00,None,19.75,2.86,0.0,90,Rain,moderate rain,4755
+2018-08-24 19:00:00,None,19.17,0.42,0.0,90,Rain,light rain,3467
+2018-08-24 20:00:00,None,18.95,0.76,0.0,75,Rain,light rain,3076
+2018-08-24 21:00:00,None,18.13,1.02,0.0,20,Rain,moderate rain,3164
+2018-08-24 22:00:00,None,17.88,1.02,0.0,56,Rain,moderate rain,2435
+2018-08-24 23:00:00,None,17.73,0.25,0.0,75,Rain,light rain,1860
+2018-08-25 00:00:00,None,17.82,1.78,0.0,90,Mist,mist,1089
+2018-08-25 01:00:00,None,17.81,0.63,0.0,90,Mist,mist,725
+2018-08-25 02:00:00,None,17.79,0.25,0.0,90,Rain,light rain,495
+2018-08-25 03:00:00,None,17.75,1.78,0.0,90,Rain,moderate rain,366
+2018-08-25 04:00:00,None,17.81,1.78,0.0,90,Mist,mist,500
+2018-08-25 05:00:00,None,17.86,0.76,0.0,90,Mist,mist,875
+2018-08-25 06:00:00,None,17.94,1.02,0.0,90,Mist,mist,1837
+2018-08-25 07:00:00,None,17.88,1.02,0.0,90,Fog,fog,2672
+2018-08-25 08:00:00,None,17.93,0.76,0.0,90,Fog,fog,3503
+2018-08-25 09:00:00,None,18.33,1.78,0.0,90,Rain,moderate rain,4100
+2018-08-25 10:00:00,None,19.14,1.78,0.0,90,Mist,mist,4509
+2018-08-25 11:00:00,None,20.17,1.78,0.0,90,Mist,mist,4647
+2018-08-25 12:00:00,None,20.75,1.78,0.0,90,Rain,moderate rain,4846
+2018-08-25 13:00:00,None,21.79,1.02,0.0,75,Rain,moderate rain,4585
+2018-08-25 14:00:00,None,22.82,1.02,0.0,90,Rain,moderate rain,4696
+2018-08-25 15:00:00,None,23.09,1.02,0.0,75,Rain,moderate rain,5015
+2018-08-25 16:00:00,None,24.5,1.78,0.0,75,Rain,moderate rain,4677
+2018-08-25 17:00:00,None,24.85,1.02,0.0,40,Rain,moderate rain,4541
+2018-08-25 18:00:00,None,24.66,1.78,0.0,40,Rain,moderate rain,3914
+2018-08-25 19:00:00,None,24.01,1.78,0.0,20,Rain,moderate rain,3371
+2018-08-25 20:00:00,None,22.67,1.78,0.0,20,Rain,moderate rain,3071
+2018-08-25 21:00:00,None,20.71,1.02,0.0,5,Rain,moderate rain,3156
+2018-08-25 22:00:00,None,18.99,1.78,0.0,5,Rain,moderate rain,2713
+2018-08-25 23:00:00,None,18.0,1.78,0.0,1,Mist,mist,2134
+2018-08-26 00:00:00,None,17.58,1.78,0.0,1,Rain,moderate rain,1375
+2018-08-26 01:00:00,None,17.02,1.02,0.0,1,Mist,mist,855
+2018-08-26 02:00:00,None,17.06,1.78,0.0,1,Mist,mist,614
+2018-08-26 03:00:00,None,17.63,1.78,0.0,1,Mist,mist,382
+2018-08-26 04:00:00,None,18.07,1.02,0.0,1,Rain,moderate rain,325
+2018-08-26 05:00:00,None,18.65,1.78,0.0,90,Mist,mist,551
+2018-08-26 06:00:00,None,19.19,1.78,0.0,75,Rain,moderate rain,1106
+2018-08-26 07:00:00,None,19.41,5.08,0.0,90,Thunderstorm,proximity thunderstorm,1657
+2018-08-26 08:00:00,None,20.0,0.93,0.0,75,Rain,light rain,2467
+2018-08-26 09:00:00,None,21.02,1.15,0.0,1,Rain,moderate rain,3408
+2018-08-26 10:00:00,None,22.05,1.02,0.0,75,Rain,moderate rain,4017
+2018-08-26 11:00:00,None,22.89,1.78,0.0,1,Rain,moderate rain,4394
+2018-08-26 12:00:00,None,23.54,1.78,0.0,75,Rain,moderate rain,4638
+2018-08-26 13:00:00,None,25.24,1.02,0.0,90,Rain,moderate rain,4494
+2018-08-26 14:00:00,None,25.68,1.78,0.0,75,Thunderstorm,thunderstorm,4565
+2018-08-26 15:00:00,None,26.24,1.15,0.0,75,Thunderstorm,thunderstorm,4289
+2018-08-26 16:00:00,None,27.24,1.78,0.0,75,Rain,moderate rain,4259
+2018-08-26 17:00:00,None,28.95,1.78,0.0,40,Rain,moderate rain,3998
+2018-08-26 18:00:00,None,28.09,1.78,0.0,20,Rain,moderate rain,3688
+2018-08-26 19:00:00,None,27.55,1.78,0.0,5,Rain,moderate rain,3165
+2018-08-26 20:00:00,None,26.1,1.78,0.0,5,Rain,moderate rain,2840
+2018-08-26 21:00:00,None,24.63,1.78,0.0,40,Rain,moderate rain,2330
+2018-08-26 22:00:00,None,24.42,1.78,0.0,5,Rain,moderate rain,1913
+2018-08-26 23:00:00,None,23.74,1.78,0.0,40,Rain,moderate rain,1208
+2018-08-27 00:00:00,None,23.69,1.78,0.0,1,Rain,moderate rain,666
+2018-08-27 01:00:00,None,23.8,1.78,0.0,90,Mist,mist,337
+2018-08-27 02:00:00,None,23.83,1.15,0.0,75,Rain,moderate rain,292
+2018-08-27 03:00:00,None,23.32,1.78,0.0,1,Rain,moderate rain,358
+2018-08-27 04:00:00,None,23.19,1.02,0.0,1,Rain,moderate rain,933
+2018-08-27 05:00:00,None,23.47,1.78,0.0,20,Rain,moderate rain,3129
+2018-08-27 06:00:00,None,23.14,1.78,0.0,75,Rain,moderate rain,5575
+2018-08-27 07:00:00,None,23.19,1.78,0.0,75,Rain,moderate rain,6493
+2018-08-27 08:00:00,None,23.85,1.78,0.0,75,Rain,moderate rain,6125
+2018-08-27 09:00:00,None,24.7,1.78,0.0,40,Rain,moderate rain,5094
+2018-08-27 10:00:00,None,25.54,1.78,0.0,90,Rain,moderate rain,4672
+2018-08-27 11:00:00,None,26.62,0.76,0.0,90,Rain,light rain,4775
+2018-08-27 12:00:00,None,26.85,1.78,0.0,90,Rain,moderate rain,4880
+2018-08-27 13:00:00,None,27.1,1.78,0.0,90,Rain,moderate rain,4890
+2018-08-27 14:00:00,None,27.27,1.78,0.0,90,Rain,moderate rain,5048
+2018-08-27 15:00:00,None,27.38,1.27,0.0,1,Rain,moderate rain,5661
+2018-08-27 16:00:00,None,27.69,1.78,0.0,1,Rain,moderate rain,6535
+2018-08-27 17:00:00,None,27.36,1.78,0.0,40,Rain,moderate rain,5298
+2018-08-27 18:00:00,None,24.33,4.06,0.0,75,Rain,heavy intensity rain,3629
+2018-08-27 19:00:00,None,21.19,1.85,0.0,90,Rain,moderate rain,2922
+2018-08-27 20:00:00,None,20.48,1.52,0.0,40,Rain,moderate rain,2536
+2018-08-27 21:00:00,None,19.66,1.78,0.0,40,Rain,moderate rain,2139
+2018-08-27 22:00:00,None,19.35,2.79,0.0,20,Rain,moderate rain,1503
+2018-08-27 23:00:00,None,19.0,2.79,0.0,40,Rain,moderate rain,1014
+2018-08-28 00:00:00,None,18.31,2.79,0.0,75,Rain,moderate rain,576
+2018-08-28 01:00:00,None,17.74,1.52,0.0,90,Rain,moderate rain,364
+2018-08-28 02:00:00,None,17.42,1.52,0.0,90,Mist,mist,234
+2018-08-28 03:00:00,None,17.29,2.79,0.0,90,Rain,moderate rain,367
+2018-08-28 04:00:00,None,17.11,1.52,0.0,90,Rain,moderate rain,986
+2018-08-28 05:00:00,None,16.95,1.52,0.0,90,Mist,mist,3161
+2018-08-28 06:00:00,None,16.52,2.79,0.0,90,Rain,moderate rain,5611
+2018-08-28 07:00:00,None,16.15,1.1,0.0,75,Rain,moderate rain,6147
+2018-08-28 08:00:00,None,16.13,0.61,0.0,75,Rain,moderate rain,5692
+2018-08-28 09:00:00,None,16.31,1.27,0.0,40,Rain,heavy intensity rain,5153
+2018-08-28 10:00:00,None,16.45,0.89,0.0,90,Rain,moderate rain,4624
+2018-08-28 11:00:00,None,17.03,0.93,0.0,90,Rain,moderate rain,4678
+2018-08-28 12:00:00,None,17.08,0.43,0.0,90,Mist,mist,4954
+2018-08-28 13:00:00,None,17.17,0.71,0.0,90,Rain,moderate rain,5032
+2018-08-28 14:00:00,None,17.34,0.25,0.0,90,Rain,light rain,5273
+2018-08-28 15:00:00,None,17.56,0.25,0.0,90,Rain,light rain,5865
+2018-08-28 16:00:00,None,17.73,0.25,0.0,90,Rain,light rain,6657
+2018-08-28 17:00:00,None,17.86,0.25,0.0,75,Rain,light rain,5716
+2018-08-28 18:00:00,None,17.89,0.25,0.0,90,Rain,light rain,4363
+2018-08-28 19:00:00,None,17.53,0.38,0.0,90,Drizzle,light intensity drizzle,3406
+2018-08-28 20:00:00,None,17.02,0.38,0.0,90,Rain,moderate rain,2896
+2018-08-28 21:00:00,None,16.39,0.25,0.0,90,Rain,light rain,2576
+2018-08-28 22:00:00,None,15.65,0.25,0.0,90,Rain,light rain,1733
+2018-08-28 23:00:00,None,15.04,0.25,0.0,75,Rain,light rain,1153
+2018-08-29 00:00:00,None,14.26,0.25,0.0,1,Rain,light rain,623
+2018-08-29 01:00:00,None,13.39,0.25,0.0,1,Rain,light rain,335
+2018-08-29 02:00:00,None,12.47,0.25,0.0,1,Rain,light rain,299
+2018-08-29 03:00:00,None,12.16,0.25,0.0,90,Rain,light rain,372
+2018-08-29 04:00:00,None,11.63,0.25,0.0,40,Rain,light rain,981
+2018-08-29 05:00:00,None,11.62,0.25,0.0,90,Rain,light rain,3103
+2018-08-29 06:00:00,None,11.09,0.25,0.0,1,Mist,mist,5902
+2018-08-29 07:00:00,None,10.72,0.25,0.0,40,Mist,mist,6775
+2018-08-29 08:00:00,None,11.65,0.25,0.0,90,Mist,mist,6164
+2018-08-29 09:00:00,None,12.86,0.25,0.0,40,Rain,light rain,5421
+2018-08-29 10:00:00,None,14.82,0.25,0.0,75,Rain,light rain,4871
+2018-08-29 11:00:00,None,16.32,0.0,0.0,75,Clouds,broken clouds,4969
+2018-08-29 12:00:00,None,17.28,0.25,0.0,75,Rain,light rain,5134
+2018-08-29 13:00:00,None,17.92,0.25,0.0,75,Rain,light rain,4999
+2018-08-29 14:00:00,None,18.96,0.25,0.0,75,Rain,light rain,5349
+2018-08-29 15:00:00,None,19.76,0.25,0.0,75,Rain,light rain,5814
+2018-08-29 16:00:00,None,20.76,0.0,0.0,75,Clouds,broken clouds,6578
+2018-08-29 17:00:00,None,20.72,0.25,0.0,75,Rain,light rain,5860
+2018-08-29 18:00:00,None,20.89,0.25,0.0,40,Rain,light rain,4554
+2018-08-29 19:00:00,None,20.39,0.25,0.0,75,Rain,light rain,3487
+2018-08-29 20:00:00,None,18.76,0.25,0.0,1,Rain,light rain,3205
+2018-08-29 21:00:00,None,15.94,0.25,0.0,20,Rain,light rain,2800
+2018-08-29 22:00:00,None,14.44,0.25,0.0,1,Rain,light rain,2106
+2018-08-29 23:00:00,None,13.44,0.25,0.0,1,Rain,light rain,1272
+2018-08-30 00:00:00,None,13.09,0.25,0.0,1,Rain,light rain,670
+2018-08-30 01:00:00,None,12.38,0.25,0.0,1,Rain,light rain,456
+2018-08-30 02:00:00,None,12.2,0.25,0.0,1,Rain,light rain,326
+2018-08-30 03:00:00,None,12.18,0.25,0.0,1,Rain,light rain,388
+2018-08-30 04:00:00,None,12.34,0.25,0.0,1,Rain,light rain,1008
+2018-08-30 05:00:00,None,12.26,0.25,0.0,1,Rain,light rain,3070
+2018-08-30 06:00:00,None,12.09,0.25,0.0,40,Rain,light rain,5886
+2018-08-30 07:00:00,None,12.09,0.25,0.0,1,Rain,light rain,6466
+2018-08-30 08:00:00,None,12.95,0.25,0.0,1,Rain,light rain,5995
+2018-08-30 09:00:00,None,15.28,0.25,0.0,20,Rain,light rain,5467
+2018-08-30 10:00:00,None,17.41,0.25,0.0,1,Rain,light rain,4911
+2018-08-30 11:00:00,None,19.66,0.25,0.0,5,Rain,light rain,5095
+2018-08-30 12:00:00,None,20.96,0.25,0.0,5,Rain,light rain,5308
+2018-08-30 13:00:00,None,21.77,0.25,0.0,1,Rain,light rain,5213
+2018-08-30 14:00:00,None,22.71,0.25,0.0,1,Rain,light rain,5680
+2018-08-30 15:00:00,None,23.52,0.25,0.0,40,Rain,light rain,6238
+2018-08-30 16:00:00,None,24.13,0.25,0.0,20,Rain,light rain,6453
+2018-08-30 17:00:00,None,24.28,0.25,0.0,1,Rain,light rain,5775
+2018-08-30 18:00:00,None,24.09,0.25,0.0,1,Rain,light rain,4531
+2018-08-30 19:00:00,None,23.23,0.25,0.0,90,Rain,light rain,3884
+2018-08-30 20:00:00,None,22.57,0.25,0.0,90,Rain,light rain,3332
+2018-08-30 21:00:00,None,22.22,0.25,0.0,90,Rain,light rain,3049
+2018-08-30 22:00:00,None,21.99,0.25,0.0,90,Rain,light rain,2221
+2018-08-30 23:00:00,None,21.78,0.25,0.0,75,Rain,light rain,1396
+2018-08-31 00:00:00,None,21.61,0.25,0.0,75,Rain,light rain,764
+2018-08-31 01:00:00,None,21.46,0.25,0.0,75,Rain,light rain,456
+2018-08-31 02:00:00,None,21.39,0.25,0.0,90,Rain,light rain,358
+2018-08-31 03:00:00,None,20.89,1.4,0.0,90,Rain,moderate rain,378
+2018-08-31 04:00:00,None,20.22,0.85,0.0,90,Drizzle,light intensity drizzle,851
+2018-08-31 05:00:00,None,20.36,0.81,0.0,40,Thunderstorm,thunderstorm,2754
+2018-08-31 06:00:00,None,20.89,0.25,0.0,75,Rain,moderate rain,5200
+2018-08-31 07:00:00,None,20.68,0.25,0.0,40,Rain,light rain,6270
+2018-08-31 08:00:00,None,20.85,0.25,0.0,75,Rain,light rain,5687
+2018-08-31 09:00:00,None,21.32,0.25,0.0,40,Rain,light rain,5328
+2018-08-31 10:00:00,None,22.53,0.25,0.0,1,Rain,light rain,5102
+2018-08-31 11:00:00,None,23.71,0.25,0.0,90,Rain,light rain,5359
+2018-08-31 12:00:00,None,23.53,0.0,0.0,90,Clouds,overcast clouds,5587
+2018-08-31 13:00:00,None,23.97,0.25,0.0,75,Rain,light rain,5400
+2018-08-31 14:00:00,None,26.1,0.25,0.0,75,Rain,light rain,5705
+2018-08-31 15:00:00,None,27.12,0.25,0.0,75,Rain,light rain,5998
+2018-08-31 16:00:00,None,28.01,0.25,0.0,75,Rain,light rain,5925
+2018-08-31 17:00:00,None,27.64,0.25,0.0,1,Rain,light rain,5418
+2018-08-31 18:00:00,None,27.25,0.25,0.0,75,Rain,light rain,4935
+2018-08-31 19:00:00,None,26.32,0.25,0.0,75,Thunderstorm,proximity thunderstorm,3945
+2018-08-31 20:00:00,None,25.31,0.25,0.0,1,Rain,light rain,3233
+2018-08-31 21:00:00,None,24.29,0.25,0.0,75,Rain,light rain,2910
+2018-08-31 22:00:00,None,23.8,0.25,0.0,1,Rain,light rain,2830
+2018-08-31 23:00:00,None,23.53,0.25,0.0,40,Rain,light rain,2147
+2018-09-01 00:00:00,None,23.12,0.25,0.0,1,Rain,light rain,1335
+2018-09-01 01:00:00,None,22.3,0.25,0.0,1,Rain,light rain,785
+2018-09-01 02:00:00,None,22.01,0.25,0.0,75,Rain,light rain,569
+2018-09-01 03:00:00,None,21.99,0.25,0.0,40,Rain,light rain,425
+2018-09-01 04:00:00,None,21.77,0.25,0.0,40,Rain,moderate rain,419
+2018-09-01 05:00:00,None,21.55,0.25,0.0,90,Rain,light rain,741
+2018-09-01 06:00:00,None,21.46,0.25,0.0,90,Rain,light rain,1529
+2018-09-01 07:00:00,None,21.38,0.25,0.0,40,Mist,mist,2477
+2018-09-01 08:00:00,None,21.38,0.25,0.0,75,Rain,moderate rain,3476
+2018-09-01 09:00:00,None,21.9,0.0,0.0,90,Mist,mist,4212
+2018-09-01 10:00:00,None,22.76,0.25,0.0,90,Mist,mist,4578
+2018-09-01 11:00:00,None,23.91,0.25,0.0,90,Rain,light rain,4897
+2018-09-01 12:00:00,None,25.28,0.25,0.0,20,Rain,light rain,4854
+2018-09-01 13:00:00,None,26.37,0.25,0.0,40,Rain,light rain,4972
+2018-09-01 14:00:00,None,27.36,0.25,0.0,40,Rain,light rain,5056
+2018-09-01 15:00:00,None,28.32,0.25,0.0,40,Rain,light rain,4719
+2018-09-01 16:00:00,None,28.83,0.25,0.0,1,Rain,light rain,4649
+2018-09-01 17:00:00,None,29.34,0.25,0.0,1,Rain,light rain,4622
+2018-09-01 18:00:00,None,28.82,0.25,0.0,1,Rain,light rain,4261
+2018-09-01 19:00:00,None,28.21,0.25,0.0,1,Rain,light rain,3518
+2018-09-01 20:00:00,None,25.97,0.25,0.0,1,Rain,light rain,3196
+2018-09-01 21:00:00,None,23.24,0.25,0.0,40,Rain,light rain,2880
+2018-09-01 22:00:00,None,22.43,0.25,0.0,5,Rain,light rain,2815
+2018-09-01 23:00:00,None,21.86,0.25,0.0,1,Rain,light rain,1945
+2018-09-02 00:00:00,None,21.59,0.25,0.0,1,Rain,light rain,1273
+2018-09-02 01:00:00,None,21.34,0.25,0.0,1,Rain,light rain,801
+2018-09-02 02:00:00,None,21.35,0.25,0.0,40,Rain,light rain,565
+2018-09-02 03:00:00,None,21.44,0.25,0.0,1,Rain,light rain,386
+2018-09-02 04:00:00,None,21.42,0.25,0.0,1,Mist,mist,316
+2018-09-02 05:00:00,None,22.04,0.25,0.0,40,Rain,light rain,532
+2018-09-02 06:00:00,None,21.95,0.25,0.0,40,Mist,mist,1003
+2018-09-02 07:00:00,None,21.54,0.25,0.0,40,Rain,light rain,1607
+2018-09-02 08:00:00,None,21.26,0.25,0.0,90,Rain,light rain,2334
+2018-09-02 09:00:00,None,21.22,0.25,0.0,90,Rain,light rain,2929
+2018-09-02 10:00:00,None,20.62,3.94,0.0,90,Mist,mist,3571
+2018-09-02 11:00:00,None,21.1,3.4,0.0,90,Rain,moderate rain,4040
+2018-09-02 12:00:00,None,21.68,1.4,0.0,75,Rain,moderate rain,4549
+2018-09-02 13:00:00,None,22.38,0.25,0.0,1,Rain,light rain,4414
+2018-09-02 14:00:00,None,24.18,0.25,0.0,75,Rain,light rain,4299
+2018-09-02 15:00:00,None,25.51,0.25,0.0,75,Rain,light rain,4330
+2018-09-02 16:00:00,None,26.29,0.25,0.0,1,Rain,light rain,4197
+2018-09-02 17:00:00,None,26.85,0.25,0.0,40,Rain,light rain,3833
+2018-09-02 18:00:00,None,26.44,0.25,0.0,75,Rain,light rain,3601
+2018-09-02 19:00:00,None,25.77,0.25,0.0,1,Rain,light rain,3098
+2018-09-02 20:00:00,None,24.02,0.25,0.0,75,Rain,light rain,3115
+2018-09-02 21:00:00,None,22.31,0.25,0.0,1,Rain,light rain,2669
+2018-09-02 22:00:00,None,20.7,0.25,0.0,20,Rain,light rain,2066
+2018-09-02 23:00:00,None,19.68,0.25,0.0,1,Rain,light rain,1475
+2018-09-03 00:00:00,Labor Day,19.28,0.25,0.0,1,Mist,mist,962
+2018-09-03 01:00:00,Labor Day,18.5,0.25,0.0,1,Mist,mist,694
+2018-09-03 02:00:00,Labor Day,18.59,0.25,0.0,40,Rain,light rain,421
+2018-09-03 03:00:00,Labor Day,18.48,0.25,0.0,40,Rain,light rain,310
+2018-09-03 04:00:00,Labor Day,18.44,0.25,0.0,75,Rain,light rain,325
+2018-09-03 05:00:00,Labor Day,18.33,0.25,0.0,1,Mist,mist,590
+2018-09-03 06:00:00,Labor Day,18.61,0.25,0.0,1,Haze,haze,1141
+2018-09-03 07:00:00,Labor Day,18.46,0.25,0.0,75,Mist,mist,1556
+2018-09-03 08:00:00,Labor Day,18.66,0.25,0.0,75,Mist,mist,1995
+2018-09-03 09:00:00,Labor Day,19.36,0.25,0.0,90,Rain,light rain,2524
+2018-09-03 10:00:00,Labor Day,20.53,0.25,0.0,90,Mist,mist,3050
+2018-09-03 11:00:00,Labor Day,21.62,0.64,0.0,90,Mist,mist,3616
+2018-09-03 12:00:00,Labor Day,22.61,0.25,0.0,90,Rain,light rain,3901
+2018-09-03 13:00:00,Labor Day,23.61,0.25,0.0,90,Rain,light rain,4110
+2018-09-03 14:00:00,Labor Day,23.44,0.25,0.0,90,Rain,light rain,4446
+2018-09-03 15:00:00,Labor Day,23.5,0.25,0.0,90,Rain,light rain,4411
+2018-09-03 16:00:00,Labor Day,23.61,0.25,0.0,90,Drizzle,light intensity drizzle,4017
+2018-09-03 17:00:00,Labor Day,23.45,0.89,0.0,90,Rain,moderate rain,3900
+2018-09-03 18:00:00,Labor Day,23.09,0.34,0.0,90,Rain,moderate rain,3487
+2018-09-03 19:00:00,Labor Day,22.12,0.44,0.0,90,Drizzle,drizzle,3006
+2018-09-03 20:00:00,Labor Day,21.67,0.51,0.0,90,Drizzle,light intensity drizzle,2627
+2018-09-03 21:00:00,Labor Day,21.65,0.25,0.0,90,Rain,proximity shower rain,2081
+2018-09-03 22:00:00,Labor Day,21.34,0.25,0.0,90,Mist,mist,1588
+2018-09-03 23:00:00,Labor Day,21.31,0.25,0.0,90,Rain,light rain,1012
+2018-09-04 00:00:00,None,21.17,0.25,0.0,90,Rain,moderate rain,528
+2018-09-04 01:00:00,None,21.16,0.25,0.0,90,Rain,light rain,321
+2018-09-04 02:00:00,None,21.12,0.25,0.0,90,Rain,light rain,254
+2018-09-04 03:00:00,None,21.18,0.25,0.0,90,Rain,light rain,332
+2018-09-04 04:00:00,None,21.18,0.25,0.0,90,Rain,light rain,901
+2018-09-04 05:00:00,None,21.13,0.25,0.0,90,Rain,light rain,2863
+2018-09-04 06:00:00,None,21.09,0.38,0.0,75,Rain,moderate rain,5280
+2018-09-04 07:00:00,None,20.87,0.63,0.0,1,Drizzle,drizzle,6379
+2018-09-04 08:00:00,None,20.95,0.32,0.0,90,Mist,mist,5856
+2018-09-04 09:00:00,None,21.28,2.62,0.0,90,Thunderstorm,proximity thunderstorm,5242
+2018-09-04 10:00:00,None,21.63,0.69,0.0,90,Thunderstorm,proximity thunderstorm,4403
+2018-09-04 11:00:00,None,22.13,1.21,0.0,90,Mist,mist,4477
+2018-09-04 12:00:00,None,22.76,1.14,0.0,40,Rain,moderate rain,4583
+2018-09-04 13:00:00,None,23.26,0.51,0.0,90,Rain,moderate rain,4652
+2018-09-04 14:00:00,None,23.01,1.85,0.0,90,Mist,mist,4785
+2018-09-04 15:00:00,None,22.67,2.61,0.0,90,Rain,heavy intensity rain,5436
+2018-09-04 16:00:00,None,22.45,2.76,0.0,90,Mist,mist,5667
+2018-09-04 17:00:00,None,21.86,1.6,0.0,90,Mist,mist,5494
+2018-09-04 18:00:00,None,20.97,2.92,0.0,75,Thunderstorm,proximity thunderstorm with rain,4383
+2018-09-04 19:00:00,None,20.64,3.1,0.0,90,Mist,mist,3017
+2018-09-04 20:00:00,None,20.51,2.6,0.0,90,Mist,mist,2385
+2018-09-04 21:00:00,None,20.49,1.45,0.0,90,Mist,mist,2105
+2018-09-04 22:00:00,None,20.47,2.26,0.0,90,Drizzle,light intensity drizzle,1351
+2018-09-04 23:00:00,None,19.72,1.4,0.0,90,Drizzle,light intensity drizzle,921
+2018-09-05 00:00:00,None,19.47,1.06,0.0,75,Drizzle,drizzle,522
+2018-09-05 01:00:00,None,19.29,0.44,0.0,90,Drizzle,light intensity drizzle,304
+2018-09-05 02:00:00,None,19.12,0.51,0.0,1,Rain,light rain,254
+2018-09-05 03:00:00,None,19.03,0.28,0.0,40,Rain,light rain,323
+2018-09-05 04:00:00,None,19.03,0.28,0.0,90,Drizzle,drizzle,882
+2018-09-05 05:00:00,None,18.8,0.29,0.0,75,Rain,moderate rain,3013
+2018-09-05 06:00:00,None,18.64,0.25,0.0,75,Drizzle,drizzle,5633
+2018-09-05 07:00:00,None,18.41,0.51,0.0,90,Drizzle,light intensity drizzle,6668
+2018-09-05 08:00:00,None,18.06,0.0,0.0,90,Clouds,overcast clouds,6327
+2018-09-05 09:00:00,None,17.14,0.0,0.0,90,Clouds,overcast clouds,5237
+2018-09-05 10:00:00,None,17.16,0.0,0.0,90,Clouds,overcast clouds,4599
+2018-09-05 11:00:00,None,17.37,0.0,0.0,90,Clouds,overcast clouds,4635
+2018-09-05 12:00:00,None,17.98,0.0,0.0,75,Clouds,broken clouds,5001
+2018-09-05 13:00:00,None,18.81,0.0,0.0,1,Clear,sky is clear,4781
+2018-09-05 14:00:00,None,19.81,0.0,0.0,1,Clear,sky is clear,4816
+2018-09-05 15:00:00,None,20.89,0.0,0.0,75,Clouds,broken clouds,5661
+2018-09-05 16:00:00,None,21.45,0.0,0.0,75,Clouds,broken clouds,6555
+2018-09-05 17:00:00,None,21.64,0.0,0.0,1,Clear,sky is clear,5938
+2018-09-05 18:00:00,None,21.52,0.0,0.0,1,Clear,sky is clear,4426
+2018-09-05 19:00:00,None,20.85,0.25,0.0,1,Rain,light rain,3414
+2018-09-05 20:00:00,None,18.81,0.51,0.0,1,Rain,light rain,3130
+2018-09-05 21:00:00,None,16.29,1.02,0.0,40,Rain,moderate rain,2532
+2018-09-05 22:00:00,None,14.82,1.02,0.0,5,Rain,moderate rain,1629
+2018-09-05 23:00:00,None,13.1,2.03,0.0,1,Rain,moderate rain,993
+2018-09-06 00:00:00,None,12.93,2.79,0.0,1,Mist,mist,570
+2018-09-06 01:00:00,None,12.23,3.3,0.0,1,Rain,moderate rain,350
+2018-09-06 02:00:00,None,11.99,3.05,0.0,1,Mist,mist,281
+2018-09-06 03:00:00,None,11.88,2.79,0.0,1,Mist,mist,337
+2018-09-06 04:00:00,None,11.14,2.79,0.0,1,Fog,fog,909
+2018-09-06 05:00:00,None,10.73,2.29,0.0,1,Mist,mist,3036
+2018-09-06 06:00:00,None,9.69,2.29,0.0,1,Rain,moderate rain,5868
+2018-09-06 07:00:00,None,9.09,2.79,0.0,20,Rain,moderate rain,6526
+2018-09-06 08:00:00,None,11.08,2.54,0.0,1,Rain,moderate rain,5996
+2018-09-06 09:00:00,None,12.52,1.27,0.0,5,Rain,moderate rain,5328
+2018-09-06 10:00:00,None,15.59,0.51,0.0,1,Rain,light rain,4579
+2018-09-06 11:00:00,None,17.7,0.0,0.0,1,Clear,sky is clear,4727
+2018-09-06 12:00:00,None,18.89,0.25,0.0,1,Rain,light rain,4765
+2018-09-06 13:00:00,None,19.98,0.0,0.0,1,Clear,sky is clear,4853
+2018-09-06 14:00:00,None,20.82,0.0,0.0,40,Clouds,scattered clouds,4947
+2018-09-06 15:00:00,None,21.75,0.0,0.0,1,Clear,sky is clear,5786
+2018-09-06 16:00:00,None,22.35,0.0,0.0,40,Clouds,scattered clouds,6396
+2018-09-06 17:00:00,None,22.43,0.0,0.0,75,Clouds,broken clouds,6008
+2018-09-06 18:00:00,None,22.22,0.0,0.0,75,Clouds,broken clouds,4373
+2018-09-06 19:00:00,None,21.02,0.0,0.0,75,Clouds,broken clouds,3382
+2018-09-06 20:00:00,None,18.28,0.0,0.0,1,Clear,sky is clear,3223
+2018-09-06 21:00:00,None,15.81,0.0,0.0,40,Clouds,scattered clouds,2712
+2018-09-06 22:00:00,None,13.7,0.0,0.0,1,Clear,sky is clear,2096
+2018-09-06 23:00:00,None,12.86,0.0,0.0,1,Clear,sky is clear,1248
+2018-09-07 00:00:00,None,12.34,0.0,0.0,1,Clear,sky is clear,550
+2018-09-07 01:00:00,None,11.94,0.0,0.0,1,Clear,sky is clear,417
+2018-09-07 02:00:00,None,11.76,0.0,0.0,1,Clear,sky is clear,307
+2018-09-07 03:00:00,None,11.7,0.0,0.0,1,Clear,sky is clear,338
+2018-09-07 04:00:00,None,11.61,0.0,0.0,1,Clear,sky is clear,892
+2018-09-07 05:00:00,None,11.26,0.0,0.0,1,Clear,sky is clear,2942
+2018-09-07 06:00:00,None,10.98,0.0,0.0,1,Clear,sky is clear,5542
+2018-09-07 07:00:00,None,11.06,0.0,0.0,75,Mist,mist,6675
+2018-09-07 08:00:00,None,11.89,0.0,0.0,1,Clear,sky is clear,5923
+2018-09-07 09:00:00,None,13.97,0.0,0.0,1,Clear,sky is clear,5061
+2018-09-07 10:00:00,None,16.45,0.0,0.0,1,Clear,sky is clear,4720
+2018-09-07 11:00:00,None,19.75,0.0,0.0,75,Clouds,broken clouds,4700
+2018-09-07 12:00:00,None,21.11,0.0,0.0,40,Clouds,scattered clouds,5073
+2018-09-07 13:00:00,None,22.15,0.0,0.0,75,Clouds,broken clouds,4832
+2018-09-07 14:00:00,None,23.06,0.0,0.0,75,Clouds,broken clouds,5163
+2018-09-07 15:00:00,None,23.57,0.0,0.0,1,Clear,sky is clear,4831
+2018-09-07 16:00:00,None,24.06,0.0,0.0,40,Clouds,scattered clouds,6148
+2018-09-07 17:00:00,None,24.0,0.0,0.0,1,Clear,sky is clear,5426
+2018-09-07 18:00:00,None,23.48,0.0,0.0,1,Clear,sky is clear,4699
+2018-09-07 19:00:00,None,22.79,0.0,0.0,1,Clear,sky is clear,3734
+2018-09-07 20:00:00,None,20.34,0.0,0.0,20,Clouds,few clouds,3360
+2018-09-07 21:00:00,None,18.07,0.0,0.0,20,Clouds,few clouds,2803
+2018-09-07 22:00:00,None,16.65,0.0,0.0,20,Clouds,few clouds,2669
+2018-09-07 23:00:00,None,15.86,0.0,0.0,1,Clear,sky is clear,1957
+2018-09-08 00:00:00,None,14.91,0.0,0.0,1,Clear,sky is clear,1131
+2018-09-08 01:00:00,None,14.25,0.0,0.0,1,Clear,sky is clear,690
+2018-09-08 02:00:00,None,13.45,0.0,0.0,1,Fog,fog,488
+2018-09-08 03:00:00,None,12.91,0.0,0.0,1,Mist,mist,393
+2018-09-08 04:00:00,None,12.22,0.0,0.0,1,Mist,mist,459
+2018-09-08 05:00:00,None,11.67,0.0,0.0,1,Clear,sky is clear,830
+2018-09-08 06:00:00,None,11.62,0.0,0.0,1,Clear,sky is clear,1504
+2018-09-08 07:00:00,None,11.03,0.0,0.0,5,Mist,mist,2063
+2018-09-08 08:00:00,None,11.66,0.0,0.0,1,Clear,sky is clear,3043
+2018-09-08 09:00:00,None,14.77,0.0,0.0,1,Clear,sky is clear,3588
+2018-09-08 10:00:00,None,16.81,0.0,0.0,1,Clear,sky is clear,4039
+2018-09-08 11:00:00,None,18.55,0.0,0.0,5,Clear,sky is clear,4249
+2018-09-08 12:00:00,None,20.19,0.0,0.0,5,Clear,sky is clear,4690
+2018-09-08 13:00:00,None,21.38,0.0,0.0,5,Clear,sky is clear,4550
+2018-09-08 14:00:00,None,22.02,0.0,0.0,1,Clear,sky is clear,4612
+2018-09-08 15:00:00,None,22.61,0.0,0.0,5,Clear,sky is clear,4756
+2018-09-08 16:00:00,None,22.89,0.0,0.0,5,Clear,sky is clear,4848
+2018-09-08 17:00:00,None,22.69,0.0,0.0,1,Clear,sky is clear,4125
+2018-09-08 18:00:00,None,22.52,0.0,0.0,5,Clear,sky is clear,3745
+2018-09-08 19:00:00,None,21.35,0.0,0.0,5,Clear,sky is clear,3399
+2018-09-08 20:00:00,None,18.52,0.0,0.0,20,Clouds,few clouds,3245
+2018-09-08 21:00:00,None,16.21,0.0,0.0,20,Clouds,few clouds,2814
+2018-09-08 22:00:00,None,15.36,0.0,0.0,5,Clear,sky is clear,2478
+2018-09-08 23:00:00,None,14.57,0.0,0.0,1,Clear,sky is clear,1916
+2018-09-09 00:00:00,None,14.08,0.0,0.0,1,Clear,sky is clear,1286
+2018-09-09 01:00:00,None,13.99,0.0,0.0,1,Clear,sky is clear,794
+2018-09-09 02:00:00,None,13.67,0.0,0.0,1,Clear,sky is clear,620
+2018-09-09 03:00:00,None,12.84,0.0,0.0,1,Clear,sky is clear,345
+2018-09-09 04:00:00,None,12.4,0.0,0.0,1,Clear,sky is clear,353
+2018-09-09 05:00:00,None,11.72,0.0,0.0,1,Clear,sky is clear,541
+2018-09-09 06:00:00,None,11.5,0.0,0.0,1,Mist,mist,1140
+2018-09-09 07:00:00,None,10.96,0.0,0.0,1,Mist,mist,1806
+2018-09-09 08:00:00,None,11.51,0.0,0.0,20,Mist,mist,2224
+2018-09-09 09:00:00,None,13.39,0.0,0.0,1,Clear,sky is clear,3449
+2018-09-09 10:00:00,None,15.93,0.25,0.0,1,Rain,light rain,4322
+2018-09-09 11:00:00,None,17.63,0.0,0.0,75,Clouds,broken clouds,4273
+2018-09-09 12:00:00,None,19.37,0.0,0.0,75,Clouds,broken clouds,3990
+2018-09-09 13:00:00,None,20.38,0.0,0.0,1,Clear,sky is clear,3993
+2018-09-09 14:00:00,None,21.35,0.0,0.0,75,Clouds,broken clouds,3852
+2018-09-09 15:00:00,None,21.91,0.0,0.0,75,Clouds,broken clouds,3888
+2018-09-09 16:00:00,None,22.21,0.0,0.0,1,Clear,sky is clear,4126
+2018-09-09 17:00:00,None,22.23,0.0,0.0,75,Clouds,broken clouds,3959
+2018-09-09 18:00:00,None,21.81,0.0,0.0,1,Clear,sky is clear,3692
+2018-09-09 19:00:00,None,21.01,0.0,0.0,1,Clear,sky is clear,3258
+2018-09-09 20:00:00,None,18.59,0.0,0.0,40,Clouds,scattered clouds,2755
+2018-09-09 21:00:00,None,17.02,0.0,0.0,40,Clouds,scattered clouds,2140
+2018-09-09 22:00:00,None,15.85,0.0,0.0,40,Clouds,scattered clouds,1534
+2018-09-09 23:00:00,None,14.86,0.0,0.0,1,Clear,sky is clear,996
+2018-09-10 00:00:00,None,13.53,0.0,0.0,1,Clear,sky is clear,534
+2018-09-10 01:00:00,None,12.45,0.0,0.0,1,Clear,sky is clear,303
+2018-09-10 02:00:00,None,12.19,0.0,0.0,1,Clear,sky is clear,286
+2018-09-10 03:00:00,None,11.9,0.0,0.0,1,Clear,sky is clear,329
+2018-09-10 04:00:00,None,11.71,0.0,0.0,1,Clear,sky is clear,861
+2018-09-10 05:00:00,None,11.71,0.0,0.0,1,Clear,sky is clear,2963
+2018-09-10 06:00:00,None,11.4,0.0,0.0,1,Clear,sky is clear,5721
+2018-09-10 07:00:00,None,11.2,0.0,0.0,1,Clear,sky is clear,6561
+2018-09-10 08:00:00,None,11.93,0.0,0.0,20,Clouds,few clouds,6009
+2018-09-10 09:00:00,None,13.93,0.0,0.0,1,Clear,sky is clear,5236
+2018-09-10 10:00:00,None,16.49,0.0,0.0,20,Clouds,few clouds,4201
+2018-09-10 11:00:00,None,19.31,0.0,0.0,1,Clear,sky is clear,4498
+2018-09-10 12:00:00,None,21.86,0.0,0.0,1,Clear,sky is clear,4724
+2018-09-10 13:00:00,None,23.13,0.0,0.0,5,Clear,sky is clear,4462
+2018-09-10 14:00:00,None,24.63,0.0,0.0,1,Clear,sky is clear,5016
+2018-09-10 15:00:00,None,25.11,0.0,0.0,40,Clouds,scattered clouds,5688
+2018-09-10 16:00:00,None,25.42,0.0,0.0,40,Clouds,scattered clouds,6344
+2018-09-10 17:00:00,None,25.6,0.0,0.0,75,Clouds,broken clouds,5857
+2018-09-10 18:00:00,None,25.17,0.0,0.0,40,Clouds,scattered clouds,4245
+2018-09-10 19:00:00,None,24.5,0.0,0.0,1,Clear,sky is clear,3184
+2018-09-10 20:00:00,None,22.4,0.0,0.0,40,Clouds,scattered clouds,2732
+2018-09-10 21:00:00,None,20.91,0.0,0.0,1,Clear,sky is clear,2235
+2018-09-10 22:00:00,None,19.83,0.0,0.0,20,Clouds,few clouds,1389
+2018-09-10 23:00:00,None,19.33,0.0,0.0,1,Clear,sky is clear,887
+2018-09-11 00:00:00,None,18.73,0.0,0.0,1,Clear,sky is clear,516
+2018-09-11 01:00:00,None,18.19,0.0,0.0,1,Clear,sky is clear,330
+2018-09-11 02:00:00,None,17.86,0.0,0.0,1,Clear,sky is clear,265
+2018-09-11 03:00:00,None,17.52,0.0,0.0,1,Clear,sky is clear,332
+2018-09-11 04:00:00,None,16.81,0.0,0.0,1,Clear,sky is clear,891
+2018-09-11 05:00:00,None,16.61,0.0,0.0,1,Clear,sky is clear,3055
+2018-09-11 06:00:00,None,16.46,0.0,0.0,1,Clear,sky is clear,5927
+2018-09-11 07:00:00,None,16.21,0.0,0.0,1,Clear,sky is clear,6496
+2018-09-11 08:00:00,None,16.6,0.0,0.0,1,Clear,sky is clear,6123
+2018-09-11 09:00:00,None,18.71,0.0,0.0,1,Clear,sky is clear,5471
+2018-09-11 10:00:00,None,21.03,0.0,0.0,1,Clear,sky is clear,4257
+2018-09-11 11:00:00,None,23.03,0.0,0.0,5,Clear,sky is clear,5074
+2018-09-11 12:00:00,None,24.76,0.0,0.0,1,Clear,sky is clear,4734
+2018-09-11 13:00:00,None,25.91,0.0,0.0,1,Clear,sky is clear,4875
+2018-09-11 14:00:00,None,26.9,0.0,0.0,5,Rain,light rain,4922
+2018-09-11 15:00:00,None,27.53,0.0,0.0,5,Clear,sky is clear,5636
+2018-09-11 16:00:00,None,28.11,0.0,0.0,5,Clear,sky is clear,6601
+2018-09-11 17:00:00,None,27.99,0.0,0.0,75,Rain,light rain,5859
+2018-09-11 18:00:00,None,27.41,0.0,0.0,1,Rain,light rain,4372
+2018-09-11 19:00:00,None,26.44,0.0,0.0,75,Clouds,broken clouds,3427
+2018-09-11 20:00:00,None,24.59,0.0,0.0,75,Clouds,broken clouds,3114
+2018-09-11 21:00:00,None,24.05,0.0,0.0,1,Clear,sky is clear,2501
+2018-09-11 22:00:00,None,23.05,0.0,0.0,40,Clouds,scattered clouds,1860
+2018-09-11 23:00:00,None,22.3,0.0,0.0,1,Clear,sky is clear,2682
+2018-09-12 00:00:00,None,22.14,0.0,0.0,1,Clear,sky is clear,750
+2018-09-12 01:00:00,None,21.5,0.0,0.0,1,Clear,sky is clear,344
+2018-09-12 02:00:00,None,21.09,0.0,0.0,1,Clear,sky is clear,314
+2018-09-12 03:00:00,None,20.54,0.0,0.0,1,Clear,sky is clear,371
+2018-09-12 04:00:00,None,19.76,0.0,0.0,1,Clear,sky is clear,937
+2018-09-12 05:00:00,None,19.46,0.0,0.0,1,Clear,sky is clear,3085
+2018-09-12 06:00:00,None,19.49,0.25,0.0,1,Rain,light rain,5908
+2018-09-12 07:00:00,None,19.04,0.0,0.0,1,Clear,sky is clear,6677
+2018-09-12 08:00:00,None,19.1,0.0,0.0,90,Thunderstorm,proximity thunderstorm,6297
+2018-09-12 09:00:00,None,20.05,2.79,0.0,90,Thunderstorm,proximity thunderstorm,5551
+2018-09-12 10:00:00,None,21.34,3.05,0.0,20,Rain,moderate rain,4499
+2018-09-12 11:00:00,None,23.15,0.0,0.0,75,Thunderstorm,proximity thunderstorm,4598
+2018-09-12 12:00:00,None,24.78,0.0,0.0,1,Clear,sky is clear,4759
+2018-09-12 13:00:00,None,26.39,0.0,0.0,1,Clear,sky is clear,4733
+2018-09-12 14:00:00,None,27.48,0.0,0.0,40,Clouds,scattered clouds,5056
+2018-09-12 15:00:00,None,28.34,0.0,0.0,40,Clouds,scattered clouds,5739
+2018-09-12 16:00:00,None,28.73,0.0,0.0,40,Clouds,scattered clouds,6450
+2018-09-12 17:00:00,None,28.53,0.0,0.0,1,Clear,sky is clear,6245
+2018-09-12 18:00:00,None,28.05,0.0,0.0,20,Clouds,few clouds,4668
+2018-09-12 19:00:00,None,26.99,0.0,0.0,20,Clouds,few clouds,3510
+2018-09-12 20:00:00,None,24.67,0.0,0.0,5,Clear,sky is clear,3064
+2018-09-12 21:00:00,None,22.95,0.0,0.0,5,Clear,sky is clear,2705
+2018-09-12 22:00:00,None,22.17,0.0,0.0,5,Clear,sky is clear,1813
+2018-09-12 23:00:00,None,21.31,0.0,0.0,1,Clear,sky is clear,2842
+2018-09-13 00:00:00,None,20.76,0.0,0.0,1,Clear,sky is clear,699
+2018-09-13 01:00:00,None,20.04,0.0,0.0,1,Clear,sky is clear,413
+2018-09-13 02:00:00,None,19.58,0.0,0.0,1,Clear,sky is clear,332
+2018-09-13 03:00:00,None,19.01,0.0,0.0,1,Clear,sky is clear,383
+2018-09-13 04:00:00,None,17.93,0.0,0.0,1,Clear,sky is clear,914
+2018-09-13 05:00:00,None,17.91,0.0,0.0,1,Clear,sky is clear,3052
+2018-09-13 06:00:00,None,17.59,0.0,0.0,1,Clear,sky is clear,5830
+2018-09-13 07:00:00,None,17.25,0.0,0.0,1,Clear,sky is clear,6433
+2018-09-13 08:00:00,None,17.55,0.0,0.0,5,Clear,sky is clear,6162
+2018-09-13 09:00:00,None,19.86,0.0,0.0,20,Clouds,few clouds,5092
+2018-09-13 10:00:00,None,21.41,0.0,0.0,1,Clear,sky is clear,4584
+2018-09-13 11:00:00,None,23.65,0.0,0.0,40,Clouds,scattered clouds,4767
+2018-09-13 12:00:00,None,25.41,0.0,0.0,20,Clouds,few clouds,4851
+2018-09-13 13:00:00,None,26.56,0.0,0.0,40,Clouds,scattered clouds,4826
+2018-09-13 14:00:00,None,27.69,0.0,0.0,75,Clouds,broken clouds,5014
+2018-09-13 15:00:00,None,28.5,0.0,0.0,40,Clouds,scattered clouds,5617
+2018-09-13 16:00:00,None,28.71,0.0,0.0,75,Clouds,broken clouds,6514
+2018-09-13 17:00:00,None,28.7,0.0,0.0,40,Clouds,scattered clouds,5701
+2018-09-13 18:00:00,None,28.47,0.0,0.0,40,Clouds,scattered clouds,4443
+2018-09-13 19:00:00,None,27.65,0.0,0.0,40,Clouds,scattered clouds,3669
+2018-09-13 20:00:00,None,25.86,0.0,0.0,40,Clouds,scattered clouds,3282
+2018-09-13 21:00:00,None,24.75,0.51,0.0,5,Rain,light rain,2676
+2018-09-13 22:00:00,None,23.84,0.25,0.0,5,Rain,light rain,1921
+2018-09-13 23:00:00,None,23.19,0.25,0.0,40,Rain,light rain,1167
+2018-09-14 00:00:00,None,22.51,0.0,0.0,40,Clouds,scattered clouds,603
+2018-09-14 01:00:00,None,21.95,0.0,0.0,1,Clear,sky is clear,376
+2018-09-14 02:00:00,None,21.76,0.0,0.0,1,Clear,sky is clear,333
+2018-09-14 03:00:00,None,21.36,0.0,0.0,1,Clear,sky is clear,377
+2018-09-14 04:00:00,None,21.06,0.25,0.0,75,Rain,light rain,892
+2018-09-14 05:00:00,None,21.29,0.0,0.0,40,Clouds,scattered clouds,2899
+2018-09-14 06:00:00,None,21.2,0.0,0.0,40,Clouds,scattered clouds,5569
+2018-09-14 07:00:00,None,21.29,0.0,0.0,90,Clouds,overcast clouds,6728
+2018-09-14 08:00:00,None,21.38,0.0,0.0,75,Clouds,broken clouds,5934
+2018-09-14 09:00:00,None,21.69,2.54,0.0,90,Rain,moderate rain,5025
+2018-09-14 10:00:00,None,22.7,0.0,0.0,1,Clear,sky is clear,4566
+2018-09-14 11:00:00,None,24.64,0.0,0.0,75,Clouds,broken clouds,4836
+2018-09-14 12:00:00,None,25.84,0.0,0.0,75,Clouds,broken clouds,5019
+2018-09-14 13:00:00,None,27.4,0.0,0.0,75,Clouds,broken clouds,4830
+2018-09-14 14:00:00,None,28.11,0.0,0.0,75,Clouds,broken clouds,5231
+2018-09-14 15:00:00,None,28.97,0.0,0.0,40,Clouds,scattered clouds,5953
+2018-09-14 16:00:00,None,29.41,0.0,0.0,75,Clouds,broken clouds,6196
+2018-09-14 17:00:00,None,29.62,0.0,0.0,75,Clouds,broken clouds,5358
+2018-09-14 18:00:00,None,29.41,0.0,0.0,75,Clouds,broken clouds,4687
+2018-09-14 19:00:00,None,28.04,0.0,0.0,40,Clouds,scattered clouds,3880
+2018-09-14 20:00:00,None,26.44,0.0,0.0,20,Clouds,few clouds,3329
+2018-09-14 21:00:00,None,24.88,0.0,0.0,40,Clouds,scattered clouds,3169
+2018-09-14 22:00:00,None,24.5,0.0,0.0,1,Clear,sky is clear,2810
+2018-09-14 23:00:00,None,24.26,0.0,0.0,1,Clear,sky is clear,2024
+2018-09-15 00:00:00,None,23.75,0.0,0.0,75,Clouds,broken clouds,1179
+2018-09-15 01:00:00,None,23.38,0.0,0.0,20,Clouds,few clouds,808
+2018-09-15 02:00:00,None,23.04,0.0,0.0,1,Clear,sky is clear,584
+2018-09-15 03:00:00,None,22.95,0.0,0.0,1,Clear,sky is clear,428
+2018-09-15 04:00:00,None,22.58,0.0,0.0,1,Thunderstorm,proximity thunderstorm,502
+2018-09-15 05:00:00,None,22.33,0.0,0.0,1,Clear,sky is clear,871
+2018-09-15 06:00:00,None,22.11,0.0,0.0,1,Clear,sky is clear,1469
+2018-09-15 07:00:00,None,21.8,0.25,0.0,20,Rain,light rain,2117
+2018-09-15 08:00:00,None,21.91,0.0,0.0,40,Clouds,scattered clouds,3442
+2018-09-15 09:00:00,None,23.32,0.0,0.0,1,Clear,sky is clear,3999
+2018-09-15 10:00:00,None,25.42,0.0,0.0,75,Clouds,broken clouds,4448
+2018-09-15 11:00:00,None,27.64,0.0,0.0,40,Clouds,scattered clouds,4772
+2018-09-15 12:00:00,None,29.42,0.0,0.0,20,Clouds,few clouds,4990
+2018-09-15 13:00:00,None,31.13,0.0,0.0,40,Clouds,scattered clouds,4848
+2018-09-15 14:00:00,None,31.76,0.0,0.0,75,Clouds,broken clouds,4343
+2018-09-15 15:00:00,None,32.73,0.0,0.0,40,Clouds,scattered clouds,4296
+2018-09-15 16:00:00,None,32.92,0.0,0.0,40,Clouds,scattered clouds,4219
+2018-09-15 17:00:00,None,32.93,0.0,0.0,20,Clouds,few clouds,3953
+2018-09-15 18:00:00,None,32.29,0.0,0.0,20,Clouds,few clouds,3826
+2018-09-15 19:00:00,None,31.32,0.0,0.0,1,Clear,sky is clear,3455
+2018-09-15 20:00:00,None,28.19,0.0,0.0,5,Clear,sky is clear,3208
+2018-09-15 21:00:00,None,26.11,0.0,0.0,1,Clear,sky is clear,3055
+2018-09-15 22:00:00,None,25.06,0.0,0.0,1,Clear,sky is clear,2741
+2018-09-15 23:00:00,None,24.68,0.0,0.0,1,Clear,sky is clear,2123
+2018-09-16 00:00:00,None,24.42,0.0,0.0,1,Clear,sky is clear,1353
+2018-09-16 01:00:00,None,23.96,0.0,0.0,1,Clear,sky is clear,786
+2018-09-16 02:00:00,None,23.62,0.0,0.0,1,Clear,sky is clear,607
+2018-09-16 03:00:00,None,23.27,0.0,0.0,1,Clear,sky is clear,401
+2018-09-16 04:00:00,None,22.68,0.0,0.0,1,Clear,sky is clear,313
+2018-09-16 05:00:00,None,22.26,0.0,0.0,90,Clouds,overcast clouds,467
+2018-09-16 06:00:00,None,22.15,0.0,0.0,75,Clouds,broken clouds,850
+2018-09-16 07:00:00,None,21.8,0.0,0.0,40,Clouds,scattered clouds,1302
+2018-09-16 08:00:00,None,21.8,0.0,0.0,1,Clear,sky is clear,2090
+2018-09-16 09:00:00,None,23.47,0.0,0.0,40,Clouds,scattered clouds,3039
+2018-09-16 10:00:00,None,25.18,0.0,0.0,40,Clouds,scattered clouds,3278
+2018-09-16 11:00:00,None,27.72,0.0,0.0,20,Clouds,few clouds,4352
+2018-09-16 12:00:00,None,29.08,0.0,0.0,1,Clear,sky is clear,3978
+2018-09-16 13:00:00,None,30.1,0.0,0.0,40,Clouds,scattered clouds,3935
+2018-09-16 14:00:00,None,31.26,0.0,0.0,40,Clouds,scattered clouds,3829
+2018-09-16 15:00:00,None,31.4,0.0,0.0,40,Clouds,scattered clouds,4101
+2018-09-16 16:00:00,None,31.75,0.0,0.0,40,Clouds,scattered clouds,4539
+2018-09-16 17:00:00,None,31.67,0.0,0.0,1,Clear,sky is clear,4154
+2018-09-16 18:00:00,None,30.94,0.0,0.0,20,Clouds,few clouds,3701
+2018-09-16 19:00:00,None,29.87,0.0,0.0,5,Clear,sky is clear,3400
+2018-09-16 20:00:00,None,27.63,0.0,0.0,1,Clear,sky is clear,3092
+2018-09-16 21:00:00,None,25.75,0.0,0.0,5,Clear,sky is clear,2623
+2018-09-16 22:00:00,None,24.7,0.0,0.0,5,Clear,sky is clear,1725
+2018-09-16 23:00:00,None,24.29,0.0,0.0,1,Clear,sky is clear,1088
+2018-09-17 00:00:00,None,23.43,0.0,0.0,1,Clear,sky is clear,550
+2018-09-17 01:00:00,None,23.04,0.0,0.0,1,Clear,sky is clear,280
+2018-09-17 02:00:00,None,22.67,0.0,0.0,1,Clear,sky is clear,260
+2018-09-17 03:00:00,None,22.68,0.0,0.0,75,Clouds,broken clouds,344
+2018-09-17 04:00:00,None,22.53,0.0,0.0,90,Clouds,overcast clouds,880
+2018-09-17 05:00:00,None,22.2,0.0,0.0,40,Clouds,scattered clouds,2965
+2018-09-17 06:00:00,None,21.75,0.0,0.0,40,Clouds,scattered clouds,5667
+2018-09-17 07:00:00,None,20.3,0.0,0.0,20,Clouds,few clouds,6533
+2018-09-17 08:00:00,None,20.76,0.0,0.0,40,Clouds,scattered clouds,6070
+2018-09-17 09:00:00,None,21.51,0.0,0.0,1,Clear,sky is clear,5145
+2018-09-17 10:00:00,None,22.3,0.0,0.0,5,Clear,sky is clear,4201
+2018-09-17 11:00:00,None,23.45,0.0,0.0,5,Clear,sky is clear,4371
+2018-09-17 12:00:00,None,24.25,0.0,0.0,40,Clouds,scattered clouds,4533
+2018-09-17 13:00:00,None,24.39,0.0,0.0,90,Thunderstorm,proximity thunderstorm,4680
+2018-09-17 14:00:00,None,21.31,2.54,0.0,90,Rain,moderate rain,4930
+2018-09-17 15:00:00,None,16.61,2.85,0.0,90,Thunderstorm,proximity thunderstorm,5327
+2018-09-17 16:00:00,None,15.47,3.45,0.0,90,Thunderstorm,proximity thunderstorm with rain,6354
+2018-09-17 17:00:00,None,15.48,2.48,0.0,75,Rain,moderate rain,5412
+2018-09-17 18:00:00,None,16.3,0.38,0.0,75,Rain,light rain,4000
+2018-09-17 19:00:00,None,16.66,0.3,0.0,40,Mist,mist,2897
+2018-09-17 20:00:00,None,16.23,0.35,0.0,90,Mist,mist,2466
+2018-09-17 21:00:00,None,15.51,0.51,0.0,90,Rain,light rain,2090
+2018-09-17 22:00:00,None,15.3,0.25,0.0,40,Rain,light rain,1434
+2018-09-17 23:00:00,None,14.99,0.0,0.0,1,Clear,sky is clear,869
+2018-09-18 00:00:00,None,14.7,0.25,0.0,90,Thunderstorm,proximity thunderstorm,536
+2018-09-18 01:00:00,None,14.78,2.16,0.0,90,Rain,moderate rain,351
+2018-09-18 02:00:00,None,14.81,1.72,0.0,90,Rain,moderate rain,227
+2018-09-18 03:00:00,None,15.05,1.68,0.0,75,Mist,mist,340
+2018-09-18 04:00:00,None,15.14,5.12,0.0,90,Rain,heavy intensity rain,858
+2018-09-18 05:00:00,None,15.06,3.18,0.0,20,Mist,mist,3027
+2018-09-18 06:00:00,None,15.39,2.41,0.0,90,Mist,mist,5642
+2018-09-18 07:00:00,None,15.39,0.25,0.0,90,Mist,mist,6516
+2018-09-18 08:00:00,None,15.28,0.44,0.0,90,Rain,light rain,5873
+2018-09-18 09:00:00,None,15.31,2.54,0.0,90,Rain,moderate rain,5123
+2018-09-18 10:00:00,None,15.45,1.01,0.0,90,Thunderstorm,proximity thunderstorm,4527
+2018-09-18 11:00:00,None,15.38,0.38,0.0,90,Rain,light rain,4593
+2018-09-18 12:00:00,None,15.87,0.0,0.0,90,Clouds,overcast clouds,4725
+2018-09-18 13:00:00,None,16.53,0.25,0.0,90,Rain,light rain,4737
+2018-09-18 14:00:00,None,17.3,0.0,0.0,90,Clouds,overcast clouds,4931
+2018-09-18 15:00:00,None,17.66,0.0,0.0,90,Clouds,overcast clouds,5623
+2018-09-18 16:00:00,None,17.68,0.0,0.0,90,Clouds,overcast clouds,6623
+2018-09-18 17:00:00,None,17.48,0.0,0.0,90,Clouds,overcast clouds,5916
+2018-09-18 18:00:00,None,17.04,0.25,0.0,90,Mist,mist,4423
+2018-09-18 19:00:00,None,16.81,0.25,0.0,90,Rain,light rain,3309
+2018-09-18 20:00:00,None,16.56,0.25,0.0,90,Rain,light rain,2805
+2018-09-18 21:00:00,None,16.3,0.0,0.0,90,Rain,light rain,2400
+2018-09-18 22:00:00,None,15.92,0.25,0.0,90,Rain,light rain,2631
+2018-09-18 23:00:00,None,16.17,0.0,0.0,90,Clouds,overcast clouds,1501
+2018-09-19 00:00:00,None,16.18,0.25,0.0,90,Rain,light rain,617
+2018-09-19 01:00:00,None,15.9,1.86,0.0,90,Thunderstorm,thunderstorm,401
+2018-09-19 02:00:00,None,15.93,1.86,0.0,90,Rain,moderate rain,282
+2018-09-19 03:00:00,None,15.79,0.25,0.0,90,Mist,mist,358
+2018-09-19 04:00:00,None,15.71,0.0,0.0,90,Rain,light rain,913
+2018-09-19 05:00:00,None,15.52,0.0,0.0,90,Mist,mist,3074
+2018-09-19 06:00:00,None,15.42,0.0,0.0,90,Haze,haze,5803
+2018-09-19 07:00:00,None,15.22,0.25,0.0,90,Rain,light rain,6510
+2018-09-19 08:00:00,None,15.16,0.0,0.0,90,Mist,mist,6101
+2018-09-19 09:00:00,None,15.02,0.25,0.0,90,Mist,mist,5331
+2018-09-19 10:00:00,None,14.92,0.25,0.0,90,Mist,mist,4266
+2018-09-19 11:00:00,None,14.09,3.45,0.0,90,Drizzle,light intensity drizzle,4567
+2018-09-19 12:00:00,None,14.96,1.65,0.0,90,Mist,mist,4734
+2018-09-19 13:00:00,None,15.69,0.34,0.0,90,Rain,light rain,4675
+2018-09-19 14:00:00,None,16.12,0.25,0.0,90,Rain,light rain,4980
+2018-09-19 15:00:00,None,16.58,0.0,0.0,90,Mist,mist,5718
+2018-09-19 16:00:00,None,17.18,0.0,0.0,90,Mist,mist,6382
+2018-09-19 17:00:00,None,16.41,0.38,0.0,90,Rain,light rain,5647
+2018-09-19 18:00:00,None,16.35,0.25,0.0,90,Mist,mist,4469
+2018-09-19 19:00:00,None,15.92,0.0,0.0,90,Mist,mist,3460
+2018-09-19 20:00:00,None,15.64,0.0,0.0,90,Rain,light rain,2865
+2018-09-19 21:00:00,None,15.11,0.0,0.0,90,Mist,mist,2576
+2018-09-19 22:00:00,None,14.76,0.0,0.0,90,Rain,light rain,1693
+2018-09-19 23:00:00,None,14.58,0.0,0.0,90,Mist,mist,994
+2018-09-20 00:00:00,None,14.38,0.0,0.0,90,Mist,mist,583
+2018-09-20 01:00:00,None,14.33,0.0,0.0,90,Mist,mist,349
+2018-09-20 02:00:00,None,14.24,0.25,0.0,90,Drizzle,light intensity drizzle,265
+2018-09-20 03:00:00,None,14.22,0.0,0.0,90,Mist,mist,344
+2018-09-20 04:00:00,None,14.33,1.78,0.0,90,Rain,moderate rain,914
+2018-09-20 05:00:00,None,14.45,0.81,0.0,90,Drizzle,drizzle,2924
+2018-09-20 06:00:00,None,14.69,0.8,0.0,90,Mist,mist,5417
+2018-09-20 07:00:00,None,14.85,0.98,0.0,90,Rain,heavy intensity rain,5766
+2018-09-20 08:00:00,None,14.84,1.66,0.0,90,Mist,mist,5331
+2018-09-20 09:00:00,None,15.07,1.3,0.0,90,Mist,mist,5264
+2018-09-20 10:00:00,None,15.56,0.86,0.0,90,Drizzle,drizzle,4326
+2018-09-20 11:00:00,None,15.85,1.1,0.0,90,Rain,moderate rain,4592
+2018-09-20 12:00:00,None,16.59,0.8,0.0,90,Drizzle,light intensity drizzle,4695
+2018-09-20 13:00:00,None,17.16,0.51,0.0,90,Rain,moderate rain,4459
+2018-09-20 14:00:00,None,17.62,4.15,0.0,90,Fog,fog,4517
+2018-09-20 15:00:00,None,17.69,4.79,0.0,90,Mist,mist,5257
+2018-09-20 16:00:00,None,17.82,5.42,0.0,90,Rain,heavy intensity rain,6331
+2018-09-20 17:00:00,None,17.95,5.19,0.0,90,Mist,mist,5065
+2018-09-20 18:00:00,None,17.75,9.62,0.0,90,Rain,proximity shower rain,3898
+2018-09-20 19:00:00,None,17.73,10.6,0.0,90,Haze,haze,2957
+2018-09-20 20:00:00,None,18.05,7.11,0.0,90,Thunderstorm,proximity thunderstorm,2740
+2018-09-20 21:00:00,None,18.06,2.96,0.0,90,Rain,moderate rain,3497
+2018-09-20 22:00:00,None,18.2,0.25,0.0,90,Rain,light rain,2356
+2018-09-20 23:00:00,None,18.68,0.25,0.0,90,Rain,light rain,1633
+2018-09-21 00:00:00,None,18.99,0.0,0.0,90,Clouds,overcast clouds,698
+2018-09-21 01:00:00,None,18.18,0.0,0.0,90,Rain,light rain,407
+2018-09-21 02:00:00,None,16.9,0.25,0.0,90,Rain,light rain,304
+2018-09-21 03:00:00,None,16.06,0.0,0.0,90,Clouds,overcast clouds,377
+2018-09-21 04:00:00,None,15.03,0.25,0.0,90,Rain,moderate rain,867
+2018-09-21 05:00:00,None,13.74,0.25,0.0,75,Rain,light rain,2919
+2018-09-21 06:00:00,None,13.16,0.0,0.0,90,Drizzle,drizzle,5457
+2018-09-21 07:00:00,None,12.21,0.0,0.0,90,Drizzle,light intensity drizzle,6539
+2018-09-21 08:00:00,None,11.06,0.0,0.0,90,Drizzle,light intensity drizzle,5653
+2018-09-21 09:00:00,None,10.81,0.25,0.0,90,Rain,proximity shower rain,4981
+2018-09-21 10:00:00,None,10.8,0.0,0.0,90,Rain,proximity shower rain,4548
+2018-09-21 11:00:00,None,10.99,0.0,0.0,90,Clouds,overcast clouds,4937
+2018-09-21 12:00:00,None,11.01,0.0,0.0,90,Rain,moderate rain,5039
+2018-09-21 13:00:00,None,11.46,0.0,0.0,90,Clouds,overcast clouds,4901
+2018-09-21 14:00:00,None,12.01,0.0,0.0,90,Clouds,overcast clouds,5185
+2018-09-21 15:00:00,None,12.54,0.0,0.0,90,Clouds,overcast clouds,5973
+2018-09-21 16:00:00,None,13.52,0.0,0.0,75,Clouds,broken clouds,6007
+2018-09-21 17:00:00,None,14.25,0.0,0.0,75,Clouds,broken clouds,5489
+2018-09-21 18:00:00,None,14.28,0.0,0.0,40,Clouds,scattered clouds,4607
+2018-09-21 19:00:00,None,13.29,0.0,0.0,20,Clouds,few clouds,3958
+2018-09-21 20:00:00,None,10.76,0.0,0.0,1,Clear,sky is clear,3255
+2018-09-21 21:00:00,None,9.1,0.0,0.0,5,Clear,sky is clear,2931
+2018-09-21 22:00:00,None,7.66,0.0,0.0,1,Clear,sky is clear,2570
+2018-09-21 23:00:00,None,6.97,0.0,0.0,1,Clear,sky is clear,2179
+2018-09-22 00:00:00,None,6.17,0.0,0.0,1,Clear,sky is clear,1516
+2018-09-22 01:00:00,None,5.79,0.0,0.0,1,Clear,sky is clear,1273
+2018-09-22 02:00:00,None,5.66,0.0,0.0,1,Clear,sky is clear,1207
+2018-09-22 03:00:00,None,5.42,0.0,0.0,1,Clear,sky is clear,611
+2018-09-22 04:00:00,None,5.34,0.0,0.0,1,Clear,sky is clear,647
+2018-09-22 05:00:00,None,5.43,0.0,0.0,1,Clear,sky is clear,960
+2018-09-22 06:00:00,None,5.69,0.0,0.0,1,Clear,sky is clear,1635
+2018-09-22 07:00:00,None,6.19,0.0,0.0,1,Clear,sky is clear,2445
+2018-09-22 08:00:00,None,6.54,0.0,0.0,1,Clear,sky is clear,3415
+2018-09-22 09:00:00,None,8.25,0.0,0.0,1,Clear,sky is clear,3770
+2018-09-22 10:00:00,None,10.85,0.0,0.0,1,Clear,sky is clear,4308
+2018-09-22 11:00:00,None,12.82,0.0,0.0,1,Clear,sky is clear,4638
+2018-09-22 12:00:00,None,14.57,0.0,0.0,5,Clear,sky is clear,4831
+2018-09-22 13:00:00,None,15.76,0.0,0.0,20,Clouds,few clouds,4565
+2018-09-22 14:00:00,None,16.86,0.25,0.0,20,Rain,light rain,4654
+2018-09-22 15:00:00,None,17.84,0.0,0.0,40,Clouds,scattered clouds,4589
+2018-09-22 16:00:00,None,18.64,0.0,0.0,1,Clear,sky is clear,4582
+2018-09-22 17:00:00,None,19.21,0.0,0.0,40,Clouds,scattered clouds,4847
+2018-09-22 18:00:00,None,19.04,0.0,0.0,75,Clouds,broken clouds,4620
+2018-09-22 19:00:00,None,18.17,0.0,0.0,75,Clouds,broken clouds,4347
+2018-09-22 20:00:00,None,15.6,0.0,0.0,40,Clouds,scattered clouds,3602
+2018-09-22 21:00:00,None,14.64,0.0,0.0,40,Clouds,scattered clouds,2985
+2018-09-22 22:00:00,None,14.07,0.0,0.0,75,Clouds,broken clouds,2480
+2018-09-22 23:00:00,None,13.6,0.0,0.0,20,Clouds,few clouds,1871
+2018-09-23 00:00:00,None,12.56,0.0,0.0,40,Clouds,scattered clouds,1249
+2018-09-23 01:00:00,None,12.91,0.0,0.0,90,Clouds,overcast clouds,690
+2018-09-23 02:00:00,None,12.48,0.0,0.0,40,Clouds,scattered clouds,565
+2018-09-23 03:00:00,None,11.84,0.0,0.0,40,Clouds,scattered clouds,319
+2018-09-23 04:00:00,None,11.14,0.0,0.0,1,Clear,sky is clear,339
+2018-09-23 05:00:00,None,10.41,0.0,0.0,1,Clear,sky is clear,514
+2018-09-23 06:00:00,None,10.14,0.0,0.0,1,Clear,sky is clear,910
+2018-09-23 07:00:00,None,10.45,0.0,0.0,20,Clouds,few clouds,1402
+2018-09-23 08:00:00,None,10.87,0.0,0.0,20,Clouds,few clouds,2203
+2018-09-23 09:00:00,None,13.09,0.0,0.0,20,Clouds,few clouds,3562
+2018-09-23 10:00:00,None,15.35,0.0,0.0,1,Clear,sky is clear,4594
+2018-09-23 11:00:00,None,17.76,0.0,0.0,1,Clear,sky is clear,4252
+2018-09-23 12:00:00,None,19.45,0.0,0.0,75,Clouds,broken clouds,3945
+2018-09-23 13:00:00,None,21.31,0.25,0.0,1,Rain,light rain,4107
+2018-09-23 14:00:00,None,22.29,0.0,0.0,40,Clouds,scattered clouds,4091
+2018-09-23 15:00:00,None,22.97,0.0,0.0,1,Clear,sky is clear,4195
+2018-09-23 16:00:00,None,23.46,0.0,0.0,1,Clear,sky is clear,4413
+2018-09-23 17:00:00,None,23.75,0.0,0.0,40,Clouds,scattered clouds,4117
+2018-09-23 18:00:00,None,23.0,0.0,0.0,40,Clouds,scattered clouds,3997
+2018-09-23 19:00:00,None,22.08,0.0,0.0,75,Haze,haze,3516
+2018-09-23 20:00:00,None,19.79,0.0,0.0,75,Clouds,broken clouds,2846
+2018-09-23 21:00:00,None,19.12,0.0,0.0,1,Clear,sky is clear,2346
+2018-09-23 22:00:00,None,18.29,0.0,0.0,40,Clouds,scattered clouds,1635
+2018-09-23 23:00:00,None,17.97,0.0,0.0,1,Clear,sky is clear,934
+2018-09-24 00:00:00,None,17.2,0.0,0.0,1,Clear,sky is clear,509
+2018-09-24 01:00:00,None,16.6,0.0,0.0,1,Clear,sky is clear,344
+2018-09-24 02:00:00,None,15.87,0.0,0.0,1,Clear,sky is clear,219
+2018-09-24 03:00:00,None,15.63,0.0,0.0,1,Clear,sky is clear,328
+2018-09-24 04:00:00,None,15.03,0.0,0.0,1,Clear,sky is clear,888
+2018-09-24 05:00:00,None,14.76,0.0,0.0,1,Thunderstorm,proximity thunderstorm,2954
+2018-09-24 06:00:00,None,14.18,0.0,0.0,1,Thunderstorm,proximity thunderstorm,5747
+2018-09-24 07:00:00,None,14.03,0.0,0.0,75,Clouds,broken clouds,6591
+2018-09-24 08:00:00,None,14.04,0.0,0.0,75,Clouds,broken clouds,5900
+2018-09-24 09:00:00,None,15.1,0.0,0.0,1,Clear,sky is clear,4936
+2018-09-24 10:00:00,None,16.88,0.0,0.0,75,Clouds,broken clouds,4351
+2018-09-24 11:00:00,None,19.03,0.0,0.0,75,Clouds,broken clouds,4468
+2018-09-24 12:00:00,None,20.36,0.0,0.0,75,Clouds,broken clouds,4531
+2018-09-24 13:00:00,None,22.15,0.0,0.0,90,Clouds,overcast clouds,4433
+2018-09-24 14:00:00,None,22.85,0.0,0.0,40,Clouds,scattered clouds,4816
+2018-09-24 15:00:00,None,23.37,0.0,0.0,75,Clouds,broken clouds,5443
+2018-09-24 16:00:00,None,23.89,0.0,0.0,1,Clear,sky is clear,6307
+2018-09-24 17:00:00,None,23.64,0.0,0.0,1,Clear,sky is clear,5562
+2018-09-24 18:00:00,None,22.91,0.0,0.0,90,Clouds,overcast clouds,4167
+2018-09-24 19:00:00,None,21.37,0.0,0.0,90,Clouds,overcast clouds,3253
+2018-09-24 20:00:00,None,19.54,0.0,0.0,90,Rain,moderate rain,2559
+2018-09-24 21:00:00,None,17.82,1.02,0.0,90,Rain,moderate rain,2084
+2018-09-24 22:00:00,None,16.86,2.29,0.0,90,Rain,moderate rain,1392
+2018-09-24 23:00:00,None,15.47,4.74,0.0,90,Rain,heavy intensity rain,826
+2018-09-25 00:00:00,None,14.5,0.76,0.0,90,Mist,mist,527
+2018-09-25 01:00:00,None,13.87,0.25,0.0,90,Rain,light rain,302
+2018-09-25 02:00:00,None,13.5,0.25,0.0,90,Rain,light rain,234
+2018-09-25 03:00:00,None,13.16,0.0,0.0,90,Drizzle,drizzle,366
+2018-09-25 04:00:00,None,12.17,0.0,0.0,75,Clouds,broken clouds,880
+2018-09-25 05:00:00,None,11.81,0.0,0.0,90,Clouds,overcast clouds,3063
+2018-09-25 06:00:00,None,11.17,0.0,0.0,90,Clouds,overcast clouds,5833
+2018-09-25 07:00:00,None,11.35,0.0,0.0,90,Mist,mist,6568
+2018-09-25 08:00:00,None,11.34,0.0,0.0,90,Haze,haze,6080
+2018-09-25 09:00:00,None,11.12,0.0,0.0,90,Rain,light rain,5083
+2018-09-25 10:00:00,None,11.12,0.25,0.0,90,Rain,moderate rain,4385
+2018-09-25 11:00:00,None,11.0,1.02,0.0,90,Rain,moderate rain,4458
+2018-09-25 12:00:00,None,10.91,0.76,0.0,90,Mist,mist,4580
+2018-09-25 13:00:00,None,10.87,0.66,0.0,90,Rain,moderate rain,4716
+2018-09-25 14:00:00,None,10.79,0.25,0.0,90,Drizzle,light intensity drizzle,4973
+2018-09-25 15:00:00,None,10.83,0.25,0.0,90,Rain,proximity shower rain,5748
+2018-09-25 16:00:00,None,11.1,0.0,0.0,90,Drizzle,light intensity drizzle,6597
+2018-09-25 17:00:00,None,11.92,0.0,0.0,75,Rain,moderate rain,5734
+2018-09-25 18:00:00,None,12.11,0.25,0.0,90,Rain,light rain,4320
+2018-09-25 19:00:00,None,11.79,0.0,0.0,90,Clouds,overcast clouds,3058
+2018-09-25 20:00:00,None,10.93,0.0,0.0,75,Clouds,broken clouds,2765
+2018-09-25 21:00:00,None,9.94,0.0,0.0,20,Drizzle,light intensity drizzle,2282
+2018-09-25 22:00:00,None,8.78,0.0,0.0,20,Clouds,few clouds,1571
+2018-09-25 23:00:00,None,8.25,0.0,0.0,1,Clear,sky is clear,924
+2018-09-26 00:00:00,None,7.66,0.0,0.0,1,Clear,sky is clear,543
+2018-09-26 01:00:00,None,7.74,0.0,0.0,1,Clear,sky is clear,358
+2018-09-26 02:00:00,None,8.1,0.0,0.0,90,Clouds,overcast clouds,227
+2018-09-26 03:00:00,None,8.56,0.0,0.0,90,Clouds,overcast clouds,358
+2018-09-26 04:00:00,None,8.37,0.0,0.0,90,Clouds,overcast clouds,890
+2018-09-26 05:00:00,None,7.54,0.0,0.0,40,Clouds,scattered clouds,3052
+2018-09-26 06:00:00,None,6.18,0.0,0.0,1,Clear,sky is clear,5930
+2018-09-26 07:00:00,None,5.92,0.0,0.0,0,Clear,Sky is Clear,6193
+2018-09-26 08:00:00,None,6.28,0.25,0.0,75,Rain,light rain,6032
+2018-09-26 09:00:00,None,7.77,0.0,0.0,90,Haze,haze,5320
+2018-09-26 10:00:00,None,9.36,0.0,0.0,40,Clouds,scattered clouds,4523
+2018-09-26 11:00:00,None,11.55,0.0,0.0,75,Clouds,broken clouds,4721
+2018-09-26 12:00:00,None,12.7,0.0,0.0,75,Clouds,broken clouds,4793
+2018-09-26 13:00:00,None,13.73,0.0,0.0,75,Clouds,broken clouds,4624
+2018-09-26 14:00:00,None,14.31,0.0,0.0,40,Clouds,scattered clouds,4928
+2018-09-26 15:00:00,None,15.28,0.0,0.0,40,Clouds,scattered clouds,5693
+2018-09-26 16:00:00,None,15.58,0.0,0.0,1,Clear,sky is clear,6334
+2018-09-26 17:00:00,None,15.91,0.0,0.0,40,Clouds,scattered clouds,5954
+2018-09-26 18:00:00,None,15.97,0.0,0.0,40,Clouds,scattered clouds,4661
+2018-09-26 19:00:00,None,14.79,0.0,0.0,1,Clear,sky is clear,3639
+2018-09-26 20:00:00,None,12.67,0.0,0.0,40,Clouds,scattered clouds,3197
+2018-09-26 21:00:00,None,11.26,0.0,0.0,5,Clear,sky is clear,3475
+2018-09-26 22:00:00,None,11.36,0.0,0.0,5,Clear,sky is clear,1973
+2018-09-26 23:00:00,None,11.71,0.0,0.0,1,Clear,sky is clear,1209
+2018-09-27 00:00:00,None,12.11,0.0,0.0,40,Clouds,scattered clouds,654
+2018-09-27 01:00:00,None,12.65,0.0,0.0,75,Clouds,broken clouds,421
+2018-09-27 02:00:00,None,13.01,0.0,0.0,40,Clouds,scattered clouds,312
+2018-09-27 03:00:00,None,13.59,0.0,0.0,75,Clouds,broken clouds,373
+2018-09-27 04:00:00,None,13.6,0.0,0.0,75,Drizzle,light intensity drizzle,919
+2018-09-27 05:00:00,None,13.34,0.25,0.0,75,Rain,light rain,3002
+2018-09-27 06:00:00,None,12.22,0.0,0.0,1,Rain,light rain,5685
+2018-09-27 07:00:00,None,12.02,0.0,0.0,90,Drizzle,light intensity drizzle,6589
+2018-09-27 08:00:00,None,11.9,0.0,0.0,1,Clear,sky is clear,5946
+2018-09-27 09:00:00,None,12.35,0.0,0.0,90,Clouds,overcast clouds,5181
+2018-09-27 10:00:00,None,13.24,0.0,0.0,90,Clouds,overcast clouds,4500
+2018-09-27 11:00:00,None,13.73,0.25,0.0,90,Rain,light rain,4670
+2018-09-27 12:00:00,None,14.09,0.0,0.0,90,Clouds,overcast clouds,4849
+2018-09-27 13:00:00,None,14.46,0.0,0.0,90,Clouds,overcast clouds,4787
+2018-09-27 14:00:00,None,15.23,0.0,0.0,90,Clouds,overcast clouds,4943
+2018-09-27 15:00:00,None,15.13,0.0,0.0,1,Drizzle,light intensity drizzle,5892
+2018-09-27 16:00:00,None,15.53,0.0,0.0,75,Clouds,broken clouds,6451
+2018-09-27 17:00:00,None,14.89,0.0,0.0,90,Clouds,overcast clouds,5968
+2018-09-27 18:00:00,None,14.35,0.0,0.0,75,Clouds,broken clouds,4498
+2018-09-27 19:00:00,None,13.76,0.0,0.0,90,Clouds,overcast clouds,3419
+2018-09-27 20:00:00,None,12.6,0.0,0.0,20,Clouds,few clouds,2856
+2018-09-27 21:00:00,None,11.62,0.0,0.0,1,Clear,sky is clear,2649
+2018-09-27 22:00:00,None,10.71,0.0,0.0,75,Clouds,broken clouds,2003
+2018-09-27 23:00:00,None,9.81,0.0,0.0,1,Clear,sky is clear,1278
+2018-09-28 00:00:00,None,9.05,0.0,0.0,1,Clear,sky is clear,699
+2018-09-28 01:00:00,None,8.74,0.0,0.0,1,Clear,sky is clear,461
+2018-09-28 02:00:00,None,8.16,0.0,0.0,1,Clear,sky is clear,301
+2018-09-28 03:00:00,None,7.5,0.0,0.0,40,Clouds,scattered clouds,367
+2018-09-28 04:00:00,None,6.98,0.0,0.0,1,Clear,sky is clear,870
+2018-09-28 05:00:00,None,6.93,0.0,0.0,1,Clear,sky is clear,2751
+2018-09-28 06:00:00,None,6.31,0.0,0.0,20,Clouds,few clouds,5521
+2018-09-28 07:00:00,None,5.88,0.0,0.0,1,Clear,sky is clear,6401
+2018-09-28 08:00:00,None,5.68,0.0,0.0,1,Clear,sky is clear,5798
+2018-09-28 09:00:00,None,6.38,0.0,0.0,1,Clear,sky is clear,4791
+2018-09-28 10:00:00,None,7.79,0.0,0.0,1,Clear,sky is clear,4574
+2018-09-28 11:00:00,None,9.28,0.0,0.0,75,Clouds,broken clouds,4863
+2018-09-28 12:00:00,None,10.39,0.0,0.0,40,Clouds,scattered clouds,5066
+2018-09-28 13:00:00,None,10.59,0.0,0.0,90,Clouds,overcast clouds,4898
+2018-09-28 14:00:00,None,11.85,0.0,0.0,40,Clouds,scattered clouds,5193
+2018-09-28 15:00:00,None,11.99,0.0,0.0,40,Clouds,scattered clouds,5838
+2018-09-28 16:00:00,None,12.18,0.0,0.0,40,Clouds,scattered clouds,6188
+2018-09-28 17:00:00,None,12.09,0.0,0.0,75,Clouds,broken clouds,5695
+2018-09-28 18:00:00,None,11.24,0.0,0.0,40,Clouds,scattered clouds,5104
+2018-09-28 19:00:00,None,10.02,0.0,0.0,20,Clouds,few clouds,4286
+2018-09-28 20:00:00,None,8.08,0.0,0.0,40,Clouds,scattered clouds,3538
+2018-09-28 21:00:00,None,6.17,0.0,0.0,40,Clouds,scattered clouds,3058
+2018-09-28 22:00:00,None,4.94,0.0,0.0,20,Clouds,few clouds,2713
+2018-09-28 23:00:00,None,4.3,0.0,0.0,1,Clear,sky is clear,3544
+2018-09-29 00:00:00,None,3.03,0.25,0.0,1,Rain,light rain,1733
+2018-09-29 01:00:00,None,2.09,0.0,0.0,1,Clear,sky is clear,867
+2018-09-29 02:00:00,None,2.11,0.0,0.0,1,Clear,sky is clear,524
+2018-09-29 03:00:00,None,1.45,0.0,0.0,1,Clear,sky is clear,359
+2018-09-29 04:00:00,None,1.1,0.0,0.0,1,Clear,sky is clear,425
+2018-09-29 05:00:00,None,1.51,0.0,0.0,1,Clear,sky is clear,743
+2018-09-29 06:00:00,None,1.47,0.0,0.0,1,Clear,sky is clear,1359
+2018-09-29 07:00:00,None,1.64,0.0,0.0,1,Clear,sky is clear,2036
+2018-09-29 08:00:00,None,2.28,0.0,0.0,75,Clouds,broken clouds,3073
+2018-09-29 09:00:00,None,3.02,0.0,0.0,90,Clouds,overcast clouds,3725
+2018-09-29 10:00:00,None,4.06,0.0,0.0,1,Clear,sky is clear,4059
+2018-09-29 11:00:00,None,4.93,0.0,0.0,90,Drizzle,light intensity drizzle,4378
+2018-09-29 12:00:00,None,5.74,0.0,0.0,90,Rain,light rain,4657
+2018-09-29 13:00:00,None,6.51,0.0,0.0,90,Clouds,overcast clouds,4553
+2018-09-29 14:00:00,None,7.16,0.0,0.0,90,Clouds,overcast clouds,4618
+2018-09-29 15:00:00,None,7.84,0.0,0.0,90,Clouds,overcast clouds,4564
+2018-09-29 16:00:00,None,8.26,0.0,0.0,90,Drizzle,light intensity drizzle,4735
+2018-09-29 17:00:00,None,8.29,0.0,0.0,90,Clouds,overcast clouds,4878
+2018-09-29 18:00:00,None,7.87,0.0,0.0,90,Clouds,overcast clouds,4569
+2018-09-29 19:00:00,None,7.53,0.0,0.0,90,Clouds,overcast clouds,3818
+2018-09-29 20:00:00,None,7.4,0.0,0.0,90,Clouds,overcast clouds,3338
+2018-09-29 21:00:00,None,7.25,0.0,0.0,90,Clouds,overcast clouds,2950
+2018-09-29 22:00:00,None,7.39,0.0,0.0,90,Clouds,overcast clouds,2607
+2018-09-29 23:00:00,None,7.17,0.0,0.0,90,Clouds,overcast clouds,3856
+2018-09-30 00:00:00,None,7.15,0.0,0.0,90,Clouds,overcast clouds,1826
+2018-09-30 01:00:00,None,7.04,0.0,0.0,90,Clouds,overcast clouds,920
+2018-09-30 02:00:00,None,6.92,0.0,0.0,90,Clouds,overcast clouds,696
+2018-09-30 03:00:00,None,6.93,0.0,0.0,90,Clouds,overcast clouds,364
+2018-09-30 04:00:00,None,6.73,0.0,0.0,90,Clouds,overcast clouds,335
+2018-09-30 05:00:00,None,6.81,0.0,0.0,90,Clouds,overcast clouds,444
+2018-09-30 06:00:00,None,7.02,0.0,0.0,90,Clouds,overcast clouds,802
+2018-09-30 07:00:00,None,7.01,0.0,0.0,90,Clouds,overcast clouds,1175
+2018-09-30 08:00:00,None,7.13,0.0,0.0,90,Clouds,overcast clouds,2002
+2018-09-30 09:00:00,None,7.47,0.0,0.0,90,Clouds,overcast clouds,2882
+2018-09-30 10:00:00,None,8.23,0.0,0.0,75,Clouds,broken clouds,3701
+2018-09-30 11:00:00,None,9.03,0.0,0.0,90,Clouds,overcast clouds,4049
+2018-09-30 12:00:00,None,9.54,0.0,0.0,75,Clouds,broken clouds,4429
+2018-09-30 13:00:00,None,9.88,0.0,0.0,90,Rain,light rain,4547
+2018-09-30 14:00:00,None,10.33,0.0,0.0,90,Drizzle,light intensity drizzle,4380
+2018-09-30 15:00:00,None,10.69,0.0,0.0,75,Drizzle,light intensity drizzle,4302
+2018-09-30 16:00:00,None,11.23,0.0,0.0,75,Rain,light rain,4283
+2018-09-30 17:00:00,None,11.64,0.0,0.0,75,Clouds,broken clouds,4132
+2018-09-30 18:00:00,None,11.05,0.25,0.0,75,Rain,light rain,3947
+2018-09-30 19:00:00,None,10.3,0.0,0.0,75,Clouds,broken clouds,3543
+2018-09-30 20:00:00,None,9.61,0.0,0.0,90,Clouds,overcast clouds,2781
+2018-09-30 21:00:00,None,9.58,0.0,0.0,90,Thunderstorm,proximity thunderstorm,2159
+2018-09-30 22:00:00,None,8.94,0.0,0.0,90,Clouds,overcast clouds,1450
+2018-09-30 23:00:00,None,8.97,0.0,0.0,90,Clouds,overcast clouds,954

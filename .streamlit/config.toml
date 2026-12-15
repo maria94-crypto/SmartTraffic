@@ -1,0 +1,19 @@
+# Thème graphique commun aux 4 pages de SmartTraffic (Personne 1)
+[theme]
+base = "light"
+primaryColor = "#2563EB"            # bleu : boutons, sliders, liens
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9" # barre latérale, cartes
+textColor = "#0F172A"
+font = "sans serif"
+
+[server]
+headless = true
+runOnSave = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

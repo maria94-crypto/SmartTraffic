@@ -1,0 +1,20 @@
+colonne,type,description,type_parquet
+date_time,timestamp,"Heure de l'observation (heure locale de Minneapolis, sans fuseau)",timestamp
+date,date,Jour de l'observation,date
+year,int,Année,int
+month,int,Mois (1-12),int
+day,int,Jour du mois,int
+hour,int,Heure (0-23),int
+day_of_week,int,Jour de la semaine (1 = lundi ... 7 = dimanche),int
+day_name,string,Nom du jour en anglais (Monday ... Sunday),string
+is_weekend,int,1 si samedi ou dimanche,int
+holiday,string,"Nom du jour férié ('None' sinon), étendu à toute la journée",string
+is_holiday,int,1 si jour férié,int
+temperature,double,Température en degrés Celsius,double
+rain_1h,double,Pluie tombée pendant l'heure (mm),double
+snow_1h,double,Neige tombée pendant l'heure (mm),double
+clouds_all,int,Couverture nuageuse (%),int
+weather_main,string,"Catégorie météo (Clear, Clouds, Rain, Snow, ...)",string
+weather_description,string,Description météo détaillée,string
+traffic_volume,int,Nombre de véhicules par heure sur l'I-94 ouest (cible),int
+periode,string,train / validation / test / streaming,string
