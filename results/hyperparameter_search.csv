@@ -1,0 +1,15 @@
+model,params,mae,rmse,r2,fit_seconds
+Linear Regression,"{""regParam"": 0.0, ""elasticNetParam"": 0.0, ""maxIter"": 100}",243.68654585787144,350.78472036041774,0.968600003211521,3.7
+Linear Regression,"{""regParam"": 0.0, ""elasticNetParam"": 0.5, ""maxIter"": 100}",243.68654585787144,350.78472036041774,0.968600003211521,1.8
+Linear Regression,"{""regParam"": 0.1, ""elasticNetParam"": 0.0, ""maxIter"": 100}",243.6289357335447,350.7523611417278,0.9686057961234597,1.3
+Linear Regression,"{""regParam"": 0.1, ""elasticNetParam"": 0.5, ""maxIter"": 100}",247.84634655699952,354.8096373386515,0.9678752998200261,1.4
+Linear Regression,"{""regParam"": 1.0, ""elasticNetParam"": 0.0, ""maxIter"": 100}",243.2208560329866,350.5757595847858,0.9686374017241436,1.4
+Linear Regression,"{""regParam"": 1.0, ""elasticNetParam"": 0.5, ""maxIter"": 100}",245.81294645639818,352.96789843362,0.968207938772626,1.8
+Random Forest,"{""numTrees"": 60, ""maxDepth"": 8, ""subsamplingRate"": 0.8, ""seed"": 42}",182.64403108644507,274.36605596959953,0.9807908110521663,9.3
+Random Forest,"{""numTrees"": 60, ""maxDepth"": 12, ""subsamplingRate"": 0.8, ""seed"": 42}",159.42762164255615,246.33998037163,0.9845147552903201,29.5
+Random Forest,"{""numTrees"": 120, ""maxDepth"": 8, ""subsamplingRate"": 0.8, ""seed"": 42}",183.50950002707302,276.3408892249385,0.9805132878784723,16.8
+Random Forest,"{""numTrees"": 120, ""maxDepth"": 12, ""subsamplingRate"": 0.8, ""seed"": 42}",159.86756202908185,246.70716825307315,0.9844685570898776,59.4
+GBT,"{""maxIter"": 60, ""maxDepth"": 4, ""stepSize"": 0.1, ""seed"": 42}",194.2384829316116,290.00960910851137,0.9785378590002014,19.9
+GBT,"{""maxIter"": 60, ""maxDepth"": 6, ""stepSize"": 0.1, ""seed"": 42}",175.2822627664249,266.7099404153669,0.9818479084782084,28.1
+GBT,"{""maxIter"": 120, ""maxDepth"": 4, ""stepSize"": 0.1, ""seed"": 42}",174.08277738121984,266.0061360102385,0.9819435829452877,38.8
+GBT,"{""maxIter"": 120, ""maxDepth"": 6, ""stepSize"": 0.1, ""seed"": 42}",167.74780915652244,258.33561698428065,0.9829699139787974,65.2

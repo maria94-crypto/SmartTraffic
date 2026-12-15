@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+# générés en exécution par la Personne 4
+data/streaming/input/
+data/streaming/checkpoints/
