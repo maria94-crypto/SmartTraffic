@@ -22,7 +22,7 @@ PAGES = [
     ("pages/3_Congestion_Detection.py", "🚨", "Congestion Detection",
      "Niveaux de risque par quantiles et K‑Means, seuils, alertes et historique SQLite."),
     ("pages/4_Real_Time_Monitoring.py", "⏱️", "Real-Time Monitoring",
-     "Simulation d'un flux toutes les 5 s, prédictions et alertes en continu, latence et débit."),
+     "Observer le trafic simulé, les prévisions à H+1 et les alertes en direct."),
 ]
 
 
@@ -33,7 +33,7 @@ def home():
         """
     <div class="hero">
       <h1>🚦 SmartTraffic</h1>
-      <p>Prédiction du trafic urbain et détection de la congestion en temps réel simulé —
+      <p>Prédiction du trafic urbain et estimation du risque de congestion —
       PySpark · Spark ML · Structured Streaming · Parquet · SQLite · Streamlit</p>
     </div>
     """,
@@ -50,7 +50,7 @@ def home():
             "SmartTraffic analyse six ans de comptages horaires de véhicules sur l'autoroute **I‑94 ouest** "
             "(entre Minneapolis et St Paul, Minnesota), enrichis de la météo et des jours fériés. "
             "L'application permet d'explorer les données historiques, de **prédire le volume de l'heure suivante**, "
-            "d'estimer un **niveau de risque de congestion** et de suivre un **flux de données simulé en temps réel**."
+            "d'estimer un **niveau de risque de congestion** et de consulter les alertes." 
         )
         st.markdown(
             """
@@ -58,7 +58,7 @@ def home():
     1. Nettoyer et analyser les données avec PySpark, puis les stocker au format Parquet.
     2. Prédire le trafic de l'heure suivante avec Spark ML (régression linéaire, Random Forest, GBT).
     3. Définir des niveaux de congestion (quantiles et K‑Means) et générer des alertes.
-    4. Traiter en continu des observations simulées avec Spark Structured Streaming et SQLite.
+    4. Suivre les données simulées et mesurer la latence et le débit.
     """
         )
     with right:
@@ -103,7 +103,7 @@ def home():
     # Fonctionnalités / navigation
     # --------------------------------------------------------------------------------------
     st.subheader("Fonctionnalités")
-    cols = st.columns(4)
+    cols = st.columns(len(PAGES))
     for col, (path, icon, title, text) in zip(cols, PAGES):
         with col:
             card(title, text, icon)
@@ -120,7 +120,8 @@ def home():
     | Préparation et EDA | PySpark, Spark SQL | `data/processed/cleaned_traffic.parquet` |
     | Prédiction | Spark ML | `models/best_model/`, `results/predictions.csv` |
     | Congestion | Spark ML (K‑Means), quantiles | `models/thresholds.json`, `results/congestion_results.csv` |
-    | Temps réel simulé | Spark Structured Streaming | `database/traffic.db` (SQLite) |
+    | Flux simulé | Spark Structured Streaming | Prévisions à H+1 et alertes |
+    | Historique des alertes | SQLite | `database/traffic.db` (SQLite) |
     | Visualisation | Streamlit, Plotly | cette application |
     """
     )

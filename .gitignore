@@ -1,12 +1,25 @@
+# Environnement Python
+.venv/
 __pycache__/
 *.pyc
-.venv/
-venv/
 .ipynb_checkpoints/
-spark-warehouse/
-metastore_db/
-derby.log
-*.crc
-# générés en exécution par la Personne 4
+
+# SQLite
+database/traffic.db*
+
+# Spark Streaming
 data/streaming/input/
 data/streaming/checkpoints/
+data/streaming/state.*
+data/streaming/streaming.log
+data/streaming/stop
+
+# Spark
+spark-warehouse/
+metastore_db/
+artifacts/
+derby.log
+*.crc
+
+# Fichiers temporaires Word
+~$*
