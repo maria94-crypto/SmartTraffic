@@ -27,220 +27,83 @@ from database import (
 
 # Configuration de la page
 setup_page("Congestion Detection", "🚦")
+from pathlib import Path
+import json
+from congestion import Q25,Q75,Q90
 
-st.title("🚦 Détection de la congestion")
-st.caption(
-    "Analyse des niveaux de congestion, identification des périodes à risque "
-    "et génération des alertes."
-)
+base = Path(ROOT)/'results'
+m = json.loads((base/'p3_metrics.json').read_text())
+df = pd.read_csv(base/'congestion_results.csv',parse_dates=['date_time'])
+p = pd.read_csv(base/'p3_predictions.csv',parse_dates=['date_time'])
+levels = ['Low','Moderate','High','Very High']
+colors = dict(zip(levels,RISK_COLORS.values()))
+st.title('Risque de congestion sur l’I-94')
+st.caption('Le volume horaire sert à estimer le risque. Aucune vitesse ni durée de trajet ne permet de confirmer un embouteillage.')
+for col,title,value in zip(st.columns(4),['Heures observées','Q25 · véh/h','Q75 · véh/h','Q90 · véh/h'],[len(df),Q25,Q75,Q90]):
+    col.metric(title,f'{value:,.0f}'.replace(',',' '))
+st.caption('Seuils calculés sur les données d’entraînement. À chaque seuil, on passe au niveau supérieur.')
+def plot(fig,title):
+    st.plotly_chart(style_fig(fig,title,360),use_container_width=True)
+def matrix(a,b,title):
+    counts=pd.crosstab(a,b).reindex(index=levels,columns=levels,fill_value=0)
+    plot(px.imshow(counts,text_auto=True,color_continuous_scale='Blues',aspect='auto'),title)
 
-# Vérifier les résultats
-if not file_exists("congestion"):
-    st.error("Fichier congestion_results.csv introuvable. Exécuter le notebook 03.")
-    st.stop()
-
-# Charger les résultats
-@st.cache_data
-def load_congestion():
-    df = pd.read_csv(PATHS["congestion"], parse_dates=["date_time"])
-    return df
-
-df = load_congestion()
-
-# Couleurs des niveaux
-LEVEL_COLORS = {
-    "Low": RISK_COLORS["Niveau 1"],
-    "Moderate": RISK_COLORS["Niveau 2"],
-    "High": RISK_COLORS["Niveau 3"],
-    "Very High": RISK_COLORS["Niveau 4"]
-}
-
-# --------------------------------------------------
-# 1. Statistiques générales
-# --------------------------------------------------
-
-st.subheader("1 · Statistiques de congestion")
-
-counts = df["threshold_level"].value_counts()
-
-total = len(df)
-high_count = counts.get("High", 0) + counts.get("Very High", 0)
-risk_percentage = high_count / total * 100 if total else 0
-
-c1, c2, c3, c4 = st.columns(4)
-
-c1.metric("Total observations", f"{total:,}".replace(",", " "))
-c2.metric("Congestion faible", f"{counts.get('Low', 0):,}".replace(",", " "))
-c3.metric("Congestion élevée", f"{high_count:,}".replace(",", " "))
-c4.metric("Périodes à risque", f"{risk_percentage:.1f}%")
-
-# --------------------------------------------------
-# 2. Distribution des niveaux
-# --------------------------------------------------
-
-st.subheader("2 · Distribution des niveaux de congestion")
-
-distribution = (
-    df["threshold_level"]
-    .value_counts()
-    .reindex(["Low", "Moderate", "High", "Very High"], fill_value=0)
-    .rename_axis("Congestion")
-    .reset_index(name="Observations")
-)
-
-fig = px.bar(
-    distribution,
-    x="Congestion",
-    y="Observations",
-    color="Congestion",
-    color_discrete_map=LEVEL_COLORS,
-    category_orders={
-        "Congestion": ["Low", "Moderate", "High", "Very High"]
-    },
-    text_auto=True
-)
-
-st.plotly_chart(
-    style_fig(fig, "Distribution des niveaux de congestion", 380),
-    use_container_width=True
-)
-
-# --------------------------------------------------
-# 3. Identification des heures à risque
-# --------------------------------------------------
-
-st.subheader("3 · Identification des périodes à risque")
-
-risk_data = df[df["threshold_level"].isin(["High", "Very High"])]
-
-risk_hours = (
-    risk_data.groupby("hour")
-    .size()
-    .reindex(range(24), fill_value=0)
-    .rename("Observations")
-    .reset_index()
-)
-
-fig = px.bar(
-    risk_hours,
-    x="hour",
-    y="Observations",
-    labels={"hour": "Heure", "Observations": "Nombre d'observations"},
-    color_discrete_sequence=[COLORS["secondary"]]
-)
-
-st.plotly_chart(
-    style_fig(fig, "Congestion élevée par heure", 380),
-    use_container_width=True
-)
-
-# --------------------------------------------------
-# 4. Comparaison Thresholds et K-Means
-# --------------------------------------------------
-
-st.subheader("4 · Comparaison des méthodes")
-
-comparison = pd.crosstab(
-    df["threshold_level"],
-    df["kmeans_level"]
-)
-
-fig = px.imshow(
-    comparison,
-    text_auto=True,
-    aspect="auto",
-    color_continuous_scale="Blues",
-    labels=dict(x="K-Means", y="Thresholds", color="Observations")
-)
-
-st.plotly_chart(
-    style_fig(fig, "Thresholds vs K-Means", 420),
-    use_container_width=True
-)
-
-agreement = (
-    df["threshold_level"] == df["kmeans_level"]
-).mean() * 100
-
-st.metric("Accord entre les deux méthodes", f"{agreement:.1f}%")
-
-# --------------------------------------------------
-# 5. Génération d'une alerte
-# --------------------------------------------------
-
-st.subheader("5 · Génération d'une alerte de congestion")
-
-create_database()
-
-with st.form("congestion_alert_form"):
-    volume = st.number_input(
-        "Volume du trafic (véhicules/heure)",
-        min_value=0,
-        max_value=100000,
-        value=5500,
-        step=100
-    )
-
-    date_time = st.text_input(
-        "Date et heure",
-        value=pd.Timestamp.now().strftime("%Y-%m-%d %H:%M:%S")
-    )
-
-    location = st.text_input(
-        "Localisation",
-        value="Main Road"
-    )
-
-    submitted = st.form_submit_button(
-        "🚨 Détecter la congestion et générer une alerte",
-        type="primary"
-    )
-
-if submitted:
-    level = detect_congestion(volume)
-
-    alert = generate_alert(level, date_time, location)
-
-    insert_traffic(date_time, volume, level)
-
-    insert_alert(
-        alert["date_time"],
-        alert["location"],
-        alert["level"],
-        alert["message"]
-    )
-
-    st.success("Alerte enregistrée avec succès !")
-
-    st.metric("Niveau de congestion", level)
-    st.info(alert["message"])
-
-# --------------------------------------------------
-# 6. Historique SQLite
-# --------------------------------------------------
-
-st.subheader("6 · Historique du trafic et des alertes")
-
-traffic_records = get_latest_traffic(20)
-
-if traffic_records:
-    traffic_df = pd.DataFrame(
-        traffic_records,
-        columns=["ID", "Date", "Volume", "Niveau"]
-    )
-    st.markdown("**Dernières observations de trafic**")
-    st.dataframe(traffic_df, use_container_width=True, hide_index=True)
-else:
-    st.info("Aucune observation enregistrée.")
-
-alert_records = get_alerts(20)
-
-if alert_records:
-    alerts_df = pd.DataFrame(
-        alert_records,
-        columns=["ID", "Date", "Localisation", "Niveau", "Message"]
-    )
-    st.markdown("**Historique des alertes**")
-    st.dataframe(alerts_df, use_container_width=True, hide_index=True)
-else:
-    st.info("Aucune alerte enregistrée.")
+a,b,c,d = st.tabs(['Historique','K-Means','Prévisions H+1','Alertes'])
+with a:
+    period=st.selectbox('Période',['Toutes','train','validation','test','streaming'])
+    view=(df if period=='Toutes' else df[df.periode==period]).copy()
+    view['risque']=100*(view.traffic_volume>=Q75)
+    st.metric('Heures à risque élevé ou très élevé',f"{view.risque.mean():.1f} %")
+    plot(px.histogram(view,x='traffic_volume',color='threshold_level',color_discrete_map=colors,nbins=80),'Volume horaire par niveau de risque')
+    view['Jour']=view.date_time.dt.dayofweek.map(dict(enumerate(['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'])))
+    heat=view.pivot_table(index='Jour',columns='hour',values='risque').reindex(['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'])
+    plot(px.imshow(heat,aspect='auto',color_continuous_scale='Oranges',labels={'color':'%','x':'Heure'}),'Part des heures à risque élevé ou très élevé (%)')
+    plot(px.line(view.set_index('date_time').risque.resample('W').mean().reset_index(),x='date_time',y='risque'),'Évolution hebdomadaire du risque élevé ou très élevé (%)')
+with b:
+    x,y,z=st.columns(3)
+    x.metric('K retenu',m['k'])
+    y.metric('Silhouette sur le test',f"{m['test']:.3f}")
+    z.metric('Accord binaire sur le test',f"{100*m['agreement']:.1f} %")
+    st.write(f"Le coude estimé se situe à **K = {m['elbow']}**. La silhouette de validation est maximale à **K = {m['k']}**. Ce second critère détermine le modèle retenu.")
+    selection=pd.read_csv(base/'p3_selection_k.csv')
+    left,right=st.columns(2)
+    for col,field,label,mark,color in [
+        (left,'inertie_train','Inertie sur l’entraînement',m['elbow'],'#08776d'),
+        (right,'silhouette_validation','Silhouette sur la validation',m['k'],'#2456a0')]:
+        with col:
+            chart=px.line(selection,x='k',y=field,markers=True,labels={'k':'Nombre de groupes (K)',field:label})
+            chart.update_traces(line_color=color,marker_color=color)
+            chart.add_vline(x=mark,line_dash='dot',line_color='#c14b18')
+            chart.update_xaxes(dtick=1)
+            plot(chart,'Méthode du coude' if col is left else 'Silhouette sur la validation')
+    st.caption('Le coude correspond au plus grand écart sous la droite reliant les extrémités de la courbe normalisée. La silhouette mesure la séparation des groupes sur des heures hors entraînement.')
+    with st.expander('Résultats numériques pour K de 2 à 8'):
+        st.dataframe(selection,hide_index=True)
+    test=df[df.periode=='test'].copy()
+    test['Groupe']=test.kmeans_cluster.astype(str)
+    plot(px.box(test,x='Groupe',y='traffic_volume',color='Groupe'),'Distribution du volume par groupe sur le test')
+    st.caption('Accord binaire entre le groupe au centre le plus élevé et les volumes à partir de Q75. Les deux centres sont dans la tranche modérée, donc leur seule classe ne distingue pas les groupes.')
+    st.dataframe(pd.crosstab(test.threshold_level,test.kmeans_cluster).reindex(levels,fill_value=0))
+with c:
+    st.metric('Accord des niveaux observés et prévus',f"{100*m['match']:.2f} %")
+    st.caption(f"{len(p)} prévisions de P2 comparées à l’heure cible parmi {len(test)} heures de test.")
+    matrix(p.observed_level,p.predicted_level,'Niveau observé en lignes et prévu en colonnes')
+    st.dataframe(p.loc[p.observed_level!=p.predicted_level,['date_time','actual_volume','predicted_volume','observed_level','predicted_level']],hide_index=True)
+with d:
+    create_database()
+    with st.form('manual'):
+        volume=st.number_input('Véhicules par heure',0,100000,6500)
+        stamp=st.text_input('Heure observée',pd.Timestamp.now().strftime('%Y-%m-%d %H:%M:%S'))
+        location=st.text_input('Localisation','I-94')
+        submit=st.form_submit_button('Évaluer le risque')
+    if submit:
+        level=detect_congestion(volume)
+        msg=generate_alert(level,stamp,location)['message']
+        insert_traffic(stamp,volume,level)
+        if level in ['High','Very High']:
+            insert_alert(stamp,location,level,msg)
+        dict(zip(levels,[st.success,st.info,st.warning,st.error]))[level](msg)
+    st.write('Dernières observations manuelles')
+    st.dataframe(pd.DataFrame(get_latest_traffic(20),columns=['ID','Date','Volume','Risque']),hide_index=True)
+    st.write('Alertes manuelles')
+    st.dataframe(pd.DataFrame(get_alerts(20),columns=['ID','Date','Lieu','Niveau','Message']),hide_index=True)

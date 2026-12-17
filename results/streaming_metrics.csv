@@ -1,0 +1,2 @@
+csv_deposes,messages_traites,observations_uniques,doublons,messages_en_attente,taux_traitement_pct,alertes_generees,alertes_attendues,predictions_h1_valides,latence_moyenne_s,latence_min_s,latence_max_s,latence_p95_s,debit_global_msg_s,temps_calcul_moyen_s,nombre_micro_batches,taille_moyenne_lots,taille_max_lots,predictions_random_forest,predictions_persistance
+155,155,155,0,0,100.0,22,22,155,16.262,6.972,289.857,20.071,0.1328,5.759,90,1.72,4,155,0
